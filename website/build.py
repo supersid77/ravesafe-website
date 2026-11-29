@@ -134,6 +134,8 @@ def new_tab(page_html):
         if "ravesafecommunity.com" in url.split("/")[2]:
             return m.group(0)
         attrs = before + after
+        # Button colour rule: other-site buttons are dark outline, not cyan
+        before = before.replace("btn--ghost", "btn--ext"); after = after.replace("btn--ghost", "btn--ext")
         if "target=" not in attrs:
             after += ' target="_blank"'
         if "rel=" not in attrs:
