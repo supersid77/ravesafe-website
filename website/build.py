@@ -113,6 +113,7 @@ PHOTO_RE = re.compile(r'\{\{\s*photo\s+"([^"]+)"(?:\s+"([^"]*)")?(?:\s+"([^"]*)"
 
 # ---------- Heads Up (see headsup.py for the approval gate) ----------
 import headsup
+import festivals
 
 
 DISCLAIMER = ('<aside class="disclaimer" aria-label="Medical disclaimer"><div class="wrap disclaimer__inner">'
@@ -190,6 +191,8 @@ def build_audio():
 
 def build():
     # Check Heads Up first, so a bad entry stops the build before anything is touched
+    fest_render, fest_count = festivals.renderer()
+    print(f"Festival access directory: {fest_count} festivals")
     hu_render, hu_live, hu_old = headsup.renderer()
     print(f"Heads Up: {hu_live} approved, {hu_old} archived (drafts are never shown)")
     if DIST.exists():
@@ -213,6 +216,7 @@ def build():
         if "{{ disclaimer }}" in body:  # medical disclaimer box goes at the bottom of the page, above the footer
             body = body.replace("{{ disclaimer }}", "").rstrip() + "\n" + DISCLAIMER + "\n"
         body = headsup.SHORTCODE.sub(hu_render, body)
+        body = festivals.SHORTCODE.sub(fest_render, body)
         body = PHOTO_RE.sub(lambda m: photo(m.group(1), m.group(2) or "card", m.group(3) or ""), body)
         page = (layout.replace("{{ content }}", body)
                 .replace("{{ title }}", html.escape(meta["title"]))

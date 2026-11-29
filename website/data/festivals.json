@@ -1,0 +1,948 @@
+{
+ "_note": "Festival access directory. Source: RaveSafe_Festival_Accessibility_Directory_2027_A-Z, revised 29 November 2026 (73 festivals). Edit here, then rebuild.",
+ "festivals": [
+  {
+   "name": "2000trees",
+   "slug": "2000trees",
+   "group": "2027",
+   "status": "2027 event. Access FAQ available, form year to confirm",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Dedicated access team at access@2000trees.co.uk. Earlier guidance offers large print or Easy Read forms on request.",
+   "links": [
+    "https://2000trees.co.uk/faqs",
+    "https://2000trees.partisan.studio/info/accessibility"
+   ]
+  },
+  {
+   "name": "Africa Oye",
+   "slug": "africa-oye",
+   "group": "2027",
+   "status": "2027 event and access page identified",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Personal assistance ticket enquiries via Ticket Quarter access line 0344 335 0437 or customerservice@ticketquarter.co.uk.",
+   "links": [
+    "https://africaoye.com/accessibility/"
+   ]
+  },
+  {
+   "name": "All Points East",
+   "slug": "all-points-east",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Explicitly includes neurodivergent people and those with long-term physical and mental health conditions. Publishes transport accessibility information.",
+   "links": [
+    "https://www.allpointseastfestival.com/info-details/accessibility/"
+   ]
+  },
+  {
+   "name": "ArcTanGent",
+   "slug": "arctangent",
+   "group": "2026",
+   "status": "2026 access form. 2027 not confirmed",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Access team contact access@arctangent.co.uk. Do not use the old application form for 2027 without confirmation.",
+   "links": [
+    "https://arctangent.co.uk/info/accessibility"
+   ]
+  },
+  {
+   "name": "AVA Belfast",
+   "slug": "ava-belfast",
+   "group": "2026",
+   "status": "2026 reference. 2027 not confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Dedicated accessibility section in the 2026 festival FAQs. Individual provisions require further verification.",
+   "links": [
+    "https://avafestival.com/belfast/ava-belfast-faq/"
+   ]
+  },
+  {
+   "name": "Back Doune the Rabbit Hole",
+   "slug": "back-doune-the-rabbit-hole",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Not yet independently verified. Latest policy includes free carer tickets, accessible camping and wheelchair viewing areas. Disabled children can apply for an additional carer alongside their accompanying adult.",
+   "links": [
+    "https://www.backdounetherabbithole.co.uk/accessibility/"
+   ]
+  },
+  {
+   "name": "Bearded Theory",
+   "slug": "bearded-theory",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Accessibility information included within festival FAQs. Further detailed facility verification required.",
+   "links": [
+    "https://beardedtheory.co.uk/about/faqs/"
+   ]
+  },
+  {
+   "name": "Beat-Herder",
+   "slug": "beat-herder",
+   "group": "2027",
+   "status": "2027 policy published",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Nimbus Access Card or free event Digital Access Pass required before applying. Application deadline 4 June 2027. Assistance dog enquiries: accessibility@beatherder.co.uk.",
+   "links": [
+    "https://beatherder.co.uk/accessiblity"
+   ]
+  },
+  {
+   "name": "Beautiful Days",
+   "slug": "beautiful-days",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Personal assistant tickets, accessible camping, toilets and viewing platforms. Latest guidance also includes wheelchair space within the theatre tent.",
+   "links": [
+    "https://www.beautifuldays.org/information/accessibility/"
+   ]
+  },
+  {
+   "name": "Belladrum",
+   "slug": "belladrum",
+   "group": "2026",
+   "status": "2026 reference. 2027 not confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Blue Badge parking, Accesoloo specialist accessible toilet provision, mobility equipment hire and support from Able 2 Adventure.",
+   "links": [
+    "https://tartanheartfestival.com/festival-accessibility"
+   ]
+  },
+  {
+   "name": "Belsonic",
+   "slug": "belsonic",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Dedicated accessibility contact. Latest policy requires registration through an access assessment scheme rather than submitting medical evidence directly to the organiser.",
+   "links": [
+    "https://www.belsonic.com/accessiblefaq.php"
+   ]
+  },
+  {
+   "name": "Big Feastival",
+   "slug": "big-feastival",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Essential companion tickets, hearing loops, assistance dogs, accessible parking and published guidance identifying areas without step-free access.",
+   "links": [
+    "https://help.thebigfeastival.com/hc/en-gb/sections/5706330968861-Accessibility"
+   ]
+  },
+  {
+   "name": "Bloodstock",
+   "slug": "bloodstock",
+   "group": "2027",
+   "status": "2027 applications open",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Separate facility application needed even with access accreditation. Quiet camping subject to availability and access ambassadors on site.",
+   "links": [
+    "https://bloodstock.uk.com/pages/event-info"
+   ]
+  },
+  {
+   "name": "Boardmasters",
+   "slug": "boardmasters",
+   "group": "2027",
+   "status": "2027 policy identified. Individual provisions may include earlier research",
+   "update": "2027 policy and application form published.",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Not yet independently verified. 2027 policy includes two Changing Places toilets, accessible showers, medication refrigeration, mobility equipment charging and a sensory Chilled Tent without prior approval. Steep terrain and no buggy transport are acknowledged.",
+   "links": [
+    "https://boardmasters.com/2027-faqs/"
+   ]
+  },
+  {
+   "name": "Boomtown",
+   "slug": "boomtown",
+   "group": "2027",
+   "status": "2027 policy identified. Individual provisions may include earlier research",
+   "update": "2027 policy published.",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Accessible camping and entrance lanes, sensory space and dedicated access team. Latest policy also includes accessible transport, parking and viewing areas.",
+   "links": [
+    "https://www.boomtownfair.co.uk/accessibility"
+   ]
+  },
+  {
+   "name": "BST Hyde Park",
+   "slug": "bst-hyde-park",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Raised and ground-level viewing areas, access booking telephone line, dedicated access map and arrangements for individual requirements.",
+   "links": [
+    "https://www.bst-hydepark.com/info-details/accessibility/"
+   ]
+  },
+  {
+   "name": "Cambridge Folk Festival",
+   "slug": "cambridge-folk-festival",
+   "group": "earlier",
+   "status": "Latest policy. 2027 applicability to confirm",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Accessible camping needs can be discussed with cffaccessibility@cambridge.gov.uk. Trailer tent access pass may be needed.",
+   "links": [
+    "https://www.cambridgefolkfestival.co.uk/your-visit/accessibility-page"
+   ]
+  },
+  {
+   "name": "Camp Bestival",
+   "slug": "camp-bestival",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Accessible camping applications, pitches accommodating up to six people and assistance with completing access applications.",
+   "links": [
+    "https://dorset.campbestival.net/info/accessibility/"
+   ]
+  },
+  {
+   "name": "Creamfields",
+   "slug": "creamfields",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Nimbus assessment system, free festival-specific Digital Access Pass, essential companion tickets and accessible entrance lanes. Allows different people to fulfil the companion role if arranged.",
+   "links": [
+    "https://creamfields.com/accessibility/"
+   ]
+  },
+  {
+   "name": "Deer Shed",
+   "slug": "deer-shed",
+   "group": "2027",
+   "status": "2027 access pages identified",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Dedicated general access guidance and accessible camping information. Confirm individual facility availability with organiser.",
+   "links": [
+    "https://deershedfestival.com/information/accessibility/",
+    "https://deershedfestival.com/camping/accessible-camping/"
+   ]
+  },
+  {
+   "name": "Doof in the Park",
+   "slug": "doof-in-the-park",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Not yet independently verified. Accessible parking and viewing platforms require advance booking. Personal assistant applications and dedicated accessibility contact advertised through ticketing partner.",
+   "links": []
+  },
+  {
+   "name": "Download",
+   "slug": "download",
+   "group": "2027",
+   "status": "2027 policy identified. Individual provisions may include earlier research",
+   "update": "Applications open.",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Dedicated access team, wheelchair-accessible toilets, charging points, accessible camping arrangements and essential companion tickets.",
+   "links": [
+    "https://downloadfestival.co.uk/info-category/accessibility/"
+   ]
+  },
+  {
+   "name": "Eden Festival",
+   "slug": "eden-festival",
+   "group": "2027",
+   "status": "2027 update identified",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "New BSL interpretation for musical performances and talks. Contact accessibility@edenfestival.co.uk if supporting documents are unavailable.",
+   "links": [
+    "https://edenfestival.co.uk/info/"
+   ]
+  },
+  {
+   "name": "Emerge Belfast",
+   "slug": "emerge-belfast",
+   "group": "2026",
+   "status": "2026 reference. 2027 not confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Accessible parking and designated accessible taxi drop-off arrangements.",
+   "links": [
+    "https://www.emergebelfast.com/accessibility.php"
+   ]
+  },
+  {
+   "name": "End of the Road",
+   "slug": "end-of-the-road",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Accessible campsite with advance approval required, including for pre-pitched tents. Further facilities require verification.",
+   "links": []
+  },
+  {
+   "name": "Field Day",
+   "slug": "field-day",
+   "group": "2027",
+   "status": "2027 event confirmed. Access details not extracted",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Official FAQ available. Specific facilities and application arrangements need further verification.",
+   "links": [
+    "https://www.fielddayfestivals.com/faq/"
+   ]
+  },
+  {
+   "name": "Forbidden Forest",
+   "slug": "forbidden-forest",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Requires a recognised Nimbus Access Card or Digital Access Pass before completing its accessible facilities request.",
+   "links": [
+    "https://www.forbidden-forest.co.uk/accessibility/"
+   ]
+  },
+  {
+   "name": "GALA",
+   "slug": "gala",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Dedicated accessibility guidance and provision for access wristband holders to use an alternative exit.",
+   "links": [
+    "https://thisisgala.co.uk/accessibility-2/"
+   ]
+  },
+  {
+   "name": "Glastonbury",
+   "slug": "glastonbury",
+   "group": "2027",
+   "status": "2027 event and application process confirmed",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "After securing a festival ticket, contact the access team for the online application form. Dedicated accessible camping and specialist campervan arrangements are described. Contact accessibility@glastofest.co.uk.",
+   "links": [
+    "https://www.glastonburyfestivals.co.uk/info/",
+    "https://www.glastonburyfestivals.co.uk/news/glastonbury-2027-ticket-information-confirmed/"
+   ]
+  },
+  {
+   "name": "Gottwood",
+   "slug": "gottwood",
+   "group": "earlier",
+   "status": "Latest access page. 2027 policy not confirmed",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Recognises Deaf, disabled and neurodivergent visitors. Contact access@gottwood.co.uk for facilities and requirements.",
+   "links": [
+    "https://www.gottwood.co.uk/accessibility/"
+   ]
+  },
+  {
+   "name": "Green Man",
+   "slug": "green-man",
+   "group": "2027",
+   "status": "2027 policy identified. Individual provisions may include earlier research",
+   "update": "Reported application deadline: 17 July 2027.",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Accessible camping, companion arrangements, trackway and viewing platforms. Some routes still require crossing grass.",
+   "links": [
+    "https://gmassets.greenman.net/information/accessibility/"
+   ]
+  },
+  {
+   "name": "HebCelt",
+   "slug": "hebcelt",
+   "group": "2026",
+   "status": "2026 access page. 2027 not confirmed",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Arena parking and other access support enquiries: accessibility@hebceltfest.com.",
+   "links": [
+    "https://www.hebceltfest.com/en/festival/accessibility"
+   ]
+  },
+  {
+   "name": "Houghton",
+   "slug": "houghton",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Personal assistant passes and direct contact for individual requirements. Explicitly recognises Deaf, disabled and neurodivergent customers.",
+   "links": [
+    "https://www.houghtonfestival.co.uk/accessibility/"
+   ]
+  },
+  {
+   "name": "In It Together",
+   "slug": "in-it-together",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Accessible camping arrangements, Access Card or event-specific Digital Access Pass and provision of information in alternative formats on request.",
+   "links": [
+    "https://www.inittogetherfestival.com/faqs"
+   ]
+  },
+  {
+   "name": "Isle of Wight",
+   "slug": "isle-of-wight",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Accessible entrance lanes, parking, designated drop-off points and detailed site routing information.",
+   "links": [
+    "https://isleofwightfestival.com/accessibility/accessible-facilities/"
+   ]
+  },
+  {
+   "name": "Junction 2",
+   "slug": "junction-2",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Not yet independently verified. Earlier guidance included large-print access guides, free personal assistant tickets and redaction of irrelevant medical and financial information. 2026 arrangements require confirmation.",
+   "links": [
+    "https://www.junction2.london/accessibility"
+   ]
+  },
+  {
+   "name": "Kelburn Garden Party",
+   "slug": "kelburn-garden-party",
+   "group": "2027",
+   "status": "2027 information reported in initial research. Recheck pending",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Not yet independently verified. Latest information relates to 2027: accessibility needs form and companion and carer ticket arrangements.",
+   "links": [
+    "https://www.kelburngardenparty.com/about/accessibility/"
+   ]
+  },
+  {
+   "name": "Kendal Calling",
+   "slug": "kendal-calling",
+   "group": "2027",
+   "status": "2027 policy identified. Individual provisions may include earlier research",
+   "update": "Applications open.",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Accessible campsite, wheelchair-accessible toilets, water and waste facilities. Latest policy includes a simplified application form. Acknowledges hills, long grass and mud as potential barriers.",
+   "links": [
+    "https://kendalcalling.co.uk/access"
+   ]
+  },
+  {
+   "name": "Knockengorroch",
+   "slug": "knockengorroch",
+   "group": "2027",
+   "status": "2027 event confirmed. Access policy not extracted",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Official website confirms 2027 programme. Access facilities and application details still need checking.",
+   "links": [
+    "https://www.knockengorroch.org.uk/"
+   ]
+  },
+  {
+   "name": "Latitude",
+   "slug": "latitude",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Free Digital Access Pass option, secure accessible campsite, dedicated stewards and accessible arena entrances.",
+   "links": [
+    "https://www.latitudefestival.com/information-category/accessibility/"
+   ]
+  },
+  {
+   "name": "Leeds",
+   "slug": "leeds",
+   "group": "2026",
+   "status": "2026 reference. 2027 not confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Accessible viewing areas, essential companion arrangements and a dedicated accessibility map.",
+   "links": [
+    "https://www.leedsfestival.com/accessibility-guide"
+   ]
+  },
+  {
+   "name": "LIDO",
+   "slug": "lido",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Latest arrangements accept Nimbus or AXS free access registration. Accessibility support available through the welfare and first aid tent.",
+   "links": [
+    "https://www.lidofestival.co.uk/info-details/accessibility/"
+   ]
+  },
+  {
+   "name": "Lindisfarne",
+   "slug": "lindisfarne",
+   "group": "2027",
+   "status": "2027 information page. Facility details pending verification",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Official FAQ contains accessibility section. Confirm specific 2027 arrangements before booking.",
+   "links": [
+    "https://www.lindisfarnefestival.com/info-qa/"
+   ]
+  },
+  {
+   "name": "Live in Loch Goil",
+   "slug": "live-in-loch-goil",
+   "group": "2027",
+   "status": "2027 event and access contact identified",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Organiser invites access enquiries and can arrange seating. Contact info@livinlochgoil.co.uk.",
+   "links": [
+    "https://liveinlochgoil.co.uk/"
+   ]
+  },
+  {
+   "name": "Lost Village",
+   "slug": "lost-village",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Dedicated accessibility application process and contact team. Woodland setting makes terrain information particularly important.",
+   "links": [
+    "https://lostvillagefestival.com/accessibility/"
+   ]
+  },
+  {
+   "name": "Love Saves the Day",
+   "slug": "love-saves-the-day",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Personal assistant tickets, viewing platforms, accessible parking, toilets, lowered bars and previously documented sensory calm space.",
+   "links": [
+    "https://www.lovesavestheday.org/accessibility"
+   ]
+  },
+  {
+   "name": "Love Supreme",
+   "slug": "love-supreme",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Accessible viewing areas across the festival and published mobility access information.",
+   "links": [
+    "https://www.lovesupremefestival.com/accessibility/"
+   ]
+  },
+  {
+   "name": "Lytham Festival",
+   "slug": "lytham-festival",
+   "group": "2027",
+   "status": "2027 accessible ticketing guidance identified",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Organiser publishes dedicated access and ticketing instructions including Nimbus assessment.",
+   "links": [
+    "https://cuffeandtaylorhelp.zendesk.com/hc/en-gb/articles/14112843708061-Accessibility-Lytham-Festival"
+   ]
+  },
+  {
+   "name": "Mighty Hoopla",
+   "slug": "mighty-hoopla",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Published 2026 access map, dedicated access contact and advance facility booking.",
+   "links": [
+    "https://brockwell-live.squarespace.com/access"
+   ]
+  },
+  {
+   "name": "Neighbourhood Weekender",
+   "slug": "neighbourhood-weekender",
+   "group": "2027",
+   "status": "2027 policy published",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Companion ticket included with eligible accessible standing ticket. Evidence examples include Access Card, PIP form or medical letter. Captioning and audio description currently unavailable.",
+   "links": [
+    "https://nbhdweekender.com/access-information/"
+   ]
+  },
+  {
+   "name": "Parklife",
+   "slug": "parklife",
+   "group": "2026",
+   "status": "2026 reference. 2027 not confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Not yet independently verified. 2026 guidance confirms a dedicated access application process and designated Bridge Gate entrance for accessibility customers.",
+   "links": []
+  },
+  {
+   "name": "Reading",
+   "slug": "reading",
+   "group": "2026",
+   "status": "2026 reference. 2027 not confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Accessible campervan area, viewing areas, dedicated entrance lanes, companion tickets and accessible merchandise queues.",
+   "links": [
+    "https://www.readingfestival.com/accessibility-guide"
+   ]
+  },
+  {
+   "name": "Reggae Land",
+   "slug": "reggae-land",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Accessible entrance and accessible toilets throughout the festival site.",
+   "links": [
+    "https://reggaeland.co.uk/info/"
+   ]
+  },
+  {
+   "name": "Rewind South",
+   "slug": "rewind-south",
+   "group": "2027",
+   "status": "2027 access page identified",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Weekend visitors can apply for accessible camping. Submit application with ticket confirmation and evidence to access@rewindfestival.com.",
+   "links": [
+    "https://south.rewindfestival.com/discover/camping/accessible-camping"
+   ]
+  },
+  {
+   "name": "Rock Oyster",
+   "slug": "rock-oyster",
+   "group": "2027",
+   "status": "2027 policy published",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Accessible camping near parking and entrance. Some restrictions for temporary injuries and pregnancy, with individual support enquiries invited at accessibility@ilow.co.uk.",
+   "links": [
+    "https://www.rockoysterfestival.co.uk/accessibility/"
+   ]
+  },
+  {
+   "name": "Roundhay",
+   "slug": "roundhay",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Accessible viewing platforms, ground-level viewing, waiting lists, dedicated customer support hub and Nimbus registration arrangements.",
+   "links": [
+    "https://www.roundhayfestival.com/info-details/accessibility/"
+   ]
+  },
+  {
+   "name": "Shambala",
+   "slug": "shambala",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Accessible camping, accessible parking, buggy transport and charging facilities for medical and mobility equipment. Independent 2026 reporting also observed sign language interpreters.",
+   "links": [
+    "https://www.shambalafestival.org/accessibility/"
+   ]
+  },
+  {
+   "name": "Shindig",
+   "slug": "shindig",
+   "group": "2027",
+   "status": "2027 event page. Policy originally published in 2022",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Warns that rain and mud may make movement around site difficult. Individual access enquiries: info@shindigfestival.co.uk.",
+   "links": [
+    "https://shindigfestival.co.uk/index.php/2022/10/26/accessibility/"
+   ]
+  },
+  {
+   "name": "Slam Dunk North",
+   "slug": "slam-dunk-north",
+   "group": "2027",
+   "status": "2027 policy identified. Individual provisions may include earlier research",
+   "update": "2027 policy published. Full guide pending.",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Dedicated access team, free accessible parking under its latest published arrangements and a fan-led accessibility Facebook group.",
+   "links": [
+    "https://www.slamdunkfestival.com/access-info"
+   ]
+  },
+  {
+   "name": "Slam Dunk South",
+   "slug": "slam-dunk-south",
+   "group": "2027",
+   "status": "2027 policy identified. Individual provisions may include earlier research",
+   "update": "2027 policy published. Full guide pending.",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Shared accessibility policy with Slam Dunk North. Dedicated access team and accessible parking arrangements. Site-specific facilities need to be checked separately.",
+   "links": [
+    "https://www.slamdunkfestival.com/access-info"
+   ]
+  },
+  {
+   "name": "Splendour",
+   "slug": "splendour",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Dedicated accessibility policy. Published restrictions on companion tickets for parents and guardians of disabled children warrant closer examination.",
+   "links": [
+    "https://www.splendourfestival.com/about/accessibility/"
+   ]
+  },
+  {
+   "name": "Steelhouse",
+   "slug": "steelhouse",
+   "group": "2027",
+   "status": "2027 access policy identified",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Accessible toilets in accessible campsite. Specific needs can be discussed via access@steelhouselive.co.uk.",
+   "links": [
+    "https://www.steelhousefestival.com/accessibility/"
+   ]
+  },
+  {
+   "name": "Stendhal",
+   "slug": "stendhal",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Dedicated accessibility email published in the latest terms and conditions. Full 2026 facilities require verification.",
+   "links": []
+  },
+  {
+   "name": "Tiree Music Festival",
+   "slug": "tiree-music-festival",
+   "group": "earlier",
+   "status": "Latest access page. 2027 policy not confirmed",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Individual access requirements can be discussed with office@tireemusicfestival.co.uk.",
+   "links": [
+    "https://tireemusicfestival.co.uk/accessibility/"
+   ]
+  },
+  {
+   "name": "Tramlines",
+   "slug": "tramlines",
+   "group": "2027",
+   "status": "2027 policy identified. Individual provisions may include earlier research",
+   "update": "Applications open.",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Essential companion arrangements, assistance dog provision and individual re-entry arrangements. Holds a previously awarded Gold access charter status.",
+   "links": [
+    "https://tramlines.org.uk/accessibility-2/"
+   ]
+  },
+  {
+   "name": "TRNSMT",
+   "slug": "trnsmt",
+   "group": "2026",
+   "status": "2026 reference. 2027 not confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Dedicated year-round accessibility team and a published 2026 accessibility guide. Detailed facilities require further extraction.",
+   "links": []
+  },
+  {
+   "name": "Truck",
+   "slug": "truck",
+   "group": "2027",
+   "status": "2027 policy identified. Individual provisions may include earlier research",
+   "update": "Reported application opening: 30 November 2026.",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Professionally staffed Sensory Calm Space provided by Diverse UK in 2026. Latest Digital Access Pass arrangements cover Truck, Y Not and Tramlines.",
+   "links": [
+    "https://truckfestival.com/accessibility/"
+   ]
+  },
+  {
+   "name": "Victorious",
+   "slug": "victorious",
+   "group": "2026",
+   "status": "2026 reference. 2027 not confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Dedicated 2026 accessibility information pack, with a history of recognition for its accessibility work.",
+   "links": [
+    "https://www.victoriousfestival.co.uk/information/accessibility-information-pack/"
+   ]
+  },
+  {
+   "name": "We Out Here",
+   "slug": "we-out-here",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Accessible campsite, adjacent parking, staffed quiet camping environment, viewing platforms and an accessibility mystery shopper feedback scheme.",
+   "links": [
+    "https://weoutherefestival.com/accessibility/"
+   ]
+  },
+  {
+   "name": "Wilderness",
+   "slug": "wilderness",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Dedicated accessibility information and contact form for individual requirements.",
+   "links": [
+    "https://www.wildernessfestival.com/accessibility"
+   ]
+  },
+  {
+   "name": "WOMAD",
+   "slug": "womad",
+   "group": "earlier",
+   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Free event-specific Digital Access Pass, assistance dog arrangements and a Changing Places toilet included in the 2026 site information.",
+   "links": [
+    "https://womad.co.uk/accessibility/"
+   ]
+  },
+  {
+   "name": "Wychwood",
+   "slug": "wychwood",
+   "group": "2027",
+   "status": "2027 access page. Site access pack still labelled 2026",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Carer ticket option for weekend and day visits. Dedicated access team: access@wychwoodfestival.com.",
+   "links": [
+    "https://wychwoodfestival.com/accessibility",
+    "https://wychwoodfestival.com/information/accessible-facilities"
+   ]
+  },
+  {
+   "name": "Y Not",
+   "slug": "y-not",
+   "group": "2026",
+   "status": "2026 reference. 2027 not confirmed",
+   "update": "",
+   "checked": "pending",
+   "updated": "29 November 2026",
+   "summary": "Essential companion scheme and dedicated accessibility team.",
+   "links": [
+    "https://ynotfestival.com/access/"
+   ]
+  }
+ ]
+}
