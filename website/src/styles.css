@@ -80,6 +80,11 @@ p { margin: 0; }
   transition: transform .12s ease, background-color .12s ease;
 }
 .btn:hover { transform: translateY(-1px); }
+/* Button colour rules (Sid, 29 Nov 2026). Same on every page and section:
+   - Lime: the main action. In every row of buttons the first one is lime, then the rest are outline.
+     Also the action on each card or item (Get tickets, Download, Official access info) and form submit buttons.
+   - Pink: urgent help only (Help a mate, What to do, When to get help, emergencies). Always pink. A row with a pink button doesn't need a lime one.
+   - Outline (ghost): everything else. Jump links, other pages, View, Access info, Clear and other controls. */
 .btn--lime { background: var(--lime); color: var(--night); }
 .btn--lime:hover { background: var(--lime-hover); color: var(--night); }
 .btn--pink { background: var(--pink); color: #fff; }

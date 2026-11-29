@@ -71,7 +71,7 @@ def card(f):
         status += " " + f["update"].rstrip(".") + "."
     if f["links"]:
         links = "".join(
-            f'<a class="btn btn--ghost" href="{e(u)}" rel="noopener">Official access info'
+            f'<a class="btn {"btn--lime" if i == 0 else "btn--ghost"}" href="{e(u)}" rel="noopener">Official access info'
             f'{"" if i == 0 else f" ({i + 1})"}<span class="visually-hidden">, {e(f["name"])}</span></a>'
             for i, u in enumerate(f["links"]))
     else:
@@ -100,7 +100,7 @@ def card(f):
     <div><dt>Last checked</dt><dd>{e(f['checked'].capitalize() if f['checked'] == 'pending' else f['checked'])}</dd></div>
     <div><dt>Last updated</dt><dd>{e(f['updated'])}</dd></div>
   </dl>
-  <div class="fest__links">{links}{ticket_button(f, "btn btn--ghost", quiet=True)}</div>
+  <div class="fest__links">{links}{ticket_button(f, "btn btn--ghost" if f["links"] else "btn btn--lime", quiet=True)}</div>
   <p class="fest__report"><a href="{REPORT}{subject}">Report outdated info for {e(f['name'])}</a></p>
 </article>"""
 
@@ -181,7 +181,7 @@ def small_card(f):
   {where}
   <p class="tix-card__when">{" · ".join(bits)}</p>
   {status}
-  <div class="tix-card__actions">{ticket_button(f)}<a class="btn btn--ghost" href="/festival-access/#fest-{e(f['slug'])}">Access info<span class="visually-hidden">, {e(f['name'])}</span></a></div>
+  <div class="tix-card__actions">{ticket_button(f)}<a class="btn {"btn--ghost" if f.get("tickets") else "btn--lime"}" href="/festival-access/#fest-{e(f['slug'])}">Access info<span class="visually-hidden">, {e(f['name'])}</span></a></div>
 </article>"""
 
 
