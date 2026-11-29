@@ -406,7 +406,9 @@ document.querySelectorAll('form[data-web3form]').forEach(function (form) {
   form.hidden = false; // without JavaScript the months still open and close on their own
   var q = document.getElementById('tix-q');
   var pick = document.getElementById('tix-pick');
-  var month = document.getElementById('tix-month');
+  var boxes = [].slice.call(form.querySelectorAll('input[name="tix-month"]'));
+  var picker = form.querySelector('[data-mpick]');
+  var pickSum = document.getElementById('tix-month-sum');
   var total = document.getElementById('tix-total');
   var none = document.getElementById('tix-none');
   var allBtn = document.querySelector('[data-tix-all]');
@@ -423,14 +425,17 @@ document.querySelectorAll('form[data-web3form]').forEach(function (form) {
 
   function apply() {
     var words = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-    var one = pick.value, mo = month.value;
-    var filtering = words.length || one || mo;
+    var one = pick.value;
+    var mo = boxes.filter(function (b) { return b.checked; }).map(function (b) { return b.value; });
+    var names = boxes.filter(function (b) { return b.checked; }).map(function (b) { return b.nextElementSibling.textContent.replace(' 2027', '').replace(' 2028', ''); });
+    pickSum.textContent = !mo.length ? 'Any month' : mo.length <= 2 ? names.join(', ') : mo.length + ' months';
+    var filtering = words.length || one || mo.length;
     var shown = 0;
     months.forEach(function (m) {
       var inMonth = 0;
       [].slice.call(m.querySelectorAll('[data-tix]')).forEach(function (c) {
         var ok = (!one || c.id === 'tix-' + one) &&
-          (!mo || m.id === 'tix-m-' + mo) &&
+          (!mo.length || mo.indexOf(m.id.replace('tix-m-', '')) !== -1) &&
           words.every(function (w) { return c.getAttribute('data-search').indexOf(w) !== -1; });
         c.hidden = !ok;
         if (ok) inMonth++;
@@ -449,7 +454,12 @@ document.querySelectorAll('form[data-web3form]').forEach(function (form) {
 
   form.addEventListener('submit', function (e) { e.preventDefault(); apply(); });
   q.addEventListener('input', function () { if (pick.value) pick.value = ''; apply(); });
-  month.addEventListener('change', apply);
+  boxes.forEach(function (b) { b.addEventListener('change', apply); });
+  // Close the month picker when clicking elsewhere or pressing Escape
+  document.addEventListener('click', function (e) { if (picker.open && !picker.contains(e.target)) picker.open = false; });
+  picker.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && picker.open) { picker.open = false; picker.querySelector('summary').focus(); }
+  });
   pick.addEventListener('change', function () {
     if (pick.value) q.value = '';
     apply();

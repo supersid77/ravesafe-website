@@ -212,7 +212,9 @@ def listings_renderer(today=None):
         out.append("</div></details>")
     everyone = sorted(dated + tbc, key=lambda f: f["name"].lower())
     opts = "".join(f'<option value="{html.escape(f["slug"])}">{html.escape(f["name"])}</option>' for f in everyone)
-    month_opts = "".join(f'<option value="{k}">{l}</option>' for k, l, _ in groups)
+    month_opts = "".join(
+        f'<label class="mpick__opt"><input type="checkbox" name="tix-month" value="{k}"> <span>{l}</span></label>'
+        for k, l, _ in groups)
     controls = f"""<form class="fest-find" role="search" aria-label="Find a festival" data-tix-find hidden>
   <div class="field">
     <label for="tix-q">Search festivals or places</label>
@@ -223,8 +225,14 @@ def listings_renderer(today=None):
     <select id="tix-pick"><option value="">All festivals, A to Z</option>{opts}</select>
   </div>
   <div class="field">
-    <label for="tix-month">Month</label>
-    <select id="tix-month"><option value="">Any month</option>{month_opts}</select>
+    <span class="field__label" id="tix-month-label">Months</span>
+    <details class="mpick" data-mpick>
+      <summary aria-labelledby="tix-month-label tix-month-sum"><span id="tix-month-sum">Any month</span></summary>
+      <fieldset class="mpick__list">
+        <legend class="visually-hidden">Pick one or more months</legend>
+        {month_opts}
+      </fieldset>
+    </details>
   </div>
   <button class="btn btn--ghost" type="reset">Clear</button>
 </form>

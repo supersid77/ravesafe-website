@@ -581,3 +581,14 @@ fieldset.field legend { font-size: 14px; font-weight: 700; margin-bottom: 8px; p
 .tix-card .tix-card__status { font-size: 13px; }
 .tix-card__actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
 .tix-card__actions .btn { min-height: 44px; padding: 8px 14px; font-size: 14px; }
+
+/* Month picker: tick one or more months */
+.field__label { font-size: 14px; font-weight: 700; }
+.mpick { position: relative; }
+.mpick > summary { list-style: none; cursor: pointer; min-height: 48px; padding: 12px 44px 12px 14px; border-radius: 10px; border: 1.5px solid var(--line-strong); background: var(--night) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23B8F532' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center; color: var(--white); font: 16px var(--font-body); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mpick > summary::-webkit-details-marker { display: none; }
+.mpick[open] > summary, .mpick > summary:focus-visible { outline: none; border-color: var(--lime); box-shadow: 0 0 0 3px rgba(184, 245, 50, .2); }
+.mpick__list { position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + 6px); margin: 0; padding: 6px; display: flex; flex-direction: column; gap: 0; border-width: 1.5px; background: var(--panel); border: 1.5px solid var(--line-strong); border-radius: 10px; box-shadow: 0 12px 30px rgba(0, 0, 0, .5); min-width: 220px; }
+.mpick__opt { display: flex; align-items: center; gap: 10px; min-height: 42px; margin: 0; padding: 4px 10px; line-height: 1.2; border-radius: 8px; cursor: pointer; font-size: 16px; font-weight: 400; color: var(--white); }
+.mpick__opt:hover { background: var(--panel-2); }
+.field .mpick__opt input { width: 20px; height: 20px; min-height: 0; padding: 0; margin: 0; border-radius: 4px; box-shadow: none; accent-color: var(--lime); flex: 0 0 auto; }
