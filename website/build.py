@@ -16,6 +16,7 @@ Needs Python 3 and Pillow (pip install pillow).
 """
 import json, re, shutil, sys, html, os
 from pathlib import Path
+from urllib.parse import urlparse
 from PIL import Image
 
 ROOT = Path(__file__).parent
@@ -210,6 +211,25 @@ def build_audio():
         print(f"  audio {f.name}: {f.stat().st_size // 1024}kB -> {out.stat().st_size // 1024}kB")
 
 
+OWN_HOSTS = ("ravesafecommunity.com", "www.ravesafecommunity.com", "ravesafecommunity.netlify.app")
+NEW_TAB_NOTE = '<span class="visually-hidden"> (opens in a new tab)</span>'
+
+
+def external_links_new_tab(page):
+    """Every link to another website opens in a new tab, with a hidden note for screen readers."""
+    def fix(m):
+        tag, inner = m.group(1), m.group(2)
+        href = re.search(r'href="(https?://[^"]+)"', tag)
+        if not href or urlparse(href.group(1)).hostname in OWN_HOSTS:
+            return m.group(0)
+        if "target=" not in tag:
+            tag = tag[:-1] + ' target="_blank" rel="noopener">'
+        if NEW_TAB_NOTE not in inner:
+            inner += NEW_TAB_NOTE
+        return tag + inner + "</a>"
+    return re.sub(r"(<a\b[^>]*>)(.*?)</a>", fix, page, flags=re.S)
+
+
 def build():
     # Check Heads Up first, so a bad entry stops the build before anything is touched
     fest_render, fest_count = festivals.renderer()
@@ -264,7 +284,7 @@ def build():
                 head = re.sub(r'<meta (charset|name="viewport")[^>]*>\n?', "", head)
                 body = re.search(r"<body>(.*)</body>", page, re.S).group(1)
                 page = head.replace("<title>", '<meta name="claude:viewport-fit-sides" content="cover">\n<title>', 1) + body
-        out.write_text(page)
+        out.write_text(external_links_new_tab(page))
         if meta.get("robots") != "noindex":
             urls.append(path)
         for f in re.findall(r'href="/downloads/([^"#?]+)"', body):
