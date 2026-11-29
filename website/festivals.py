@@ -1,4 +1,4 @@
-"""Festival access directory: renders {{ festivals }} from data/festivals.json.
+"""Festival accessibility directory: renders {{ festivals }} from data/festivals.json.
 
 Each festival gets a card with its info year, summary, official links and dates.
 No scores or rankings. Missing information is never shown as "unavailable".
@@ -87,7 +87,7 @@ def card(f):
     search = " ".join([f["name"], f["summary"], f["status"], label, f.get("dates", ""), f.get("date_note", "")]).lower()
     if cancelled:
         label, cls = "Cancelled for 2027", "fest__badge--cancelled"
-    subject = e(f"Outdated festival access info: {f['name']}").replace(" ", "%20")
+    subject = e(f"Outdated festival accessibility info: {f['name']}").replace(" ", "%20")
     return f"""<article class="fest" id="fest-{e(f['slug'])}" data-fest data-group="{e(f['group'])}" data-months="{"cancelled" if cancelled else " ".join(str(m) for m in months_of(f))}" data-start="{e(f.get('start') or '9999')}" data-search="{e(search)}" aria-labelledby="fest-{e(f['slug'])}-name">
   <div class="fest__top">
     <h3 id="fest-{e(f['slug'])}-name">{e(f['name'])}</h3>
@@ -181,7 +181,7 @@ def small_card(f):
   {where}
   <p class="tix-card__when">{" · ".join(bits)}</p>
   {status}
-  <div class="tix-card__actions">{ticket_button(f)}<a class="btn {"btn--ghost" if f.get("tickets") else "btn--lime"}" href="/festival-access/#fest-{e(f['slug'])}">Access info<span class="visually-hidden">, {e(f['name'])}</span></a></div>
+  <div class="tix-card__actions">{ticket_button(f)}<a class="btn {"btn--ghost" if f.get("tickets") else "btn--lime"}" href="/festival-accessibility/#fest-{e(f['slug'])}">Access info<span class="visually-hidden">, {e(f['name'])}</span></a></div>
 </article>"""
 
 

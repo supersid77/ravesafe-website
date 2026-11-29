@@ -338,7 +338,7 @@ document.querySelectorAll('form[data-web3form]').forEach(function (form) {
   });
 })();
 
-// ---------- Festival access directory: search, pick and filter ----------
+// ---------- Festival accessibility directory: search, pick and filter ----------
 (function () {
   var form = document.querySelector('[data-fest-find]');
   if (!form) return;

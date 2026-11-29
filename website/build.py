@@ -213,7 +213,7 @@ def build_audio():
 def build():
     # Check Heads Up first, so a bad entry stops the build before anything is touched
     fest_render, fest_count = festivals.renderer()
-    print(f"Festival access directory: {fest_count} festivals")
+    print(f"Festival accessibility directory: {fest_count} festivals")
     tix_render, tix_count = festivals.listings_renderer()
     print(f"Festivals page: {tix_count} upcoming festivals")
     hu_render, hu_live, hu_old = headsup.renderer()

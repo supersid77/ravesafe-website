@@ -8,6 +8,10 @@
 /get-festival-ready       /festival-prep/                     301
 /it-starts-with-us/       /                                   301
 
+# Festival Access renamed Festival Accessibility (29 Nov 2026)
+/festival-access/         /festival-accessibility/            301
+/festival-access          /festival-accessibility/            301
+
 # Shop not built yet
 /shop/                    /                                   301
 

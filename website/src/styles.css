@@ -521,7 +521,7 @@ fieldset.field legend { font-size: 14px; font-weight: 700; margin-bottom: 8px; p
 @media (max-width: 480px) { .misk-chat__btn span { display: none; } .misk-chat__btn { padding: 4px; } }
 @media print { .misk-chat { display: none; } }
 
-/* ---------- Festival access directory ---------- */
+/* ---------- Festival accessibility directory ---------- */
 .fest-find { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); align-items: end; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
 .fest-find[hidden] { display: none; }
 .fest-find .btn { min-height: 48px; }
