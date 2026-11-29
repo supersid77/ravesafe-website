@@ -398,3 +398,78 @@ document.querySelectorAll('form[data-web3form]').forEach(function (form) {
   });
   form.addEventListener('reset', function () { setTimeout(function () { order(); apply(); }, 0); });
 })();
+
+// ---------- Festivals page: collapsed months, search, pick and month filter ----------
+(function () {
+  var form = document.querySelector('[data-tix-find]');
+  if (!form) return;
+  form.hidden = false; // without JavaScript the months still open and close on their own
+  var q = document.getElementById('tix-q');
+  var pick = document.getElementById('tix-pick');
+  var month = document.getElementById('tix-month');
+  var total = document.getElementById('tix-total');
+  var none = document.getElementById('tix-none');
+  var allBtn = document.querySelector('[data-tix-all]');
+  var months = [].slice.call(document.querySelectorAll('[data-tix-month]'));
+  var count = document.querySelectorAll('[data-tix]').length;
+  var restText = total.textContent;
+  allBtn.hidden = false;
+
+  function setAll(open) { months.forEach(function (m) { m.open = open; }); }
+  function syncBtn() {
+    var anyClosed = months.some(function (m) { return !m.hidden && !m.open; });
+    allBtn.textContent = anyClosed ? 'Open all months' : 'Close all months';
+  }
+
+  function apply() {
+    var words = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    var one = pick.value, mo = month.value;
+    var filtering = words.length || one || mo;
+    var shown = 0;
+    months.forEach(function (m) {
+      var inMonth = 0;
+      [].slice.call(m.querySelectorAll('[data-tix]')).forEach(function (c) {
+        var ok = (!one || c.id === 'tix-' + one) &&
+          (!mo || m.id === 'tix-m-' + mo) &&
+          words.every(function (w) { return c.getAttribute('data-search').indexOf(w) !== -1; });
+        c.hidden = !ok;
+        if (ok) inMonth++;
+      });
+      m.hidden = inMonth === 0;
+      var n = m.querySelector('[data-tix-count]');
+      n.textContent = inMonth + (inMonth === 1 ? ' festival' : ' festivals');
+      if (filtering) m.open = inMonth > 0;
+      shown += inMonth;
+    });
+    if (!filtering) setAll(false);
+    none.hidden = shown !== 0;
+    total.textContent = filtering ? 'Showing ' + shown + ' of ' + count + ' festivals' : restText;
+    syncBtn();
+  }
+
+  form.addEventListener('submit', function (e) { e.preventDefault(); apply(); });
+  q.addEventListener('input', function () { if (pick.value) pick.value = ''; apply(); });
+  month.addEventListener('change', apply);
+  pick.addEventListener('change', function () {
+    if (pick.value) q.value = '';
+    apply();
+    var c = pick.value && document.getElementById('tix-' + pick.value);
+    if (c) c.scrollIntoView({ behavior: 'auto', block: 'center' });
+  });
+  form.addEventListener('reset', function () { setTimeout(apply, 0); });
+  allBtn.addEventListener('click', function () {
+    var anyClosed = months.some(function (m) { return !m.hidden && !m.open; });
+    months.forEach(function (m) { if (!m.hidden) m.open = anyClosed; });
+    syncBtn();
+  });
+  months.forEach(function (m) { m.addEventListener('toggle', syncBtn); });
+
+  // Links straight to a festival (#tix-slug) open its month
+  function openHash() {
+    var t = location.hash && document.getElementById(location.hash.slice(1));
+    var m = t && t.closest && t.closest('[data-tix-month]');
+    if (m) { m.open = true; t.scrollIntoView({ block: 'center' }); }
+  }
+  openHash();
+  window.addEventListener('hashchange', openHash);
+})();

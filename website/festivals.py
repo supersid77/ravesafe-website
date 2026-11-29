@@ -175,7 +175,8 @@ def small_card(f):
         bits.append(e(length(f)))
     where = f'<p class="tix-card__where">{e(f["where"])}</p>' if f.get("where") else ""
     status = f'<p class="tix-card__status">{e(SHORT_DATE[f["date_status"]])}</p>' if f.get("date_status") in SHORT_DATE else ""
-    return f"""<article class="tix-card" id="tix-{e(f['slug'])}" aria-labelledby="tix-{e(f['slug'])}-name">
+    search = " ".join([f["name"], f.get("where", ""), f.get("dates", "")]).lower()
+    return f"""<article class="tix-card" id="tix-{e(f['slug'])}" data-tix data-search="{e(search)}" aria-labelledby="tix-{e(f['slug'])}-name">
   <h4 id="tix-{e(f['slug'])}-name">{e(f['name'])}</h4>
   {where}
   <p class="tix-card__when">{" · ".join(bits)}</p>
@@ -192,21 +193,45 @@ def listings_renderer(today=None):
                     and datetime.date.fromisoformat(f["end"]) >= today),
                    key=lambda f: (f["start"], f["name"].lower()))
     tbc = [f for f in data if not f.get("start") and f.get("date_status") != "cancelled"]
-    out, month = [], None
+    groups = []
     for f in dated:
         m = f["start"][:7]
-        if m != month:
-            if month:
-                out.append("</div></section>")
-            month = m
-            label = f'{MONTHS[int(m[5:]) - 1]} {m[:4]}'
-            out.append(f'<section class="tix-month" aria-labelledby="tix-m-{m}"><h3 id="tix-m-{m}" class="tix-month__title">{label}</h3><div class="tix-list">')
-        out.append(small_card(f))
-    if month:
-        out.append("</div></section>")
+        if not groups or groups[-1][0] != m:
+            groups.append((m, f'{MONTHS[int(m[5:]) - 1]} {m[:4]}', []))
+        groups[-1][2].append(f)
     if tbc:
-        out.append('<section class="tix-month" aria-labelledby="tix-m-tbc"><h3 id="tix-m-tbc" class="tix-month__title">Dates to be announced</h3><div class="tix-list">')
-        out.extend(small_card(f) for f in tbc)
-        out.append("</div></section>")
+        groups.append(("tbc", "Dates to be announced", tbc))
+    out = []
+    for key, label, fs in groups:
+        n = len(fs)
+        out.append(f'<details class="tix-month" id="tix-m-{key}" data-tix-month>'
+                   f'<summary><span class="tix-month__title">{label}</span>'
+                   f'<span class="tix-month__count" data-tix-count>{n} festival{"" if n == 1 else "s"}</span></summary>'
+                   f'<div class="tix-list">')
+        out.extend(small_card(f) for f in fs)
+        out.append("</div></details>")
+    everyone = sorted(dated + tbc, key=lambda f: f["name"].lower())
+    opts = "".join(f'<option value="{html.escape(f["slug"])}">{html.escape(f["name"])}</option>' for f in everyone)
+    month_opts = "".join(f'<option value="{k}">{l}</option>' for k, l, _ in groups)
+    controls = f"""<form class="fest-find" role="search" aria-label="Find a festival" data-tix-find hidden>
+  <div class="field">
+    <label for="tix-q">Search festivals or places</label>
+    <input id="tix-q" type="search" autocomplete="off" placeholder="Name or place, like Leeds">
+  </div>
+  <div class="field">
+    <label for="tix-pick">Or pick a festival</label>
+    <select id="tix-pick"><option value="">All festivals, A to Z</option>{opts}</select>
+  </div>
+  <div class="field">
+    <label for="tix-month">Month</label>
+    <select id="tix-month"><option value="">Any month</option>{month_opts}</select>
+  </div>
+  <button class="btn btn--ghost" type="reset">Clear</button>
+</form>
+<div class="tix-bar"><p class="fest-count" id="tix-total" aria-live="polite">{len(dated) + len(tbc)} festivals. Open a month to see them.</p>
+<button class="btn btn--ghost tix-toggle" type="button" data-tix-all hidden>Open all months</button></div>
+<p class="note" id="tix-none" hidden>No festivals match that. Try a different word, or clear the search.</p>"""
+    out.insert(0, controls + '\n<div class="tix-months">')
+    out.append("</div>")
     block = "\n".join(out)
     return (lambda m: block), len(dated) + len(tbc)

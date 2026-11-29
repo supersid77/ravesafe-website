@@ -557,10 +557,24 @@ fieldset.field legend { font-size: 14px; font-weight: 700; margin-bottom: 8px; p
 .tix-note a { color: var(--white); }
 .tix__ad { display: inline-block; margin-left: 8px; padding: 1px 7px; border-radius: 6px; font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; border: 1.5px solid currentColor; line-height: 1.4; vertical-align: middle; }
 .tix-note .tix__ad { margin-left: 2px; color: var(--white); }
-.tix-month { display: grid; gap: 14px; margin-top: 18px; }
-.tix-month__title { font-family: var(--font-head); font-weight: 400; text-transform: uppercase; font-size: 28px; letter-spacing: .01em; color: var(--lime); border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+.tix-months { display: grid; gap: 12px; }
+.tix-month { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); }
+.tix-month[hidden] { display: none; }
+.tix-month > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 20px; min-height: 60px; }
+.tix-month > summary::-webkit-details-marker { display: none; }
+.tix-month > summary::after { content: ""; flex: 0 0 22px; height: 22px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='%23B8F532' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E") no-repeat center; transition: transform .2s; }
+.tix-month[open] > summary::after { transform: rotate(180deg); }
+.tix-month > summary:hover .tix-month__title, .tix-month > summary:focus-visible .tix-month__title { color: var(--white); }
+.tix-month > summary:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; border-radius: var(--radius); }
+.tix-month__count { margin-left: auto; color: var(--mist); font-size: 14px; font-weight: 700; }
+.tix-month .tix-list { padding: 0 14px 14px; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.tix-card[hidden] { display: none; }
+.tix-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.tix-bar .fest-count { margin: 0; }
+.tix-toggle[hidden] { display: none; }
+.tix-month__title { font-family: var(--font-head); font-weight: 400; text-transform: uppercase; font-size: 26px; line-height: 1.1; letter-spacing: .01em; color: var(--lime); }
 .tix-list { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
-.tix-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; display: grid; gap: 6px; align-content: start; }
+.tix-card { background: var(--night); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; display: grid; gap: 6px; align-content: start; }
 .tix-card h4 { margin: 0 0 2px; font-size: 19px; line-height: 1.25; font-weight: 800; color: var(--white); }
 .tix-card p { margin: 0; font-size: 15px; line-height: 1.45; color: var(--mist); }
 .tix-card .tix-card__when { color: var(--white); }
