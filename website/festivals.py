@@ -106,15 +106,31 @@ def card(f):
 
 
 def renderer():
+    """Access directory: festivals grouped into collapsible months by start date, then dates to be
+    announced, then cancelled. Search, pick, info year and month filters open the matching months."""
     data = load()
     options = "".join(f'<option value="{html.escape(f["slug"])}">{html.escape(f["name"])}</option>' for f in data)
     counts = {g: sum(1 for f in data if f["group"] == g) for g in GROUPS}
-    used = sorted({m for f in data for m in months_of(f)})
-    month_opts = "".join(f'\n      <option value="{m}">{MONTHS[m - 1]}</option>' for m in used)
+    cancelled = [f for f in data if f.get("date_status") == "cancelled"]
+    dated = sorted((f for f in data if f.get("start") and f not in cancelled), key=lambda f: (f["start"], f["name"].lower()))
+    tbc = [f for f in data if not f.get("start") and f not in cancelled]
+    groups = []
+    for f in dated:
+        m = f["start"][:7]
+        if not groups or groups[-1][0] != m:
+            groups.append((m, f'{MONTHS[int(m[5:]) - 1]} {m[:4]}', []))
+        groups[-1][2].append(f)
+    if tbc:
+        groups.append(("tbc", "Dates to be announced", tbc))
+    if cancelled:
+        groups.append(("cancelled", "Cancelled", cancelled))
+    month_opts = "".join(
+        f'<label class="mpick__opt"><input type="checkbox" name="fest-month" value="{k}"> <span>{l}</span></label>'
+        for k, l, _ in groups)
     controls = f"""<form class="fest-find" role="search" aria-label="Find a festival" data-fest-find hidden>
   <div class="field">
     <label for="fest-q">Search festivals or facilities</label>
-    <input id="fest-q" type="search" autocomplete="off" placeholder="Try a name, or Changing Places, sensory, camping">
+    <input id="fest-q" type="search" autocomplete="off" placeholder="Try Changing Places, sensory, camping">
   </div>
   <div class="field">
     <label for="fest-pick">Or pick a festival</label>
@@ -130,25 +146,31 @@ def renderer():
     </select>
   </div>
   <div class="field">
-    <label for="fest-month">Month</label>
-    <select id="fest-month">
-      <option value="">Any month</option>{month_opts}
-      <option value="tbc">Dates not confirmed yet</option>
-    </select>
-  </div>
-  <div class="field">
-    <label for="fest-sort">Order</label>
-    <select id="fest-sort">
-      <option value="az">A to Z</option>
-      <option value="date">By date</option>
-    </select>
+    <span class="field__label" id="fest-month-label">Months</span>
+    <details class="mpick" data-mpick>
+      <summary aria-labelledby="fest-month-label fest-month-sum"><span id="fest-month-sum">Any month</span></summary>
+      <fieldset class="mpick__list">
+        <legend class="visually-hidden">Pick one or more months</legend>
+        {month_opts}
+      </fieldset>
+    </details>
   </div>
   <button class="btn btn--ctl" type="reset">Clear</button>
 </form>
-<p class="fest-count" id="fest-count" aria-live="polite">Showing all {len(data)} festivals</p>
+<div class="tix-bar"><p class="fest-count" id="fest-count" aria-live="polite">{len(data)} festivals. Open a month to see them.</p>
+<button class="btn btn--ctl tix-toggle" type="button" data-fest-all hidden>Open all months</button></div>
 <p class="note" id="fest-none" hidden>No festivals match that. Try a different word, or clear the search. A festival not being listed doesn't mean it has no access provision.</p>"""
-    cards = "\n".join(card(f) for f in data)
-    block = f'{controls}\n<div class="fest-list">\n{cards}\n</div>'
+    out = [controls, '<div class="tix-months">']
+    for key, label, fs in groups:
+        n = len(fs)
+        out.append(f'<details class="tix-month" id="fest-m-{key}" data-fest-month>'
+                   f'<summary><span class="tix-month__title">{label}</span>'
+                   f'<span class="tix-month__count" data-fest-mcount>{n} festival{"" if n == 1 else "s"}</span></summary>'
+                   f'<div class="fest-list">')
+        out.extend(card(f) for f in fs)
+        out.append("</div></details>")
+    out.append("</div>")
+    block = "\n".join(out)
     return (lambda m: block), len(data)
 
 

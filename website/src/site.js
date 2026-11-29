@@ -338,65 +338,89 @@ document.querySelectorAll('form[data-web3form]').forEach(function (form) {
   });
 })();
 
-// ---------- Festival accessibility directory: search, pick and filter ----------
+// ---------- Festival accessibility directory: collapsed months, search, pick, info year and months ----------
 (function () {
   var form = document.querySelector('[data-fest-find]');
   if (!form) return;
-  form.hidden = false; // the full list still shows without JavaScript
+  form.hidden = false; // without JavaScript the months still open and close on their own
   var q = document.getElementById('fest-q');
   var pick = document.getElementById('fest-pick');
   var year = document.getElementById('fest-year');
-  var month = document.getElementById('fest-month');
-  var sort = document.getElementById('fest-sort');
-  var list = document.querySelector('.fest-list');
+  var boxes = [].slice.call(form.querySelectorAll('input[name="fest-month"]'));
+  var picker = form.querySelector('[data-mpick]');
+  var pickSum = document.getElementById('fest-month-sum');
   var count = document.getElementById('fest-count');
   var none = document.getElementById('fest-none');
-  var cards = [].slice.call(document.querySelectorAll('[data-fest]'));
-  var total = cards.length;
+  var allBtn = document.querySelector('[data-fest-all]');
+  var months = [].slice.call(document.querySelectorAll('[data-fest-month]'));
+  var total = document.querySelectorAll('[data-fest]').length;
+  var restText = count.textContent;
+  allBtn.hidden = false;
+
+  function syncBtn() {
+    var anyClosed = months.some(function (m) { return !m.hidden && !m.open; });
+    allBtn.textContent = anyClosed ? 'Open all months' : 'Close all months';
+  }
 
   function apply() {
     var words = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-    var one = pick.value;
-    var y = year.value;
-    var mo = month.value;
+    var one = pick.value, y = year.value;
+    var ticked = boxes.filter(function (b) { return b.checked; });
+    var mo = ticked.map(function (b) { return b.value; });
+    var names = ticked.map(function (b) { return b.nextElementSibling.textContent.replace(/ \d{4}$/, ''); });
+    pickSum.textContent = !mo.length ? 'Any month' : mo.length <= 2 ? names.join(', ') : mo.length + ' months';
+    var filtering = words.length || one || y || mo.length;
     var shown = 0;
-    cards.forEach(function (c) {
-      var ok = (!one || c.id === 'fest-' + one) &&
-        (!y || c.getAttribute('data-group') === y) &&
-        (!mo || (mo === 'tbc' ? c.getAttribute('data-months') === '' : (' ' + c.getAttribute('data-months') + ' ').indexOf(' ' + mo + ' ') !== -1)) &&
-        words.every(function (w) { return c.getAttribute('data-search').indexOf(w) !== -1; });
-      c.hidden = !ok;
-      if (ok) shown++;
+    months.forEach(function (m) {
+      var key = m.id.replace('fest-m-', ''), inMonth = 0;
+      [].slice.call(m.querySelectorAll('[data-fest]')).forEach(function (c) {
+        var ok = (!one || c.id === 'fest-' + one) &&
+          (!y || c.getAttribute('data-group') === y) &&
+          (!mo.length || mo.indexOf(key) !== -1) &&
+          words.every(function (w) { return c.getAttribute('data-search').indexOf(w) !== -1; });
+        c.hidden = !ok;
+        if (ok) inMonth++;
+      });
+      m.hidden = inMonth === 0;
+      m.querySelector('[data-fest-mcount]').textContent = inMonth + (inMonth === 1 ? ' festival' : ' festivals');
+      m.open = filtering ? inMonth > 0 : false;
+      shown += inMonth;
     });
     none.hidden = shown !== 0;
-    count.textContent = shown === total ? 'Showing all ' + total + ' festivals'
-      : 'Showing ' + shown + ' of ' + total + ' festivals';
+    count.textContent = filtering ? 'Showing ' + shown + ' of ' + total + ' festivals' : restText;
+    syncBtn();
   }
 
   form.addEventListener('submit', function (e) { e.preventDefault(); apply(); });
   q.addEventListener('input', function () { if (pick.value) pick.value = ''; apply(); });
   year.addEventListener('change', apply);
-  month.addEventListener('change', apply);
-  function order() {
-    var byDate = sort.value === 'date';
-    cards.slice().sort(function (a, b) {
-      if (byDate) {
-        var d = a.getAttribute('data-start').localeCompare(b.getAttribute('data-start'));
-        if (d) return d;
-      }
-      return a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent);
-    }).forEach(function (c) { list.appendChild(c); });
-  }
-  sort.addEventListener('change', order);
+  boxes.forEach(function (b) { b.addEventListener('change', apply); });
+  document.addEventListener('click', function (e) { if (picker.open && !picker.contains(e.target)) picker.open = false; });
+  picker.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && picker.open) { picker.open = false; picker.querySelector('summary').focus(); }
+  });
   pick.addEventListener('change', function () {
     if (pick.value) q.value = '';
     apply();
-    if (pick.value) {
-      var c = document.getElementById('fest-' + pick.value);
-      if (c) { c.scrollIntoView({ behavior: 'auto', block: 'start' }); }
-    }
+    var c = pick.value && document.getElementById('fest-' + pick.value);
+    if (c) c.scrollIntoView({ behavior: 'auto', block: 'start' });
   });
-  form.addEventListener('reset', function () { setTimeout(function () { order(); apply(); }, 0); });
+  form.addEventListener('reset', function () { setTimeout(apply, 0); });
+  allBtn.addEventListener('click', function () {
+    var anyClosed = months.some(function (m) { return !m.hidden && !m.open; });
+    months.forEach(function (m) { if (!m.hidden) m.open = anyClosed; });
+    syncBtn();
+  });
+  months.forEach(function (m) { m.addEventListener('toggle', syncBtn); });
+
+  // Links straight to a festival (#fest-slug, used by the Festivals page) open its month
+  function openHash() {
+    var t = location.hash && document.getElementById(location.hash.slice(1));
+    var m = t && t.closest && t.closest('[data-fest-month]');
+    if (m) { m.open = true; t.scrollIntoView({ block: 'start' }); syncBtn(); }
+  }
+  openHash();
+  window.addEventListener('hashchange', openHash);
 })();
 
 // ---------- Festivals page: collapsed months, search, pick and month filter ----------

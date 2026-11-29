@@ -568,7 +568,9 @@ fieldset.field legend { font-size: 14px; font-weight: 700; margin-bottom: 8px; p
 .tix-month[open] > summary::after { transform: rotate(180deg); }
 .tix-month > summary:hover .tix-month__title, .tix-month > summary:focus-visible .tix-month__title { color: var(--white); }
 .tix-month > summary:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; border-radius: var(--radius); }
-.tix-month__count { margin-left: auto; color: var(--mist); font-size: 14px; font-weight: 700; }
+.tix-month__count { margin-left: auto; white-space: nowrap; color: var(--mist); font-size: 14px; font-weight: 700; }
+.tix-month .fest-list { padding: 0 14px 14px; }
+.tix-month .fest { background: var(--night); }
 .tix-month .tix-list { padding: 0 14px 14px; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
 .tix-card[hidden] { display: none; }
 .tix-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
