@@ -1,5 +1,5 @@
 {
- "_note": "Festival access directory. Source: RaveSafe_Festival_Accessibility_Directory_2027_A-Z, revised 29 November 2026 (73 festivals). Edit here, then rebuild.",
+ "_note": "Festival access directory. Source: RaveSafe_Festival_Accessibility_Directory_2027_A-Z, revised 29 November 2026 (73 festivals). Edit here, then rebuild. Dates from RaveSafe_2027_Festival_Dates_73 (compiled 29 November 2026).",
  "festivals": [
   {
    "name": "2000trees",
@@ -13,10 +13,15 @@
    "links": [
     "https://2000trees.co.uk/faqs",
     "https://2000trees.partisan.studio/info/accessibility"
-   ]
+   ],
+   "dates": "7 to 10 July",
+   "date_status": "official",
+   "start": "2027-07-07",
+   "end": "2027-07-10",
+   "date_source": "https://2000trees.co.uk/"
   },
   {
-   "name": "Africa Oye",
+   "name": "Africa Oyé",
    "slug": "africa-oye",
    "group": "2027",
    "status": "2027 event and access page identified",
@@ -26,7 +31,12 @@
    "summary": "Personal assistance ticket enquiries via Ticket Quarter access line 0344 335 0437 or customerservice@ticketquarter.co.uk.",
    "links": [
     "https://africaoye.com/accessibility/"
-   ]
+   ],
+   "dates": "19 to 20 June",
+   "date_status": "official",
+   "start": "2027-06-19",
+   "end": "2027-06-20",
+   "date_source": "https://africaoye.com/faqs/"
   },
   {
    "name": "All Points East",
@@ -39,7 +49,11 @@
    "summary": "Explicitly includes neurodivergent people and those with long-term physical and mental health conditions. Publishes transport accessibility information.",
    "links": [
     "https://www.allpointseastfestival.com/info-details/accessibility/"
-   ]
+   ],
+   "dates": "27 August",
+   "date_status": "partial",
+   "start": "2027-08-27",
+   "end": "2027-08-27"
   },
   {
    "name": "ArcTanGent",
@@ -52,7 +66,13 @@
    "summary": "Access team contact access@arctangent.co.uk. Do not use the old application form for 2027 without confirmation.",
    "links": [
     "https://arctangent.co.uk/info/accessibility"
-   ]
+   ],
+   "dates": "18 to 21 August",
+   "date_status": "official",
+   "start": "2027-08-18",
+   "end": "2027-08-21",
+   "date_note": "Reported move to Todenham Manor Farm for 2027. Main festival 19 to 21 August, early entry 18 August for eligible four-day ticket holders. Earlier access arrangements may not apply at the new site.",
+   "date_source": "https://arctangent.co.uk/landing/2027"
   },
   {
    "name": "AVA Belfast",
@@ -65,7 +85,12 @@
    "summary": "Dedicated accessibility section in the 2026 festival FAQs. Individual provisions require further verification.",
    "links": [
     "https://avafestival.com/belfast/ava-belfast-faq/"
-   ]
+   ],
+   "dates": "28 to 29 May",
+   "date_status": "official",
+   "start": "2027-05-28",
+   "end": "2027-05-29",
+   "date_source": "https://avafestival.com/new-ava-belfast-dates-may-bank-holiday-weekend-2027/"
   },
   {
    "name": "Back Doune the Rabbit Hole",
@@ -78,7 +103,11 @@
    "summary": "Not yet independently verified. Latest policy includes free carer tickets, accessible camping and wheelchair viewing areas. Disabled children can apply for an additional carer alongside their accompanying adult.",
    "links": [
     "https://www.backdounetherabbithole.co.uk/accessibility/"
-   ]
+   ],
+   "dates": "16 to 18 July",
+   "date_status": "listed",
+   "start": "2027-07-16",
+   "end": "2027-07-18"
   },
   {
    "name": "Bearded Theory",
@@ -91,7 +120,11 @@
    "summary": "Accessibility information included within festival FAQs. Further detailed facility verification required.",
    "links": [
     "https://beardedtheory.co.uk/about/faqs/"
-   ]
+   ],
+   "dates": "26 to 30 May",
+   "date_status": "listed",
+   "start": "2027-05-26",
+   "end": "2027-05-30"
   },
   {
    "name": "Beat-Herder",
@@ -104,7 +137,11 @@
    "summary": "Nimbus Access Card or free event Digital Access Pass required before applying. Application deadline 4 June 2027. Assistance dog enquiries: accessibility@beatherder.co.uk.",
    "links": [
     "https://beatherder.co.uk/accessiblity"
-   ]
+   ],
+   "dates": "16 to 18 July",
+   "date_status": "listed",
+   "start": "2027-07-16",
+   "end": "2027-07-18"
   },
   {
    "name": "Beautiful Days",
@@ -117,7 +154,11 @@
    "summary": "Personal assistant tickets, accessible camping, toilets and viewing platforms. Latest guidance also includes wheelchair space within the theatre tent.",
    "links": [
     "https://www.beautifuldays.org/information/accessibility/"
-   ]
+   ],
+   "dates": "20 to 22 August",
+   "date_status": "listed",
+   "start": "2027-08-20",
+   "end": "2027-08-22"
   },
   {
    "name": "Belladrum",
@@ -130,7 +171,11 @@
    "summary": "Blue Badge parking, Accesoloo specialist accessible toilet provision, mobility equipment hire and support from Able 2 Adventure.",
    "links": [
     "https://tartanheartfestival.com/festival-accessibility"
-   ]
+   ],
+   "dates": "29 to 31 July",
+   "date_status": "official",
+   "start": "2027-07-29",
+   "end": "2027-07-31"
   },
   {
    "name": "Belsonic",
@@ -143,7 +188,13 @@
    "summary": "Dedicated accessibility contact. Latest policy requires registration through an access assessment scheme rather than submitting medical evidence directly to the organiser.",
    "links": [
     "https://www.belsonic.com/accessiblefaq.php"
-   ]
+   ],
+   "dates": "11 June to 2 July",
+   "date_status": "partial",
+   "start": "2027-06-11",
+   "end": "2027-07-02",
+   "date_note": "Selected show dates only, between 11 June and 2 July.",
+   "date_source": "https://www.belsonic.com/"
   },
   {
    "name": "Big Feastival",
@@ -156,7 +207,11 @@
    "summary": "Essential companion tickets, hearing loops, assistance dogs, accessible parking and published guidance identifying areas without step-free access.",
    "links": [
     "https://help.thebigfeastival.com/hc/en-gb/sections/5706330968861-Accessibility"
-   ]
+   ],
+   "dates": "27 to 29 August",
+   "date_status": "listed",
+   "start": "2027-08-27",
+   "end": "2027-08-29"
   },
   {
    "name": "Bloodstock",
@@ -169,7 +224,11 @@
    "summary": "Separate facility application needed even with access accreditation. Quiet camping subject to availability and access ambassadors on site.",
    "links": [
     "https://bloodstock.uk.com/pages/event-info"
-   ]
+   ],
+   "dates": "5 to 8 August",
+   "date_status": "listed",
+   "start": "2027-08-05",
+   "end": "2027-08-08"
   },
   {
    "name": "Boardmasters",
@@ -182,7 +241,11 @@
    "summary": "Not yet independently verified. 2027 policy includes two Changing Places toilets, accessible showers, medication refrigeration, mobility equipment charging and a sensory Chilled Tent without prior approval. Steep terrain and no buggy transport are acknowledged.",
    "links": [
     "https://boardmasters.com/2027-faqs/"
-   ]
+   ],
+   "dates": "4 to 8 August",
+   "date_status": "listed",
+   "start": "2027-08-04",
+   "end": "2027-08-08"
   },
   {
    "name": "Boomtown",
@@ -195,7 +258,11 @@
    "summary": "Accessible camping and entrance lanes, sensory space and dedicated access team. Latest policy also includes accessible transport, parking and viewing areas.",
    "links": [
     "https://www.boomtownfair.co.uk/accessibility"
-   ]
+   ],
+   "dates": "11 to 15 August",
+   "date_status": "listed",
+   "start": "2027-08-11",
+   "end": "2027-08-15"
   },
   {
    "name": "BST Hyde Park",
@@ -208,7 +275,13 @@
    "summary": "Raised and ground-level viewing areas, access booking telephone line, dedicated access map and arrangements for individual requirements.",
    "links": [
     "https://www.bst-hydepark.com/info-details/accessibility/"
-   ]
+   ],
+   "dates": "24 June to 11 July",
+   "date_status": "partial",
+   "start": "2027-06-24",
+   "end": "2027-07-11",
+   "date_note": "Selected show dates only: 24 and 26 June, 3, 10 and 11 July.",
+   "date_source": "https://www.bst-hydepark.com/info-details/general-info/"
   },
   {
    "name": "Cambridge Folk Festival",
@@ -221,7 +294,11 @@
    "summary": "Accessible camping needs can be discussed with cffaccessibility@cambridge.gov.uk. Trailer tent access pass may be needed.",
    "links": [
     "https://www.cambridgefolkfestival.co.uk/your-visit/accessibility-page"
-   ]
+   ],
+   "dates": "30 July to 1 August",
+   "date_status": "listed",
+   "start": "2027-07-30",
+   "end": "2027-08-01"
   },
   {
    "name": "Camp Bestival",
@@ -234,7 +311,11 @@
    "summary": "Accessible camping applications, pitches accommodating up to six people and assistance with completing access applications.",
    "links": [
     "https://dorset.campbestival.net/info/accessibility/"
-   ]
+   ],
+   "dates": "29 July to 1 August",
+   "date_status": "official",
+   "start": "2027-07-29",
+   "end": "2027-08-01"
   },
   {
    "name": "Creamfields",
@@ -247,7 +328,12 @@
    "summary": "Nimbus assessment system, free festival-specific Digital Access Pass, essential companion tickets and accessible entrance lanes. Allows different people to fulfil the companion role if arranged.",
    "links": [
     "https://creamfields.com/accessibility/"
-   ]
+   ],
+   "dates": "26 to 29 August",
+   "date_status": "official",
+   "start": "2027-08-26",
+   "end": "2027-08-29",
+   "date_source": "https://creamfields.com/info/when-is-the-festival/"
   },
   {
    "name": "Deer Shed",
@@ -261,7 +347,11 @@
    "links": [
     "https://deershedfestival.com/information/accessibility/",
     "https://deershedfestival.com/camping/accessible-camping/"
-   ]
+   ],
+   "dates": "23 to 25 July",
+   "date_status": "listed",
+   "start": "2027-07-23",
+   "end": "2027-07-25"
   },
   {
    "name": "Doof in the Park",
@@ -272,7 +362,13 @@
    "checked": "pending",
    "updated": "29 November 2026",
    "summary": "Not yet independently verified. Accessible parking and viewing platforms require advance booking. Personal assistant applications and dedicated accessibility contact advertised through ticketing partner.",
-   "links": []
+   "links": [],
+   "dates": "Cancelled",
+   "date_status": "cancelled",
+   "start": null,
+   "end": null,
+   "date_note": "Reported cancelled on 8 November 2026. It was due to run on 3 July 2027.",
+   "date_source": "https://mixmag.net/read/hannah-laing-announces-cancellation-doof-in-the-park-2027-news"
   },
   {
    "name": "Download",
@@ -285,7 +381,11 @@
    "summary": "Dedicated access team, wheelchair-accessible toilets, charging points, accessible camping arrangements and essential companion tickets.",
    "links": [
     "https://downloadfestival.co.uk/info-category/accessibility/"
-   ]
+   ],
+   "dates": "9 to 13 June",
+   "date_status": "listed",
+   "start": "2027-06-09",
+   "end": "2027-06-13"
   },
   {
    "name": "Eden Festival",
@@ -298,7 +398,11 @@
    "summary": "New BSL interpretation for musical performances and talks. Contact accessibility@edenfestival.co.uk if supporting documents are unavailable.",
    "links": [
     "https://edenfestival.co.uk/info/"
-   ]
+   ],
+   "dates": "10 to 13 June",
+   "date_status": "listed",
+   "start": "2027-06-10",
+   "end": "2027-06-13"
   },
   {
    "name": "Emerge Belfast",
@@ -311,7 +415,11 @@
    "summary": "Accessible parking and designated accessible taxi drop-off arrangements.",
    "links": [
     "https://www.emergebelfast.com/accessibility.php"
-   ]
+   ],
+   "dates": "To be confirmed",
+   "date_status": "tbc",
+   "start": null,
+   "end": null
   },
   {
    "name": "End of the Road",
@@ -322,7 +430,11 @@
    "checked": "pending",
    "updated": "29 November 2026",
    "summary": "Accessible campsite with advance approval required, including for pre-pitched tents. Further facilities require verification.",
-   "links": []
+   "links": [],
+   "dates": "2 to 5 September",
+   "date_status": "listed",
+   "start": "2027-09-02",
+   "end": "2027-09-05"
   },
   {
    "name": "Field Day",
@@ -335,7 +447,11 @@
    "summary": "Official FAQ available. Specific facilities and application arrangements need further verification.",
    "links": [
     "https://www.fielddayfestivals.com/faq/"
-   ]
+   ],
+   "dates": "29 May",
+   "date_status": "listed",
+   "start": "2027-05-29",
+   "end": "2027-05-29"
   },
   {
    "name": "Forbidden Forest",
@@ -348,7 +464,12 @@
    "summary": "Requires a recognised Nimbus Access Card or Digital Access Pass before completing its accessible facilities request.",
    "links": [
     "https://www.forbidden-forest.co.uk/accessibility/"
-   ]
+   ],
+   "dates": "28 to 30 May",
+   "date_status": "official",
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "date_source": "https://www.forbidden-forest.co.uk/updates/you-asked-we-listened-whats-new-for-forbidden-forest-2027/"
   },
   {
    "name": "GALA",
@@ -361,7 +482,12 @@
    "summary": "Dedicated accessibility guidance and provision for access wristband holders to use an alternative exit.",
    "links": [
     "https://thisisgala.co.uk/accessibility-2/"
-   ]
+   ],
+   "dates": "28 to 30 May",
+   "date_status": "official",
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "date_source": "https://thisisgala.co.uk/"
   },
   {
    "name": "Glastonbury",
@@ -375,7 +501,12 @@
    "links": [
     "https://www.glastonburyfestivals.co.uk/info/",
     "https://www.glastonburyfestivals.co.uk/news/glastonbury-2027-ticket-information-confirmed/"
-   ]
+   ],
+   "dates": "23 to 27 June",
+   "date_status": "official",
+   "start": "2027-06-23",
+   "end": "2027-06-27",
+   "date_source": "https://glastonburyfestivals.co.uk/info/"
   },
   {
    "name": "Gottwood",
@@ -388,7 +519,11 @@
    "summary": "Recognises Deaf, disabled and neurodivergent visitors. Contact access@gottwood.co.uk for facilities and requirements.",
    "links": [
     "https://www.gottwood.co.uk/accessibility/"
-   ]
+   ],
+   "dates": "10 to 13 June",
+   "date_status": "listed",
+   "start": "2027-06-10",
+   "end": "2027-06-13"
   },
   {
    "name": "Green Man",
@@ -401,7 +536,11 @@
    "summary": "Accessible camping, companion arrangements, trackway and viewing platforms. Some routes still require crossing grass.",
    "links": [
     "https://gmassets.greenman.net/information/accessibility/"
-   ]
+   ],
+   "dates": "19 to 22 August",
+   "date_status": "listed",
+   "start": "2027-08-19",
+   "end": "2027-08-22"
   },
   {
    "name": "HebCelt",
@@ -414,7 +553,11 @@
    "summary": "Arena parking and other access support enquiries: accessibility@hebceltfest.com.",
    "links": [
     "https://www.hebceltfest.com/en/festival/accessibility"
-   ]
+   ],
+   "dates": "14 to 17 July",
+   "date_status": "listed",
+   "start": "2027-07-14",
+   "end": "2027-07-17"
   },
   {
    "name": "Houghton",
@@ -427,7 +570,11 @@
    "summary": "Personal assistant passes and direct contact for individual requirements. Explicitly recognises Deaf, disabled and neurodivergent customers.",
    "links": [
     "https://www.houghtonfestival.co.uk/accessibility/"
-   ]
+   ],
+   "dates": "5 to 8 August",
+   "date_status": "listed",
+   "start": "2027-08-05",
+   "end": "2027-08-08"
   },
   {
    "name": "In It Together",
@@ -440,7 +587,12 @@
    "summary": "Accessible camping arrangements, Access Card or event-specific Digital Access Pass and provision of information in alternative formats on request.",
    "links": [
     "https://www.inittogetherfestival.com/faqs"
-   ]
+   ],
+   "dates": "28 to 30 May",
+   "date_status": "official",
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "date_source": "https://inittogetherfestival.com/"
   },
   {
    "name": "Isle of Wight",
@@ -453,7 +605,11 @@
    "summary": "Accessible entrance lanes, parking, designated drop-off points and detailed site routing information.",
    "links": [
     "https://isleofwightfestival.com/accessibility/accessible-facilities/"
-   ]
+   ],
+   "dates": "17 to 20 June",
+   "date_status": "listed",
+   "start": "2027-06-17",
+   "end": "2027-06-20"
   },
   {
    "name": "Junction 2",
@@ -466,7 +622,11 @@
    "summary": "Not yet independently verified. Earlier guidance included large-print access guides, free personal assistant tickets and redaction of irrelevant medical and financial information. 2026 arrangements require confirmation.",
    "links": [
     "https://www.junction2.london/accessibility"
-   ]
+   ],
+   "dates": "Summer 2027",
+   "date_status": "tbc",
+   "start": null,
+   "end": null
   },
   {
    "name": "Kelburn Garden Party",
@@ -479,7 +639,11 @@
    "summary": "Not yet independently verified. Latest information relates to 2027: accessibility needs form and companion and carer ticket arrangements.",
    "links": [
     "https://www.kelburngardenparty.com/about/accessibility/"
-   ]
+   ],
+   "dates": "1 to 5 July",
+   "date_status": "listed",
+   "start": "2027-07-01",
+   "end": "2027-07-05"
   },
   {
    "name": "Kendal Calling",
@@ -492,7 +656,11 @@
    "summary": "Accessible campsite, wheelchair-accessible toilets, water and waste facilities. Latest policy includes a simplified application form. Acknowledges hills, long grass and mud as potential barriers.",
    "links": [
     "https://kendalcalling.co.uk/access"
-   ]
+   ],
+   "dates": "29 July to 1 August",
+   "date_status": "listed",
+   "start": "2027-07-29",
+   "end": "2027-08-01"
   },
   {
    "name": "Knockengorroch",
@@ -505,7 +673,11 @@
    "summary": "Official website confirms 2027 programme. Access facilities and application details still need checking.",
    "links": [
     "https://www.knockengorroch.org.uk/"
-   ]
+   ],
+   "dates": "27 to 30 May",
+   "date_status": "listed",
+   "start": "2027-05-27",
+   "end": "2027-05-30"
   },
   {
    "name": "Latitude",
@@ -518,7 +690,11 @@
    "summary": "Free Digital Access Pass option, secure accessible campsite, dedicated stewards and accessible arena entrances.",
    "links": [
     "https://www.latitudefestival.com/information-category/accessibility/"
-   ]
+   ],
+   "dates": "22 to 25 July",
+   "date_status": "listed",
+   "start": "2027-07-22",
+   "end": "2027-07-25"
   },
   {
    "name": "Leeds",
@@ -531,7 +707,12 @@
    "summary": "Accessible viewing areas, essential companion arrangements and a dedicated accessibility map.",
    "links": [
     "https://www.leedsfestival.com/accessibility-guide"
-   ]
+   ],
+   "dates": "26 to 29 August",
+   "date_status": "official",
+   "start": "2027-08-26",
+   "end": "2027-08-29",
+   "date_source": "https://www.leedsfestival.com/info"
   },
   {
    "name": "LIDO",
@@ -544,7 +725,11 @@
    "summary": "Latest arrangements accept Nimbus or AXS free access registration. Accessibility support available through the welfare and first aid tent.",
    "links": [
     "https://www.lidofestival.co.uk/info-details/accessibility/"
-   ]
+   ],
+   "dates": "To be confirmed",
+   "date_status": "tbc",
+   "start": null,
+   "end": null
   },
   {
    "name": "Lindisfarne",
@@ -557,7 +742,11 @@
    "summary": "Official FAQ contains accessibility section. Confirm specific 2027 arrangements before booking.",
    "links": [
     "https://www.lindisfarnefestival.com/info-qa/"
-   ]
+   ],
+   "dates": "2 to 4 September",
+   "date_status": "listed",
+   "start": "2027-09-02",
+   "end": "2027-09-04"
   },
   {
    "name": "Live in Loch Goil",
@@ -570,7 +759,12 @@
    "summary": "Organiser invites access enquiries and can arrange seating. Contact info@livinlochgoil.co.uk.",
    "links": [
     "https://liveinlochgoil.co.uk/"
-   ]
+   ],
+   "dates": "30 April to 2 May",
+   "date_status": "official",
+   "start": "2027-04-30",
+   "end": "2027-05-02",
+   "date_source": "https://liveinlochgoil.co.uk/"
   },
   {
    "name": "Lost Village",
@@ -583,7 +777,11 @@
    "summary": "Dedicated accessibility application process and contact team. Woodland setting makes terrain information particularly important.",
    "links": [
     "https://lostvillagefestival.com/accessibility/"
-   ]
+   ],
+   "dates": "27 to 29 August",
+   "date_status": "listed",
+   "start": "2027-08-27",
+   "end": "2027-08-29"
   },
   {
    "name": "Love Saves the Day",
@@ -596,7 +794,11 @@
    "summary": "Personal assistant tickets, viewing platforms, accessible parking, toilets, lowered bars and previously documented sensory calm space.",
    "links": [
     "https://www.lovesavestheday.org/accessibility"
-   ]
+   ],
+   "dates": "29 to 30 May",
+   "date_status": "listed",
+   "start": "2027-05-29",
+   "end": "2027-05-30"
   },
   {
    "name": "Love Supreme",
@@ -609,7 +811,11 @@
    "summary": "Accessible viewing areas across the festival and published mobility access information.",
    "links": [
     "https://www.lovesupremefestival.com/accessibility/"
-   ]
+   ],
+   "dates": "2 to 4 July",
+   "date_status": "listed",
+   "start": "2027-07-02",
+   "end": "2027-07-04"
   },
   {
    "name": "Lytham Festival",
@@ -622,7 +828,11 @@
    "summary": "Organiser publishes dedicated access and ticketing instructions including Nimbus assessment.",
    "links": [
     "https://cuffeandtaylorhelp.zendesk.com/hc/en-gb/articles/14112843708061-Accessibility-Lytham-Festival"
-   ]
+   ],
+   "dates": "30 June to 4 July",
+   "date_status": "listed",
+   "start": "2027-06-30",
+   "end": "2027-07-04"
   },
   {
    "name": "Mighty Hoopla",
@@ -635,7 +845,11 @@
    "summary": "Published 2026 access map, dedicated access contact and advance facility booking.",
    "links": [
     "https://brockwell-live.squarespace.com/access"
-   ]
+   ],
+   "dates": "5 to 6 June",
+   "date_status": "listed",
+   "start": "2027-06-05",
+   "end": "2027-06-06"
   },
   {
    "name": "Neighbourhood Weekender",
@@ -648,7 +862,11 @@
    "summary": "Companion ticket included with eligible accessible standing ticket. Evidence examples include Access Card, PIP form or medical letter. Captioning and audio description currently unavailable.",
    "links": [
     "https://nbhdweekender.com/access-information/"
-   ]
+   ],
+   "dates": "29 to 30 May",
+   "date_status": "listed",
+   "start": "2027-05-29",
+   "end": "2027-05-30"
   },
   {
    "name": "Parklife",
@@ -659,7 +877,11 @@
    "checked": "pending",
    "updated": "29 November 2026",
    "summary": "Not yet independently verified. 2026 guidance confirms a dedicated access application process and designated Bridge Gate entrance for accessibility customers.",
-   "links": []
+   "links": [],
+   "dates": "10 to 11 July",
+   "date_status": "listed",
+   "start": "2027-07-10",
+   "end": "2027-07-11"
   },
   {
    "name": "Reading",
@@ -672,7 +894,11 @@
    "summary": "Accessible campervan area, viewing areas, dedicated entrance lanes, companion tickets and accessible merchandise queues.",
    "links": [
     "https://www.readingfestival.com/accessibility-guide"
-   ]
+   ],
+   "dates": "26 to 29 August",
+   "date_status": "listed",
+   "start": "2027-08-26",
+   "end": "2027-08-29"
   },
   {
    "name": "Reggae Land",
@@ -685,7 +911,12 @@
    "summary": "Accessible entrance and accessible toilets throughout the festival site.",
    "links": [
     "https://reggaeland.co.uk/info/"
-   ]
+   ],
+   "dates": "31 July to 1 August",
+   "date_status": "official",
+   "start": "2027-07-31",
+   "end": "2027-08-01",
+   "date_source": "https://reggaeland.co.uk/"
   },
   {
    "name": "Rewind South",
@@ -698,7 +929,12 @@
    "summary": "Weekend visitors can apply for accessible camping. Submit application with ticket confirmation and evidence to access@rewindfestival.com.",
    "links": [
     "https://south.rewindfestival.com/discover/camping/accessible-camping"
-   ]
+   ],
+   "dates": "20 to 22 August",
+   "date_status": "official",
+   "start": "2027-08-20",
+   "end": "2027-08-22",
+   "date_source": "https://south.rewindfestival.com/info/dates-times"
   },
   {
    "name": "Rock Oyster",
@@ -711,7 +947,11 @@
    "summary": "Accessible camping near parking and entrance. Some restrictions for temporary injuries and pregnancy, with individual support enquiries invited at accessibility@ilow.co.uk.",
    "links": [
     "https://www.rockoysterfestival.co.uk/accessibility/"
-   ]
+   ],
+   "dates": "29 July to 1 August",
+   "date_status": "listed",
+   "start": "2027-07-29",
+   "end": "2027-08-01"
   },
   {
    "name": "Roundhay",
@@ -724,7 +964,11 @@
    "summary": "Accessible viewing platforms, ground-level viewing, waiting lists, dedicated customer support hub and Nimbus registration arrangements.",
    "links": [
     "https://www.roundhayfestival.com/info-details/accessibility/"
-   ]
+   ],
+   "dates": "27 June",
+   "date_status": "partial",
+   "start": "2027-06-27",
+   "end": "2027-06-27"
   },
   {
    "name": "Shambala",
@@ -737,7 +981,12 @@
    "summary": "Accessible camping, accessible parking, buggy transport and charging facilities for medical and mobility equipment. Independent 2026 reporting also observed sign language interpreters.",
    "links": [
     "https://www.shambalafestival.org/accessibility/"
-   ]
+   ],
+   "dates": "26 to 29 August",
+   "date_status": "official",
+   "start": "2027-08-26",
+   "end": "2027-08-29",
+   "date_source": "https://www.shambalafestival.org/faqs/"
   },
   {
    "name": "Shindig",
@@ -750,7 +999,11 @@
    "summary": "Warns that rain and mud may make movement around site difficult. Individual access enquiries: info@shindigfestival.co.uk.",
    "links": [
     "https://shindigfestival.co.uk/index.php/2022/10/26/accessibility/"
-   ]
+   ],
+   "dates": "27 to 30 May",
+   "date_status": "listed",
+   "start": "2027-05-27",
+   "end": "2027-05-30"
   },
   {
    "name": "Slam Dunk North",
@@ -763,7 +1016,11 @@
    "summary": "Dedicated access team, free accessible parking under its latest published arrangements and a fan-led accessibility Facebook group.",
    "links": [
     "https://www.slamdunkfestival.com/access-info"
-   ]
+   ],
+   "dates": "29 May",
+   "date_status": "listed",
+   "start": "2027-05-29",
+   "end": "2027-05-29"
   },
   {
    "name": "Slam Dunk South",
@@ -776,7 +1033,11 @@
    "summary": "Shared accessibility policy with Slam Dunk North. Dedicated access team and accessible parking arrangements. Site-specific facilities need to be checked separately.",
    "links": [
     "https://www.slamdunkfestival.com/access-info"
-   ]
+   ],
+   "dates": "30 May",
+   "date_status": "listed",
+   "start": "2027-05-30",
+   "end": "2027-05-30"
   },
   {
    "name": "Splendour",
@@ -789,7 +1050,11 @@
    "summary": "Dedicated accessibility policy. Published restrictions on companion tickets for parents and guardians of disabled children warrant closer examination.",
    "links": [
     "https://www.splendourfestival.com/about/accessibility/"
-   ]
+   ],
+   "dates": "To be confirmed",
+   "date_status": "tbc",
+   "start": null,
+   "end": null
   },
   {
    "name": "Steelhouse",
@@ -802,7 +1067,11 @@
    "summary": "Accessible toilets in accessible campsite. Specific needs can be discussed via access@steelhouselive.co.uk.",
    "links": [
     "https://www.steelhousefestival.com/accessibility/"
-   ]
+   ],
+   "dates": "23 to 25 July",
+   "date_status": "listed",
+   "start": "2027-07-23",
+   "end": "2027-07-25"
   },
   {
    "name": "Stendhal",
@@ -813,7 +1082,11 @@
    "checked": "pending",
    "updated": "29 November 2026",
    "summary": "Dedicated accessibility email published in the latest terms and conditions. Full 2026 facilities require verification.",
-   "links": []
+   "links": [],
+   "dates": "1 to 3 July",
+   "date_status": "listed",
+   "start": "2027-07-01",
+   "end": "2027-07-03"
   },
   {
    "name": "Tiree Music Festival",
@@ -826,7 +1099,11 @@
    "summary": "Individual access requirements can be discussed with office@tireemusicfestival.co.uk.",
    "links": [
     "https://tireemusicfestival.co.uk/accessibility/"
-   ]
+   ],
+   "dates": "July, exact dates to be confirmed",
+   "date_status": "tbc",
+   "start": "2027-07-01",
+   "end": "2027-07-28"
   },
   {
    "name": "Tramlines",
@@ -839,7 +1116,11 @@
    "summary": "Essential companion arrangements, assistance dog provision and individual re-entry arrangements. Holds a previously awarded Gold access charter status.",
    "links": [
     "https://tramlines.org.uk/accessibility-2/"
-   ]
+   ],
+   "dates": "23 to 25 July",
+   "date_status": "listed",
+   "start": "2027-07-23",
+   "end": "2027-07-25"
   },
   {
    "name": "TRNSMT",
@@ -850,7 +1131,11 @@
    "checked": "pending",
    "updated": "29 November 2026",
    "summary": "Dedicated year-round accessibility team and a published 2026 accessibility guide. Detailed facilities require further extraction.",
-   "links": []
+   "links": [],
+   "dates": "To be confirmed",
+   "date_status": "tbc",
+   "start": null,
+   "end": null
   },
   {
    "name": "Truck",
@@ -863,7 +1148,11 @@
    "summary": "Professionally staffed Sensory Calm Space provided by Diverse UK in 2026. Latest Digital Access Pass arrangements cover Truck, Y Not and Tramlines.",
    "links": [
     "https://truckfestival.com/accessibility/"
-   ]
+   ],
+   "dates": "22 to 25 July",
+   "date_status": "listed",
+   "start": "2027-07-22",
+   "end": "2027-07-25"
   },
   {
    "name": "Victorious",
@@ -876,7 +1165,11 @@
    "summary": "Dedicated 2026 accessibility information pack, with a history of recognition for its accessibility work.",
    "links": [
     "https://www.victoriousfestival.co.uk/information/accessibility-information-pack/"
-   ]
+   ],
+   "dates": "27 to 29 August",
+   "date_status": "listed",
+   "start": "2027-08-27",
+   "end": "2027-08-29"
   },
   {
    "name": "We Out Here",
@@ -889,7 +1182,11 @@
    "summary": "Accessible campsite, adjacent parking, staffed quiet camping environment, viewing platforms and an accessibility mystery shopper feedback scheme.",
    "links": [
     "https://weoutherefestival.com/accessibility/"
-   ]
+   ],
+   "dates": "19 to 22 August",
+   "date_status": "listed",
+   "start": "2027-08-19",
+   "end": "2027-08-22"
   },
   {
    "name": "Wilderness",
@@ -902,7 +1199,11 @@
    "summary": "Dedicated accessibility information and contact form for individual requirements.",
    "links": [
     "https://www.wildernessfestival.com/accessibility"
-   ]
+   ],
+   "dates": "5 to 8 August",
+   "date_status": "listed",
+   "start": "2027-08-05",
+   "end": "2027-08-08"
   },
   {
    "name": "WOMAD",
@@ -915,7 +1216,11 @@
    "summary": "Free event-specific Digital Access Pass, assistance dog arrangements and a Changing Places toilet included in the 2026 site information.",
    "links": [
     "https://womad.co.uk/accessibility/"
-   ]
+   ],
+   "dates": "22 to 25 July",
+   "date_status": "listed",
+   "start": "2027-07-22",
+   "end": "2027-07-25"
   },
   {
    "name": "Wychwood",
@@ -929,7 +1234,11 @@
    "links": [
     "https://wychwoodfestival.com/accessibility",
     "https://wychwoodfestival.com/information/accessible-facilities"
-   ]
+   ],
+   "dates": "4 to 6 June",
+   "date_status": "listed",
+   "start": "2027-06-04",
+   "end": "2027-06-06"
   },
   {
    "name": "Y Not",
@@ -942,7 +1251,13 @@
    "summary": "Essential companion scheme and dedicated accessibility team.",
    "links": [
     "https://ynotfestival.com/access/"
-   ]
+   ],
+   "dates": "29 July to 1 August",
+   "date_status": "conflicting",
+   "start": "2027-07-29",
+   "end": "2027-08-01",
+   "date_note": "The official FAQ has given conflicting dates. Partner information says 29 July to 1 August.",
+   "date_source": "https://ynotfestival.com/faqs/"
   }
  ]
 }

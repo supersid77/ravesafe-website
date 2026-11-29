@@ -14,6 +14,23 @@ GROUPS = {
     "earlier": ("Earlier info", "fest__badge--earlier"),
 }
 REPORT = "mailto:miss.k@ravesafecommunity.com?subject="
+DATE_LABELS = {
+    "official": "Confirmed by the organiser",
+    "listed": "From festival listings, not yet confirmed by the organiser",
+    "partial": "Some dates only",
+    "tbc": "Not confirmed yet",
+    "conflicting": "Sources disagree, check with the festival",
+    "cancelled": "Reported cancelled",
+}
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def months_of(f):
+    """Month numbers a festival runs in, for the month filter. Empty if dates aren't known."""
+    if not f.get("start"):
+        return []
+    a, b = int(f["start"][5:7]), int(f["end"][5:7])
+    return list(range(a, b + 1))
 
 
 def load():
@@ -44,13 +61,24 @@ def card(f):
             for i, u in enumerate(f["links"]))
     else:
         links = '<p class="note">Official link to follow. Search the festival\'s own website for its access page.</p>'
-    search = " ".join([f["name"], f["summary"], f["status"], label]).lower()
+    cancelled = f.get("date_status") == "cancelled"
+    when = ""
+    if f.get("dates"):
+        src = (f' <a href="{e(f["date_source"])}" rel="noopener">Source<span class="visually-hidden">, {e(f["name"])}</span></a>'
+               if f.get("date_source") else "")
+        note = f'<p class="fest__note">{e(f["date_note"])}</p>' if f.get("date_note") else ""
+        when = (f'<div class="fest__when{" fest__when--cancelled" if cancelled else ""}"><p><strong>2027 dates: {e(f["dates"])}</strong></p>'
+                f'<p class="fest__datestatus">{e(DATE_LABELS[f["date_status"]])}.{src}</p>{note}</div>')
+    search = " ".join([f["name"], f["summary"], f["status"], label, f.get("dates", ""), f.get("date_note", "")]).lower()
+    if cancelled:
+        label, cls = "Cancelled for 2027", "fest__badge--cancelled"
     subject = e(f"Outdated festival access info: {f['name']}").replace(" ", "%20")
-    return f"""<article class="fest" id="fest-{e(f['slug'])}" data-fest data-group="{e(f['group'])}" data-search="{e(search)}" aria-labelledby="fest-{e(f['slug'])}-name">
+    return f"""<article class="fest" id="fest-{e(f['slug'])}" data-fest data-group="{e(f['group'])}" data-months="{"cancelled" if cancelled else " ".join(str(m) for m in months_of(f))}" data-start="{e(f.get('start') or '9999')}" data-search="{e(search)}" aria-labelledby="fest-{e(f['slug'])}-name">
   <div class="fest__top">
     <h3 id="fest-{e(f['slug'])}-name">{e(f['name'])}</h3>
     <p class="fest__badge {cls}">{label}</p>
   </div>
+  {when}
   <p class="fest__status">{e(status)}</p>
   <p>{e(f['summary'])}</p>
   <dl class="fest__dates">
@@ -66,6 +94,8 @@ def renderer():
     data = load()
     options = "".join(f'<option value="{html.escape(f["slug"])}">{html.escape(f["name"])}</option>' for f in data)
     counts = {g: sum(1 for f in data if f["group"] == g) for g in GROUPS}
+    used = sorted({m for f in data for m in months_of(f)})
+    month_opts = "".join(f'\n      <option value="{m}">{MONTHS[m - 1]}</option>' for m in used)
     controls = f"""<form class="fest-find" role="search" aria-label="Find a festival" data-fest-find hidden>
   <div class="field">
     <label for="fest-q">Search festivals or facilities</label>
@@ -82,6 +112,20 @@ def renderer():
       <option value="2027">2027 info found ({counts['2027']})</option>
       <option value="2026">2026 info only ({counts['2026']})</option>
       <option value="earlier">Earlier info ({counts['earlier']})</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="fest-month">Month</label>
+    <select id="fest-month">
+      <option value="">Any month</option>{month_opts}
+      <option value="tbc">Dates not confirmed yet</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="fest-sort">Order</label>
+    <select id="fest-sort">
+      <option value="az">A to Z</option>
+      <option value="date">By date</option>
     </select>
   </div>
   <button class="btn btn--ghost" type="reset">Clear</button>

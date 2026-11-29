@@ -544,3 +544,10 @@ fieldset.field legend { font-size: 14px; font-weight: 700; margin-bottom: 8px; p
 .fest__report a { color: var(--mist); }
 .fest__report a:hover { color: var(--lime); }
 .fest-key { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.fest__when { border-left: 3px solid var(--cyan); padding: 2px 0 2px 14px; display: grid; gap: 4px; }
+.fest__when p { margin: 0; }
+.fest .fest__when strong { color: var(--white); }
+.fest .fest__datestatus, .fest .fest__note { font-size: 14px; }
+.fest__datestatus a { color: var(--mist); margin-left: 4px; }
+.fest__when--cancelled { border-left-color: var(--pink-text); }
+.fest .fest__badge--cancelled { color: var(--pink-text); border-color: var(--pink-text); }

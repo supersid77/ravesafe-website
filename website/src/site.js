@@ -346,6 +346,9 @@ document.querySelectorAll('form[data-web3form]').forEach(function (form) {
   var q = document.getElementById('fest-q');
   var pick = document.getElementById('fest-pick');
   var year = document.getElementById('fest-year');
+  var month = document.getElementById('fest-month');
+  var sort = document.getElementById('fest-sort');
+  var list = document.querySelector('.fest-list');
   var count = document.getElementById('fest-count');
   var none = document.getElementById('fest-none');
   var cards = [].slice.call(document.querySelectorAll('[data-fest]'));
@@ -355,10 +358,12 @@ document.querySelectorAll('form[data-web3form]').forEach(function (form) {
     var words = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
     var one = pick.value;
     var y = year.value;
+    var mo = month.value;
     var shown = 0;
     cards.forEach(function (c) {
       var ok = (!one || c.id === 'fest-' + one) &&
         (!y || c.getAttribute('data-group') === y) &&
+        (!mo || (mo === 'tbc' ? c.getAttribute('data-months') === '' : (' ' + c.getAttribute('data-months') + ' ').indexOf(' ' + mo + ' ') !== -1)) &&
         words.every(function (w) { return c.getAttribute('data-search').indexOf(w) !== -1; });
       c.hidden = !ok;
       if (ok) shown++;
@@ -371,6 +376,18 @@ document.querySelectorAll('form[data-web3form]').forEach(function (form) {
   form.addEventListener('submit', function (e) { e.preventDefault(); apply(); });
   q.addEventListener('input', function () { if (pick.value) pick.value = ''; apply(); });
   year.addEventListener('change', apply);
+  month.addEventListener('change', apply);
+  function order() {
+    var byDate = sort.value === 'date';
+    cards.slice().sort(function (a, b) {
+      if (byDate) {
+        var d = a.getAttribute('data-start').localeCompare(b.getAttribute('data-start'));
+        if (d) return d;
+      }
+      return a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent);
+    }).forEach(function (c) { list.appendChild(c); });
+  }
+  sort.addEventListener('change', order);
   pick.addEventListener('change', function () {
     if (pick.value) q.value = '';
     apply();
@@ -379,5 +396,5 @@ document.querySelectorAll('form[data-web3form]').forEach(function (form) {
       if (c) { c.scrollIntoView({ behavior: 'auto', block: 'start' }); }
     }
   });
-  form.addEventListener('reset', function () { setTimeout(apply, 0); });
+  form.addEventListener('reset', function () { setTimeout(function () { order(); apply(); }, 0); });
 })();
