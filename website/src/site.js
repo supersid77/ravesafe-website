@@ -222,7 +222,7 @@
   });
 })();
 
-// Mobile menu toggle
+// Menu toggle (all screen sizes)
 (function () {
   var btn = document.querySelector('.menu-btn');
   var nav = document.getElementById('site-nav');
@@ -230,6 +230,15 @@
   btn.addEventListener('click', function () {
     var open = nav.classList.toggle('is-open');
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  // Close when a link is chosen or on a click outside the menu
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest('a')) { nav.classList.remove('is-open'); btn.setAttribute('aria-expanded', 'false'); }
+  });
+  document.addEventListener('click', function (e) {
+    if (nav.classList.contains('is-open') && !nav.contains(e.target) && !btn.contains(e.target)) {
+      nav.classList.remove('is-open'); btn.setAttribute('aria-expanded', 'false');
+    }
   });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && nav.classList.contains('is-open')) {
@@ -327,4 +336,48 @@ document.querySelectorAll('form[data-web3form]').forEach(function (form) {
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && !panel.hidden) { showPanel(false); openBtn.focus(); }
   });
+})();
+
+// ---------- Festival access directory: search, pick and filter ----------
+(function () {
+  var form = document.querySelector('[data-fest-find]');
+  if (!form) return;
+  form.hidden = false; // the full list still shows without JavaScript
+  var q = document.getElementById('fest-q');
+  var pick = document.getElementById('fest-pick');
+  var year = document.getElementById('fest-year');
+  var count = document.getElementById('fest-count');
+  var none = document.getElementById('fest-none');
+  var cards = [].slice.call(document.querySelectorAll('[data-fest]'));
+  var total = cards.length;
+
+  function apply() {
+    var words = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    var one = pick.value;
+    var y = year.value;
+    var shown = 0;
+    cards.forEach(function (c) {
+      var ok = (!one || c.id === 'fest-' + one) &&
+        (!y || c.getAttribute('data-group') === y) &&
+        words.every(function (w) { return c.getAttribute('data-search').indexOf(w) !== -1; });
+      c.hidden = !ok;
+      if (ok) shown++;
+    });
+    none.hidden = shown !== 0;
+    count.textContent = shown === total ? 'Showing all ' + total + ' festivals'
+      : 'Showing ' + shown + ' of ' + total + ' festivals';
+  }
+
+  form.addEventListener('submit', function (e) { e.preventDefault(); apply(); });
+  q.addEventListener('input', function () { if (pick.value) pick.value = ''; apply(); });
+  year.addEventListener('change', apply);
+  pick.addEventListener('change', function () {
+    if (pick.value) q.value = '';
+    apply();
+    if (pick.value) {
+      var c = document.getElementById('fest-' + pick.value);
+      if (c) { c.scrollIntoView({ behavior: 'auto', block: 'start' }); }
+    }
+  });
+  form.addEventListener('reset', function () { setTimeout(apply, 0); });
 })();
