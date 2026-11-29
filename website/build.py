@@ -217,6 +217,7 @@ def build():
             body = body.replace("{{ disclaimer }}", "").rstrip() + "\n" + DISCLAIMER + "\n"
         body = headsup.SHORTCODE.sub(hu_render, body)
         body = festivals.SHORTCODE.sub(fest_render, body)
+        body = body.replace("{{ festival_count }}", str(fest_count))
         body = PHOTO_RE.sub(lambda m: photo(m.group(1), m.group(2) or "card", m.group(3) or ""), body)
         page = (layout.replace("{{ content }}", body)
                 .replace("{{ title }}", html.escape(meta["title"]))

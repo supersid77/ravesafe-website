@@ -525,7 +525,7 @@ fieldset.field legend { font-size: 14px; font-weight: 700; margin-bottom: 8px; p
 .fest-find .btn { min-height: 48px; }
 .fest-count { font-weight: 700; color: var(--white); }
 .fest-list { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
-.fest { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: grid; gap: 12px; align-content: start; scroll-margin-top: 90px; }
+.fest { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: grid; gap: 12px; align-content: start; }
 .fest[hidden] { display: none; }
 .fest__top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
 .fest h3 { font-size: 22px; line-height: 1.25; font-family: var(--font-body); font-weight: 800; }
