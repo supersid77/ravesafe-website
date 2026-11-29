@@ -135,7 +135,8 @@ def new_tab(page_html):
             return m.group(0)
         attrs = before + after
         # Button colour rule: other-site buttons are dark outline, not cyan
-        before = before.replace("btn--ghost", "btn--ext"); after = after.replace("btn--ghost", "btn--ext")
+        for c in ("btn--ghost", "btn--lime"):
+            before = before.replace(c, "btn--ext"); after = after.replace(c, "btn--ext")
         if "target=" not in attrs:
             after += ' target="_blank"'
         if "rel=" not in attrs:

@@ -80,12 +80,6 @@ p { margin: 0; }
   transition: transform .12s ease, background-color .12s ease;
 }
 .btn:hover { transform: translateY(-1px); }
-/* Button colour rules (Sid, 29 Nov 2026). Same on every page and section:
-   - Lime: the main action. In every row of buttons the first one is lime.
-     Also the action on each card or item (Get tickets, Download, Official access info) and form submit buttons.
-   - Pink: urgent help only (Help a mate, What to do, When to get help, emergencies). Always pink. A row with a pink button doesn't need a lime one.
-   - Cyan (btn--ghost): every other button that stays on our site. Jump links, other pages, View, Access info, Clear and other controls.
-   - Dark outline (btn--ext): any other button that goes to another website. build.py swaps btn--ghost to btn--ext on external links automatically. */
 .btn--lime { background: var(--lime); color: var(--night); }
 .btn--lime:hover { background: var(--lime-hover); color: var(--night); }
 .btn--pink { background: var(--pink); color: #fff; }
@@ -600,3 +594,27 @@ fieldset.field legend { font-size: 14px; font-weight: 700; margin-bottom: 8px; p
 .mpick__opt { display: flex; align-items: center; gap: 10px; min-height: 42px; margin: 0; padding: 4px 10px; line-height: 1.2; border-radius: 8px; cursor: pointer; font-size: 16px; font-weight: 400; color: var(--white); }
 .mpick__opt:hover { background: var(--panel-2); }
 .field .mpick__opt input { width: 20px; height: 20px; min-height: 0; padding: 0; margin: 0; border-radius: 4px; box-shadow: none; accent-color: var(--lime); flex: 0 0 auto; }
+
+/* ---------- Button colour order (Sid, 29 Nov 2026) ----------
+   Buttons in the same row take colours by position: 1 pink, 2 lime, 3 cyan, 4 electric blue, 5 violet, 6 orange, then it starts again.
+   Skipped when counting, with their own look:
+   - Emergency (btn--sos): bold red, always. Help a mate, What to do, When to get help, emergencies.
+   - Other websites (btn--ext): dark outline. build.py sets this on any button linking to another site.
+   - Controls (btn--ctl): dark outline. Clear, Open all months.
+   btn--lime and btn--ghost in the page files are just the fallback for very old browsers. */
+.btn--sos { background: #D92B2B; color: #fff; border-color: #D92B2B; }
+.btn--sos:hover { background: #B71F1F; border-color: #B71F1F; color: #fff; }
+.btn--ext, .btn--ctl { background: transparent; font-family: inherit; border-color: var(--line-strong); color: var(--white); text-transform: none; letter-spacing: 0; font-weight: 700; }
+.btn--ext:hover, .btn--ctl:hover { border-color: var(--lime); color: var(--white); }
+.btn:nth-child(6n+1 of .btn:not(.btn--sos, .btn--ext, .btn--ctl)) { background: var(--pink); border-color: var(--pink); color: #fff; }
+.btn:nth-child(6n+1 of .btn:not(.btn--sos, .btn--ext, .btn--ctl)):hover { background: #C8106C; border-color: #C8106C; color: #fff; }
+.btn:nth-child(6n+2 of .btn:not(.btn--sos, .btn--ext, .btn--ctl)) { background: var(--lime); border-color: var(--lime); color: var(--night); }
+.btn:nth-child(6n+2 of .btn:not(.btn--sos, .btn--ext, .btn--ctl)):hover { background: var(--lime-hover); border-color: var(--lime-hover); color: var(--night); }
+.btn:nth-child(6n+3 of .btn:not(.btn--sos, .btn--ext, .btn--ctl)) { background: var(--cyan); border-color: var(--cyan); color: var(--night); }
+.btn:nth-child(6n+3 of .btn:not(.btn--sos, .btn--ext, .btn--ctl)):hover { background: #67E3F4; border-color: #67E3F4; color: var(--night); }
+.btn:nth-child(6n+4 of .btn:not(.btn--sos, .btn--ext, .btn--ctl)) { background: #4F7CFF; border-color: #4F7CFF; color: var(--night); }
+.btn:nth-child(6n+4 of .btn:not(.btn--sos, .btn--ext, .btn--ctl)):hover { background: #7597FF; border-color: #7597FF; color: var(--night); }
+.btn:nth-child(6n+5 of .btn:not(.btn--sos, .btn--ext, .btn--ctl)) { background: #A78BFA; border-color: #A78BFA; color: var(--night); }
+.btn:nth-child(6n+5 of .btn:not(.btn--sos, .btn--ext, .btn--ctl)):hover { background: #BEA8FC; border-color: #BEA8FC; color: var(--night); }
+.btn:nth-child(6n+6 of .btn:not(.btn--sos, .btn--ext, .btn--ctl)) { background: #FF9F43; border-color: #FF9F43; color: var(--night); }
+.btn:nth-child(6n+6 of .btn:not(.btn--sos, .btn--ext, .btn--ctl)):hover { background: #FFB46B; border-color: #FFB46B; color: var(--night); }

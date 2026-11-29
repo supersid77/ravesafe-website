@@ -143,7 +143,7 @@ def renderer():
       <option value="date">By date</option>
     </select>
   </div>
-  <button class="btn btn--ghost" type="reset">Clear</button>
+  <button class="btn btn--ctl" type="reset">Clear</button>
 </form>
 <p class="fest-count" id="fest-count" aria-live="polite">Showing all {len(data)} festivals</p>
 <p class="note" id="fest-none" hidden>No festivals match that. Try a different word, or clear the search. A festival not being listed doesn't mean it has no access provision.</p>"""
@@ -234,10 +234,10 @@ def listings_renderer(today=None):
       </fieldset>
     </details>
   </div>
-  <button class="btn btn--ghost" type="reset">Clear</button>
+  <button class="btn btn--ctl" type="reset">Clear</button>
 </form>
 <div class="tix-bar"><p class="fest-count" id="tix-total" aria-live="polite">{len(dated) + len(tbc)} festivals. Open a month to see them.</p>
-<button class="btn btn--ghost tix-toggle" type="button" data-tix-all hidden>Open all months</button></div>
+<button class="btn btn--ctl tix-toggle" type="button" data-tix-all hidden>Open all months</button></div>
 <p class="note" id="tix-none" hidden>No festivals match that. Try a different word, or clear the search.</p>"""
     out.insert(0, controls + '\n<div class="tix-months">')
     out.append("</div>")
