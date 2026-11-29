@@ -168,5 +168,10 @@
  "dj-booth-view-packed-club": {
   "alt": "Black and white view from behind the DJ booth, the DJ pointing up at a packed club with hands in the air on the floor and the balcony",
   "position": "center 55%"
+ },
+ "festival-field-wheelchair-user": {
+  "alt": "Festivalgoers relaxing on the grass on a sunny day, with a wheelchair user among the crowd",
+  "position": "center 45%",
+  "quality": 64
  }
 }
