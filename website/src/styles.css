@@ -551,3 +551,19 @@ fieldset.field legend { font-size: 14px; font-weight: 700; margin-bottom: 8px; p
 .fest__datestatus a { color: var(--mist); margin-left: 4px; }
 .fest__when--cancelled { border-left-color: var(--pink-text); }
 .fest .fest__badge--cancelled { color: var(--pink-text); border-color: var(--pink-text); }
+
+/* ---------- Festivals page: date-ordered ticket cards ---------- */
+.tix-note { background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--cyan); border-radius: var(--radius); padding: 14px 18px; color: var(--mist); font-size: 15px; line-height: 1.55; max-width: 75ch; }
+.tix-note a { color: var(--white); }
+.tix__ad { display: inline-block; margin-left: 8px; padding: 1px 7px; border-radius: 6px; font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; border: 1.5px solid currentColor; line-height: 1.4; vertical-align: middle; }
+.tix-note .tix__ad { margin-left: 2px; color: var(--white); }
+.tix-month { display: grid; gap: 14px; margin-top: 18px; }
+.tix-month__title { font-family: var(--font-head); font-weight: 400; text-transform: uppercase; font-size: 28px; letter-spacing: .01em; color: var(--lime); border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+.tix-list { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.tix-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; display: grid; gap: 6px; align-content: start; }
+.tix-card h4 { margin: 0 0 2px; font-size: 19px; line-height: 1.25; font-weight: 800; color: var(--white); }
+.tix-card p { margin: 0; font-size: 15px; line-height: 1.45; color: var(--mist); }
+.tix-card .tix-card__when { color: var(--white); }
+.tix-card .tix-card__status { font-size: 13px; }
+.tix-card__actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.tix-card__actions .btn { min-height: 44px; padding: 8px 14px; font-size: 14px; }

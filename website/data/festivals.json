@@ -18,7 +18,10 @@
    "date_status": "official",
    "start": "2027-07-07",
    "end": "2027-07-10",
-   "date_source": "https://2000trees.co.uk/"
+   "date_source": "https://2000trees.co.uk/",
+   "tickets": "https://2000trees.co.uk/",
+   "affiliate": false,
+   "where": "Cheltenham, Gloucestershire"
   },
   {
    "name": "Africa Oyé",
@@ -36,7 +39,10 @@
    "date_status": "official",
    "start": "2027-06-19",
    "end": "2027-06-20",
-   "date_source": "https://africaoye.com/faqs/"
+   "date_source": "https://africaoye.com/faqs/",
+   "tickets": "https://africaoye.com/",
+   "affiliate": false,
+   "where": "Sefton Park, Liverpool"
   },
   {
    "name": "All Points East",
@@ -53,7 +59,10 @@
    "dates": "27 August",
    "date_status": "partial",
    "start": "2027-08-27",
-   "end": "2027-08-27"
+   "end": "2027-08-27",
+   "tickets": "https://www.allpointseastfestival.com/",
+   "affiliate": false,
+   "where": "Victoria Park, London"
   },
   {
    "name": "ArcTanGent",
@@ -72,7 +81,10 @@
    "start": "2027-08-18",
    "end": "2027-08-21",
    "date_note": "Reported move to Todenham Manor Farm for 2027. Main festival 19 to 21 August, early entry 18 August for eligible four-day ticket holders. Earlier access arrangements may not apply at the new site.",
-   "date_source": "https://arctangent.co.uk/landing/2027"
+   "date_source": "https://arctangent.co.uk/landing/2027",
+   "tickets": "https://arctangent.co.uk/",
+   "affiliate": false,
+   "where": "Near Bristol, Somerset"
   },
   {
    "name": "AVA Belfast",
@@ -90,7 +102,10 @@
    "date_status": "official",
    "start": "2027-05-28",
    "end": "2027-05-29",
-   "date_source": "https://avafestival.com/new-ava-belfast-dates-may-bank-holiday-weekend-2027/"
+   "date_source": "https://avafestival.com/new-ava-belfast-dates-may-bank-holiday-weekend-2027/",
+   "tickets": "https://avafestival.com/belfast/",
+   "affiliate": false,
+   "where": "Belfast"
   },
   {
    "name": "Back Doune the Rabbit Hole",
@@ -107,7 +122,10 @@
    "dates": "16 to 18 July",
    "date_status": "listed",
    "start": "2027-07-16",
-   "end": "2027-07-18"
+   "end": "2027-07-18",
+   "tickets": "https://www.backdounetherabbithole.co.uk/",
+   "affiliate": false,
+   "where": "Stirlingshire"
   },
   {
    "name": "Bearded Theory",
@@ -124,7 +142,10 @@
    "dates": "26 to 30 May",
    "date_status": "listed",
    "start": "2027-05-26",
-   "end": "2027-05-30"
+   "end": "2027-05-30",
+   "tickets": "https://beardedtheory.co.uk/",
+   "affiliate": false,
+   "where": "Catton Park, Derbyshire"
   },
   {
    "name": "Beat-Herder",
@@ -141,7 +162,10 @@
    "dates": "16 to 18 July",
    "date_status": "listed",
    "start": "2027-07-16",
-   "end": "2027-07-18"
+   "end": "2027-07-18",
+   "tickets": "https://beatherder.co.uk/",
+   "affiliate": false,
+   "where": "Ribble Valley, Lancashire"
   },
   {
    "name": "Beautiful Days",
@@ -158,7 +182,10 @@
    "dates": "20 to 22 August",
    "date_status": "listed",
    "start": "2027-08-20",
-   "end": "2027-08-22"
+   "end": "2027-08-22",
+   "tickets": "https://www.beautifuldays.org/",
+   "affiliate": false,
+   "where": "Escot Park, Devon"
   },
   {
    "name": "Belladrum",
@@ -175,7 +202,10 @@
    "dates": "29 to 31 July",
    "date_status": "official",
    "start": "2027-07-29",
-   "end": "2027-07-31"
+   "end": "2027-07-31",
+   "tickets": "https://tartanheartfestival.com/",
+   "affiliate": false,
+   "where": "Near Inverness"
   },
   {
    "name": "Belsonic",
@@ -194,7 +224,10 @@
    "start": "2027-06-11",
    "end": "2027-07-02",
    "date_note": "Selected show dates only, between 11 June and 2 July.",
-   "date_source": "https://www.belsonic.com/"
+   "date_source": "https://www.belsonic.com/",
+   "tickets": "https://www.belsonic.com/",
+   "affiliate": false,
+   "where": "Ormeau Park, Belfast"
   },
   {
    "name": "Big Feastival",
@@ -211,7 +244,10 @@
    "dates": "27 to 29 August",
    "date_status": "listed",
    "start": "2027-08-27",
-   "end": "2027-08-29"
+   "end": "2027-08-29",
+   "tickets": "https://www.thebigfeastival.com/",
+   "affiliate": false,
+   "where": "Kingham, Oxfordshire"
   },
   {
    "name": "Bloodstock",
@@ -228,7 +264,10 @@
    "dates": "5 to 8 August",
    "date_status": "listed",
    "start": "2027-08-05",
-   "end": "2027-08-08"
+   "end": "2027-08-08",
+   "tickets": "https://bloodstock.uk.com/",
+   "affiliate": false,
+   "where": "Catton Park, Derbyshire"
   },
   {
    "name": "Boardmasters",
@@ -245,7 +284,10 @@
    "dates": "4 to 8 August",
    "date_status": "listed",
    "start": "2027-08-04",
-   "end": "2027-08-08"
+   "end": "2027-08-08",
+   "tickets": "https://boardmasters.com/",
+   "affiliate": false,
+   "where": "Newquay, Cornwall"
   },
   {
    "name": "Boomtown",
@@ -262,7 +304,10 @@
    "dates": "11 to 15 August",
    "date_status": "listed",
    "start": "2027-08-11",
-   "end": "2027-08-15"
+   "end": "2027-08-15",
+   "tickets": "https://www.boomtownfair.co.uk/",
+   "affiliate": false,
+   "where": "Winchester, Hampshire"
   },
   {
    "name": "BST Hyde Park",
@@ -281,7 +326,10 @@
    "start": "2027-06-24",
    "end": "2027-07-11",
    "date_note": "Selected show dates only: 24 and 26 June, 3, 10 and 11 July.",
-   "date_source": "https://www.bst-hydepark.com/info-details/general-info/"
+   "date_source": "https://www.bst-hydepark.com/info-details/general-info/",
+   "tickets": "https://www.bst-hydepark.com/",
+   "affiliate": false,
+   "where": "Hyde Park, London"
   },
   {
    "name": "Cambridge Folk Festival",
@@ -298,7 +346,10 @@
    "dates": "30 July to 1 August",
    "date_status": "listed",
    "start": "2027-07-30",
-   "end": "2027-08-01"
+   "end": "2027-08-01",
+   "tickets": "https://www.cambridgefolkfestival.co.uk/",
+   "affiliate": false,
+   "where": "Cherry Hinton Hall, Cambridge"
   },
   {
    "name": "Camp Bestival",
@@ -315,7 +366,10 @@
    "dates": "29 July to 1 August",
    "date_status": "official",
    "start": "2027-07-29",
-   "end": "2027-08-01"
+   "end": "2027-08-01",
+   "tickets": "https://dorset.campbestival.net/",
+   "affiliate": false,
+   "where": "Lulworth Castle, Dorset"
   },
   {
    "name": "City Splash",
@@ -341,7 +395,10 @@
     "sources": [
      "https://event.microsites.lambeth.gov.uk//sites/default/files/2025-11/Post%20Event%20Report%20Brockwell%20Live%202025_0.pdf"
     ]
-   }
+   },
+   "tickets": "https://www.city-splash.com/",
+   "affiliate": false,
+   "where": "Brockwell Park, London"
   },
   {
    "name": "Creamfields",
@@ -359,7 +416,10 @@
    "date_status": "official",
    "start": "2027-08-26",
    "end": "2027-08-29",
-   "date_source": "https://creamfields.com/info/when-is-the-festival/"
+   "date_source": "https://creamfields.com/info/when-is-the-festival/",
+   "tickets": "https://creamfields.com/",
+   "affiliate": false,
+   "where": "Daresbury, Cheshire"
   },
   {
    "name": "Cross The Tracks",
@@ -385,7 +445,10 @@
     "sources": [
      "https://event.microsites.lambeth.gov.uk//sites/default/files/2025-11/Post%20Event%20Report%20Brockwell%20Live%202025_0.pdf"
     ]
-   }
+   },
+   "tickets": "https://xthetracks.com/",
+   "affiliate": false,
+   "where": "Brockwell Park, London"
   },
   {
    "name": "Deer Shed",
@@ -403,7 +466,10 @@
    "dates": "23 to 25 July",
    "date_status": "listed",
    "start": "2027-07-23",
-   "end": "2027-07-25"
+   "end": "2027-07-25",
+   "tickets": "https://deershedfestival.com/",
+   "affiliate": false,
+   "where": "North Yorkshire"
   },
   {
    "name": "Doof in the Park",
@@ -420,7 +486,8 @@
    "start": null,
    "end": null,
    "date_note": "Reported cancelled on 8 November 2026. It was due to run on 3 July 2027.",
-   "date_source": "https://mixmag.net/read/hannah-laing-announces-cancellation-doof-in-the-park-2027-news"
+   "date_source": "https://mixmag.net/read/hannah-laing-announces-cancellation-doof-in-the-park-2027-news",
+   "affiliate": false
   },
   {
    "name": "Download",
@@ -437,7 +504,10 @@
    "dates": "9 to 13 June",
    "date_status": "listed",
    "start": "2027-06-09",
-   "end": "2027-06-13"
+   "end": "2027-06-13",
+   "tickets": "https://downloadfestival.co.uk/",
+   "affiliate": false,
+   "where": "Donington Park, Leicestershire"
   },
   {
    "name": "Eden Festival",
@@ -454,7 +524,10 @@
    "dates": "10 to 13 June",
    "date_status": "listed",
    "start": "2027-06-10",
-   "end": "2027-06-13"
+   "end": "2027-06-13",
+   "tickets": "https://edenfestival.co.uk/",
+   "affiliate": false,
+   "where": "Dumfries and Galloway"
   },
   {
    "name": "Emerge Belfast",
@@ -471,7 +544,10 @@
    "dates": "To be confirmed",
    "date_status": "tbc",
    "start": null,
-   "end": null
+   "end": null,
+   "tickets": "https://www.emergebelfast.com/",
+   "affiliate": false,
+   "where": "Belfast"
   },
   {
    "name": "End of the Road",
@@ -486,7 +562,10 @@
    "dates": "2 to 5 September",
    "date_status": "listed",
    "start": "2027-09-02",
-   "end": "2027-09-05"
+   "end": "2027-09-05",
+   "tickets": "https://www.endoftheroadfestival.com/",
+   "affiliate": false,
+   "where": "Larmer Tree Gardens, Wiltshire"
   },
   {
    "name": "Field Day",
@@ -503,7 +582,10 @@
    "dates": "29 May",
    "date_status": "listed",
    "start": "2027-05-29",
-   "end": "2027-05-29"
+   "end": "2027-05-29",
+   "tickets": "https://www.fielddayfestivals.com/",
+   "affiliate": false,
+   "where": "London"
   },
   {
    "name": "Forbidden Forest",
@@ -521,7 +603,9 @@
    "date_status": "official",
    "start": "2027-05-28",
    "end": "2027-05-30",
-   "date_source": "https://www.forbidden-forest.co.uk/updates/you-asked-we-listened-whats-new-for-forbidden-forest-2027/"
+   "date_source": "https://www.forbidden-forest.co.uk/updates/you-asked-we-listened-whats-new-for-forbidden-forest-2027/",
+   "tickets": "https://www.forbidden-forest.co.uk/",
+   "affiliate": false
   },
   {
    "name": "GALA",
@@ -539,7 +623,10 @@
    "date_status": "official",
    "start": "2027-05-28",
    "end": "2027-05-30",
-   "date_source": "https://thisisgala.co.uk/"
+   "date_source": "https://thisisgala.co.uk/",
+   "tickets": "https://thisisgala.co.uk/",
+   "affiliate": false,
+   "where": "Peckham Rye, London"
   },
   {
    "name": "Glastonbury",
@@ -558,7 +645,10 @@
    "date_status": "official",
    "start": "2027-06-23",
    "end": "2027-06-27",
-   "date_source": "https://glastonburyfestivals.co.uk/info/"
+   "date_source": "https://glastonburyfestivals.co.uk/info/",
+   "tickets": "https://www.glastonburyfestivals.co.uk/",
+   "affiliate": false,
+   "where": "Pilton, Somerset"
   },
   {
    "name": "Gottwood",
@@ -575,7 +665,10 @@
    "dates": "10 to 13 June",
    "date_status": "listed",
    "start": "2027-06-10",
-   "end": "2027-06-13"
+   "end": "2027-06-13",
+   "tickets": "https://www.gottwood.co.uk/",
+   "affiliate": false,
+   "where": "Anglesey"
   },
   {
    "name": "Green Man",
@@ -592,7 +685,10 @@
    "dates": "19 to 22 August",
    "date_status": "listed",
    "start": "2027-08-19",
-   "end": "2027-08-22"
+   "end": "2027-08-22",
+   "tickets": "https://www.greenman.net/",
+   "affiliate": false,
+   "where": "Brecon Beacons, Wales"
   },
   {
    "name": "HebCelt",
@@ -609,7 +705,10 @@
    "dates": "14 to 17 July",
    "date_status": "listed",
    "start": "2027-07-14",
-   "end": "2027-07-17"
+   "end": "2027-07-17",
+   "tickets": "https://www.hebceltfest.com/",
+   "affiliate": false,
+   "where": "Stornoway, Isle of Lewis"
   },
   {
    "name": "Houghton",
@@ -626,7 +725,10 @@
    "dates": "5 to 8 August",
    "date_status": "listed",
    "start": "2027-08-05",
-   "end": "2027-08-08"
+   "end": "2027-08-08",
+   "tickets": "https://www.houghtonfestival.co.uk/",
+   "affiliate": false,
+   "where": "Houghton Hall, Norfolk"
   },
   {
    "name": "In It Together",
@@ -644,7 +746,10 @@
    "date_status": "official",
    "start": "2027-05-28",
    "end": "2027-05-30",
-   "date_source": "https://inittogetherfestival.com/"
+   "date_source": "https://inittogetherfestival.com/",
+   "tickets": "https://www.inittogetherfestival.com/",
+   "affiliate": false,
+   "where": "Margam Park, Port Talbot"
   },
   {
    "name": "Isle of Wight",
@@ -661,7 +766,10 @@
    "dates": "17 to 20 June",
    "date_status": "listed",
    "start": "2027-06-17",
-   "end": "2027-06-20"
+   "end": "2027-06-20",
+   "tickets": "https://isleofwightfestival.com/",
+   "affiliate": false,
+   "where": "Newport, Isle of Wight"
   },
   {
    "name": "Junction 2",
@@ -678,7 +786,10 @@
    "dates": "Summer 2027",
    "date_status": "tbc",
    "start": null,
-   "end": null
+   "end": null,
+   "tickets": "https://www.junction2.london/",
+   "affiliate": false,
+   "where": "Boston Manor Park, London"
   },
   {
    "name": "Kelburn Garden Party",
@@ -695,7 +806,10 @@
    "dates": "1 to 5 July",
    "date_status": "listed",
    "start": "2027-07-01",
-   "end": "2027-07-05"
+   "end": "2027-07-05",
+   "tickets": "https://www.kelburngardenparty.com/",
+   "affiliate": false,
+   "where": "Fairlie, Ayrshire"
   },
   {
    "name": "Kendal Calling",
@@ -712,7 +826,10 @@
    "dates": "29 July to 1 August",
    "date_status": "listed",
    "start": "2027-07-29",
-   "end": "2027-08-01"
+   "end": "2027-08-01",
+   "tickets": "https://kendalcalling.co.uk/",
+   "affiliate": false,
+   "where": "Lowther Deer Park, Cumbria"
   },
   {
    "name": "Knockengorroch",
@@ -729,7 +846,10 @@
    "dates": "27 to 30 May",
    "date_status": "listed",
    "start": "2027-05-27",
-   "end": "2027-05-30"
+   "end": "2027-05-30",
+   "tickets": "https://www.knockengorroch.org.uk/",
+   "affiliate": false,
+   "where": "Galloway"
   },
   {
    "name": "Latitude",
@@ -746,7 +866,10 @@
    "dates": "22 to 25 July",
    "date_status": "listed",
    "start": "2027-07-22",
-   "end": "2027-07-25"
+   "end": "2027-07-25",
+   "tickets": "https://www.latitudefestival.com/",
+   "affiliate": false,
+   "where": "Henham Park, Suffolk"
   },
   {
    "name": "Leeds",
@@ -764,7 +887,10 @@
    "date_status": "official",
    "start": "2027-08-26",
    "end": "2027-08-29",
-   "date_source": "https://www.leedsfestival.com/info"
+   "date_source": "https://www.leedsfestival.com/info",
+   "tickets": "https://www.leedsfestival.com/",
+   "affiliate": false,
+   "where": "Bramham Park, Leeds"
   },
   {
    "name": "LIDO",
@@ -781,7 +907,10 @@
    "dates": "To be confirmed",
    "date_status": "tbc",
    "start": null,
-   "end": null
+   "end": null,
+   "tickets": "https://www.lidofestival.co.uk/",
+   "affiliate": false,
+   "where": "Victoria Park, London"
   },
   {
    "name": "Lindisfarne",
@@ -798,7 +927,10 @@
    "dates": "2 to 4 September",
    "date_status": "listed",
    "start": "2027-09-02",
-   "end": "2027-09-04"
+   "end": "2027-09-04",
+   "tickets": "https://www.lindisfarnefestival.com/",
+   "affiliate": false,
+   "where": "Northumberland"
   },
   {
    "name": "Live at Powderham",
@@ -824,7 +956,9 @@
     "sources": [
      "https://www.visitdevon.co.uk/blog/post/devons-biggest-ever-live-music-event-to-return-as-live-at-powderham-announces-2027-dates/"
     ]
-   }
+   },
+   "affiliate": false,
+   "where": "Powderham Castle, near Exeter"
   },
   {
    "name": "Live in Loch Goil",
@@ -842,7 +976,10 @@
    "date_status": "official",
    "start": "2027-04-30",
    "end": "2027-05-02",
-   "date_source": "https://liveinlochgoil.co.uk/"
+   "date_source": "https://liveinlochgoil.co.uk/",
+   "tickets": "https://liveinlochgoil.co.uk/",
+   "affiliate": false,
+   "where": "Argyll"
   },
   {
    "name": "Lost Village",
@@ -859,7 +996,10 @@
    "dates": "27 to 29 August",
    "date_status": "listed",
    "start": "2027-08-27",
-   "end": "2027-08-29"
+   "end": "2027-08-29",
+   "tickets": "https://lostvillagefestival.com/",
+   "affiliate": false,
+   "where": "Lincolnshire"
   },
   {
    "name": "Love Saves the Day",
@@ -876,7 +1016,10 @@
    "dates": "29 to 30 May",
    "date_status": "listed",
    "start": "2027-05-29",
-   "end": "2027-05-30"
+   "end": "2027-05-30",
+   "tickets": "https://www.lovesavestheday.org/",
+   "affiliate": false,
+   "where": "Bristol"
   },
   {
    "name": "Love Supreme",
@@ -893,7 +1036,10 @@
    "dates": "2 to 4 July",
    "date_status": "listed",
    "start": "2027-07-02",
-   "end": "2027-07-04"
+   "end": "2027-07-04",
+   "tickets": "https://www.lovesupremefestival.com/",
+   "affiliate": false,
+   "where": "Glynde, East Sussex"
   },
   {
    "name": "Lytham Festival",
@@ -910,7 +1056,10 @@
    "dates": "30 June to 4 July",
    "date_status": "listed",
    "start": "2027-06-30",
-   "end": "2027-07-04"
+   "end": "2027-07-04",
+   "tickets": "https://lythamfestival.com/",
+   "affiliate": false,
+   "where": "Lytham, Lancashire"
   },
   {
    "name": "Mighty Hoopla",
@@ -927,7 +1076,10 @@
    "dates": "5 to 6 June",
    "date_status": "listed",
    "start": "2027-06-05",
-   "end": "2027-06-06"
+   "end": "2027-06-06",
+   "tickets": "https://www.mightyhoopla.com/",
+   "affiliate": false,
+   "where": "Brockwell Park, London"
   },
   {
    "name": "Neighbourhood Weekender",
@@ -944,7 +1096,10 @@
    "dates": "29 to 30 May",
    "date_status": "listed",
    "start": "2027-05-29",
-   "end": "2027-05-30"
+   "end": "2027-05-30",
+   "tickets": "https://nbhdweekender.com/",
+   "affiliate": false,
+   "where": "Warrington"
   },
   {
    "name": "Parklife",
@@ -959,7 +1114,10 @@
    "dates": "10 to 11 July",
    "date_status": "listed",
    "start": "2027-07-10",
-   "end": "2027-07-11"
+   "end": "2027-07-11",
+   "tickets": "https://parklife.uk.com/",
+   "affiliate": false,
+   "where": "Heaton Park, Manchester"
   },
   {
    "name": "Reading",
@@ -976,7 +1134,10 @@
    "dates": "26 to 29 August",
    "date_status": "listed",
    "start": "2027-08-26",
-   "end": "2027-08-29"
+   "end": "2027-08-29",
+   "tickets": "https://www.readingfestival.com/",
+   "affiliate": false,
+   "where": "Reading, Berkshire"
   },
   {
    "name": "Reggae Land",
@@ -994,7 +1155,9 @@
    "date_status": "official",
    "start": "2027-07-31",
    "end": "2027-08-01",
-   "date_source": "https://reggaeland.co.uk/"
+   "date_source": "https://reggaeland.co.uk/",
+   "tickets": "https://reggaeland.co.uk/",
+   "affiliate": false
   },
   {
    "name": "Rewind South",
@@ -1012,7 +1175,10 @@
    "date_status": "official",
    "start": "2027-08-20",
    "end": "2027-08-22",
-   "date_source": "https://south.rewindfestival.com/info/dates-times"
+   "date_source": "https://south.rewindfestival.com/info/dates-times",
+   "tickets": "https://south.rewindfestival.com/",
+   "affiliate": false,
+   "where": "Henley-on-Thames"
   },
   {
    "name": "Rock Oyster",
@@ -1029,7 +1195,10 @@
    "dates": "29 July to 1 August",
    "date_status": "listed",
    "start": "2027-07-29",
-   "end": "2027-08-01"
+   "end": "2027-08-01",
+   "tickets": "https://www.rockoysterfestival.co.uk/",
+   "affiliate": false,
+   "where": "Cornwall"
   },
   {
    "name": "Roundhay",
@@ -1046,7 +1215,10 @@
    "dates": "27 June",
    "date_status": "partial",
    "start": "2027-06-27",
-   "end": "2027-06-27"
+   "end": "2027-06-27",
+   "tickets": "https://www.roundhayfestival.com/",
+   "affiliate": false,
+   "where": "Roundhay Park, Leeds"
   },
   {
    "name": "Shambala",
@@ -1064,7 +1236,10 @@
    "date_status": "official",
    "start": "2027-08-26",
    "end": "2027-08-29",
-   "date_source": "https://www.shambalafestival.org/faqs/"
+   "date_source": "https://www.shambalafestival.org/faqs/",
+   "tickets": "https://www.shambalafestival.org/",
+   "affiliate": false,
+   "where": "Northamptonshire"
   },
   {
    "name": "Shindig",
@@ -1081,7 +1256,10 @@
    "dates": "27 to 30 May",
    "date_status": "listed",
    "start": "2027-05-27",
-   "end": "2027-05-30"
+   "end": "2027-05-30",
+   "tickets": "https://shindigfestival.co.uk/",
+   "affiliate": false,
+   "where": "Somerset"
   },
   {
    "name": "Slam Dunk North",
@@ -1098,7 +1276,10 @@
    "dates": "29 May",
    "date_status": "listed",
    "start": "2027-05-29",
-   "end": "2027-05-29"
+   "end": "2027-05-29",
+   "tickets": "https://www.slamdunkfestival.com/",
+   "affiliate": false,
+   "where": "Leeds"
   },
   {
    "name": "Slam Dunk South",
@@ -1115,7 +1296,10 @@
    "dates": "30 May",
    "date_status": "listed",
    "start": "2027-05-30",
-   "end": "2027-05-30"
+   "end": "2027-05-30",
+   "tickets": "https://www.slamdunkfestival.com/",
+   "affiliate": false,
+   "where": "Hertfordshire"
   },
   {
    "name": "Splendour",
@@ -1132,7 +1316,9 @@
    "dates": "To be confirmed",
    "date_status": "tbc",
    "start": null,
-   "end": null
+   "end": null,
+   "tickets": "https://www.splendourfestival.com/",
+   "affiliate": false
   },
   {
    "name": "State Fayre",
@@ -1157,7 +1343,9 @@
     "sources": [
      "https://citylife.chelmsford.gov.uk/posts/tickets-on-sale-for-state-fayre-2027-at-hylands-park"
     ]
-   }
+   },
+   "tickets": "https://www.statefayre.com/",
+   "affiliate": false
   },
   {
    "name": "Steelhouse",
@@ -1174,7 +1362,10 @@
    "dates": "23 to 25 July",
    "date_status": "listed",
    "start": "2027-07-23",
-   "end": "2027-07-25"
+   "end": "2027-07-25",
+   "tickets": "https://www.steelhousefestival.com/",
+   "affiliate": false,
+   "where": "Ebbw Vale, Wales"
   },
   {
    "name": "Stendhal",
@@ -1189,7 +1380,10 @@
    "dates": "1 to 3 July",
    "date_status": "listed",
    "start": "2027-07-01",
-   "end": "2027-07-03"
+   "end": "2027-07-03",
+   "tickets": "https://www.stendhalfestival.com/",
+   "affiliate": false,
+   "where": "Limavady, Northern Ireland"
   },
   {
    "name": "Tiree Music Festival",
@@ -1206,7 +1400,10 @@
    "dates": "July, exact dates to be confirmed",
    "date_status": "tbc",
    "start": "2027-07-01",
-   "end": "2027-07-28"
+   "end": "2027-07-28",
+   "tickets": "https://tireemusicfestival.co.uk/",
+   "affiliate": false,
+   "where": "Isle of Tiree"
   },
   {
    "name": "Tramlines",
@@ -1223,7 +1420,10 @@
    "dates": "23 to 25 July",
    "date_status": "listed",
    "start": "2027-07-23",
-   "end": "2027-07-25"
+   "end": "2027-07-25",
+   "tickets": "https://tramlines.org.uk/",
+   "affiliate": false,
+   "where": "Hillsborough Park, Sheffield"
   },
   {
    "name": "TRNSMT",
@@ -1238,7 +1438,10 @@
    "dates": "To be confirmed",
    "date_status": "tbc",
    "start": null,
-   "end": null
+   "end": null,
+   "tickets": "https://trnsmtfest.com/",
+   "affiliate": false,
+   "where": "Glasgow Green, Glasgow"
   },
   {
    "name": "Truck",
@@ -1255,7 +1458,10 @@
    "dates": "22 to 25 July",
    "date_status": "listed",
    "start": "2027-07-22",
-   "end": "2027-07-25"
+   "end": "2027-07-25",
+   "tickets": "https://truckfestival.com/",
+   "affiliate": false,
+   "where": "Steventon, Oxfordshire"
   },
   {
    "name": "Victorious",
@@ -1272,7 +1478,10 @@
    "dates": "27 to 29 August",
    "date_status": "listed",
    "start": "2027-08-27",
-   "end": "2027-08-29"
+   "end": "2027-08-29",
+   "tickets": "https://www.victoriousfestival.co.uk/",
+   "affiliate": false,
+   "where": "Southsea, Portsmouth"
   },
   {
    "name": "We Out Here",
@@ -1289,7 +1498,10 @@
    "dates": "19 to 22 August",
    "date_status": "listed",
    "start": "2027-08-19",
-   "end": "2027-08-22"
+   "end": "2027-08-22",
+   "tickets": "https://weoutherefestival.com/",
+   "affiliate": false,
+   "where": "Cambridgeshire"
   },
   {
    "name": "Wilderness",
@@ -1306,7 +1518,10 @@
    "dates": "5 to 8 August",
    "date_status": "listed",
    "start": "2027-08-05",
-   "end": "2027-08-08"
+   "end": "2027-08-08",
+   "tickets": "https://www.wildernessfestival.com/",
+   "affiliate": false,
+   "where": "Cornbury Park, Oxfordshire"
   },
   {
    "name": "WOMAD",
@@ -1323,7 +1538,10 @@
    "dates": "22 to 25 July",
    "date_status": "listed",
    "start": "2027-07-22",
-   "end": "2027-07-25"
+   "end": "2027-07-25",
+   "tickets": "https://womad.co.uk/",
+   "affiliate": false,
+   "where": "Charlton Park, Wiltshire"
   },
   {
    "name": "Wychwood",
@@ -1341,7 +1559,10 @@
    "dates": "4 to 6 June",
    "date_status": "listed",
    "start": "2027-06-04",
-   "end": "2027-06-06"
+   "end": "2027-06-06",
+   "tickets": "https://wychwoodfestival.com/",
+   "affiliate": false,
+   "where": "Cheltenham Racecourse"
   },
   {
    "name": "Y Not",
@@ -1360,7 +1581,10 @@
    "start": "2027-07-29",
    "end": "2027-08-01",
    "date_note": "The official FAQ has given conflicting dates. Partner information says 29 July to 1 August.",
-   "date_source": "https://ynotfestival.com/faqs/"
+   "date_source": "https://ynotfestival.com/faqs/",
+   "tickets": "https://ynotfestival.com/",
+   "affiliate": false,
+   "where": "Pikehall, Derbyshire"
   }
  ],
  "_criteria": {
@@ -1375,5 +1599,6 @@
    "Audience of 10,000 or more, shown by reliable attendance, ticket sales or capacity evidence"
   ],
   "note": "New festivals need an inclusion record (evidence and sources). Festivals listed before 29 November 2026 came from Sid's register and stay in even if they are under 10,000 (Sid, 29 Nov 2026). Don't flag them for size. Sid may also add smaller festivals on request."
- }
+ },
+ "_tickets": "Festivals page (/festivals/) fields. tickets: where the Get tickets button goes. Use the festival's own site or an official seller, never resale sites. affiliate: true only when the tickets link carries RaveSafe's affiliate ID, which adds the Ad tag and the sponsored link setting. where: town or area, from earlier editions, check it each year. A festival with no tickets link shows 'Ticket link to follow'."
 }

@@ -3,11 +3,12 @@
 Each festival gets a card with its info year, summary, official links and dates.
 No scores or rankings. Missing information is never shown as "unavailable".
 """
-import json, re, html
+import json, re, html, datetime
 from pathlib import Path
 
 DATA = Path(__file__).parent / "data" / "festivals.json"
 SHORTCODE = re.compile(r"\{\{\s*festivals\s*\}\}")
+LISTINGS = re.compile(r"\{\{\s*festival_listings\s*\}\}")
 GROUPS = {
     "2027": ("2027 info found", "fest__badge--2027"),
     "2026": ("2026 info only", "fest__badge--2026"),
@@ -31,6 +32,20 @@ def months_of(f):
         return []
     a, b = int(f["start"][5:7]), int(f["end"][5:7])
     return list(range(a, b + 1))
+
+
+def ticket_button(f, cls="btn btn--lime", quiet=False):
+    """Get tickets button. Affiliate links carry an Ad tag and rel=sponsored. Nothing for cancelled festivals."""
+    if f.get("date_status") == "cancelled":
+        return ""
+    e = html.escape
+    if not f.get("tickets"):
+        return "" if quiet else '<p class="note">Ticket link to follow.</p>'
+    ad = f.get("affiliate") is True
+    rel = "sponsored noopener" if ad else "noopener"
+    tag = '<span class="tix__ad">Ad</span>' if ad else ""
+    return (f'<a class="{cls} tix" href="{e(f["tickets"])}" target="_blank" rel="{rel}">Get tickets{tag}'
+            f'<span class="visually-hidden">, {e(f["name"])}{", affiliate link" if ad else ""} (opens in a new tab)</span></a>')
 
 
 def load():
@@ -85,7 +100,7 @@ def card(f):
     <div><dt>Last checked</dt><dd>{e(f['checked'].capitalize() if f['checked'] == 'pending' else f['checked'])}</dd></div>
     <div><dt>Last updated</dt><dd>{e(f['updated'])}</dd></div>
   </dl>
-  <div class="fest__links">{links}</div>
+  <div class="fest__links">{links}{ticket_button(f, "btn btn--ghost", quiet=True)}</div>
   <p class="fest__report"><a href="{REPORT}{subject}">Report outdated info for {e(f['name'])}</a></p>
 </article>"""
 
@@ -135,3 +150,63 @@ def renderer():
     cards = "\n".join(card(f) for f in data)
     block = f'{controls}\n<div class="fest-list">\n{cards}\n</div>'
     return (lambda m: block), len(data)
+
+
+# ---------- Festivals page (/festivals/): date order, small cards, Get tickets ----------
+SHORT_DATE = {"official": "Confirmed by the organiser", "listed": "Not yet confirmed by the organiser",
+              "partial": "Some dates only", "conflicting": "Sources disagree, check with the festival"}
+
+
+def length(f):
+    """'3 days' for a normal weekend. Blank for one-off series spread over weeks."""
+    if not f.get("start") or f.get("date_status") == "partial":
+        return ""
+    a = datetime.date.fromisoformat(f["start"]); b = datetime.date.fromisoformat(f["end"])
+    n = (b - a).days + 1
+    if n > 6:
+        return ""
+    return "1 day" if n == 1 else f"{n} days"
+
+
+def small_card(f):
+    e = html.escape
+    bits = [f'<strong>{e(f["dates"])}</strong>' if f.get("start") else '<strong>Dates to be announced</strong>']
+    if length(f):
+        bits.append(e(length(f)))
+    where = f'<p class="tix-card__where">{e(f["where"])}</p>' if f.get("where") else ""
+    status = f'<p class="tix-card__status">{e(SHORT_DATE[f["date_status"]])}</p>' if f.get("date_status") in SHORT_DATE else ""
+    return f"""<article class="tix-card" id="tix-{e(f['slug'])}" aria-labelledby="tix-{e(f['slug'])}-name">
+  <h4 id="tix-{e(f['slug'])}-name">{e(f['name'])}</h4>
+  {where}
+  <p class="tix-card__when">{" · ".join(bits)}</p>
+  {status}
+  <div class="tix-card__actions">{ticket_button(f)}<a class="btn btn--ghost" href="/festival-access/#fest-{e(f['slug'])}">Access info<span class="visually-hidden">, {e(f['name'])}</span></a></div>
+</article>"""
+
+
+def listings_renderer(today=None):
+    """Upcoming festivals by month, soonest first. Finished and cancelled ones drop off, no-date ones go last."""
+    today = today or datetime.date.today()
+    data = load()
+    dated = sorted((f for f in data if f.get("start") and f.get("date_status") != "cancelled"
+                    and datetime.date.fromisoformat(f["end"]) >= today),
+                   key=lambda f: (f["start"], f["name"].lower()))
+    tbc = [f for f in data if not f.get("start") and f.get("date_status") != "cancelled"]
+    out, month = [], None
+    for f in dated:
+        m = f["start"][:7]
+        if m != month:
+            if month:
+                out.append("</div></section>")
+            month = m
+            label = f'{MONTHS[int(m[5:]) - 1]} {m[:4]}'
+            out.append(f'<section class="tix-month" aria-labelledby="tix-m-{m}"><h3 id="tix-m-{m}" class="tix-month__title">{label}</h3><div class="tix-list">')
+        out.append(small_card(f))
+    if month:
+        out.append("</div></section>")
+    if tbc:
+        out.append('<section class="tix-month" aria-labelledby="tix-m-tbc"><h3 id="tix-m-tbc" class="tix-month__title">Dates to be announced</h3><div class="tix-list">')
+        out.extend(small_card(f) for f in tbc)
+        out.append("</div></section>")
+    block = "\n".join(out)
+    return (lambda m: block), len(dated) + len(tbc)

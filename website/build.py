@@ -124,6 +124,24 @@ DISCLAIMER = ('<aside class="disclaimer" aria-label="Medical disclaimer"><div cl
               'or call <a href="tel:999">999</a>.</p></div></aside>')
 
 
+EXT_LINK = re.compile(r'<a\b([^>]*?)href="(https?://[^"]+)"([^>]*)>')
+
+
+def new_tab(page_html):
+    """Site rule: every external link opens in a new tab, so it's easy to get back to the site."""
+    def fix(m):
+        before, url, after = m.groups()
+        if "ravesafecommunity.com" in url.split("/")[2]:
+            return m.group(0)
+        attrs = before + after
+        if "target=" not in attrs:
+            after += ' target="_blank"'
+        if "rel=" not in attrs:
+            after += ' rel="noopener"'
+        return f'<a{before}href="{url}"{after}>'
+    return EXT_LINK.sub(fix, page_html)
+
+
 def read_page(p):
     text = p.read_text()
     m = re.match(r"---\n(.*?)\n---\n", text, re.S)
@@ -193,6 +211,8 @@ def build():
     # Check Heads Up first, so a bad entry stops the build before anything is touched
     fest_render, fest_count = festivals.renderer()
     print(f"Festival access directory: {fest_count} festivals")
+    tix_render, tix_count = festivals.listings_renderer()
+    print(f"Festivals page: {tix_count} upcoming festivals")
     hu_render, hu_live, hu_old = headsup.renderer()
     print(f"Heads Up: {hu_live} approved, {hu_old} archived (drafts are never shown)")
     if DIST.exists():
@@ -217,7 +237,8 @@ def build():
             body = body.replace("{{ disclaimer }}", "").rstrip() + "\n" + DISCLAIMER + "\n"
         body = headsup.SHORTCODE.sub(hu_render, body)
         body = festivals.SHORTCODE.sub(fest_render, body)
-        body = body.replace("{{ festival_count }}", str(fest_count))
+        body = festivals.LISTINGS.sub(tix_render, body)
+        body = body.replace("{{ festival_count }}", str(fest_count)).replace("{{ upcoming_count }}", str(tix_count))
         body = PHOTO_RE.sub(lambda m: photo(m.group(1), m.group(2) or "card", m.group(3) or ""), body)
         page = (layout.replace("{{ content }}", body)
                 .replace("{{ title }}", html.escape(meta["title"]))
@@ -226,6 +247,7 @@ def build():
                 .replace("{{ logo }}", logo)
                 .replace("{{ misk_photo }}", misk_photo)
                 .replace("{{ robots }}", '<meta name="robots" content="noindex">\n' if meta.get("robots") == "noindex" else ""))
+        page = new_tab(page)
         # Mark the current page in the menu
         page = page.replace(f'data-nav href="{path}"', f'data-nav href="{path}" aria-current="page"')
         out = DIST / "404.html" if path == "/404/" else (DIST / path.strip("/") / "index.html" if path != "/" else DIST / "index.html")
