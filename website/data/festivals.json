@@ -318,6 +318,32 @@
    "end": "2027-08-01"
   },
   {
+   "name": "City Splash",
+   "slug": "city-splash",
+   "group": "2027",
+   "status": "2027 event listed. Brockwell Live access page updated for 2027",
+   "update": "2027 access requests not open yet.",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Part of Brockwell Live. Use a free Brockwell Live Digital Access Pass or a Nimbus Access Card. Free PA tickets need a +1 symbol. Bookable viewing platforms at four stages, accessible toilets with no Radar key needed, a Changing Places toilet at the Access Hub and BSL on the main stage. Mostly grass, which can get muddy. Requests close two weeks before. Access contact access@city-splash.com.",
+   "links": [
+    "https://www.city-splash.com/accessibility",
+    "https://www.brockwell-live.com/access"
+   ],
+   "dates": "31 May",
+   "date_status": "listed",
+   "start": "2027-05-31",
+   "end": "2027-05-31",
+   "date_source": "https://www.skiddle.com/news/all/City-Splash-announces-major-2027-lineup-with-Damian-Marley-and-more/62092/",
+   "inclusion": {
+    "added": "29 November 2026",
+    "capacity": "29,999 licensed capacity per Brockwell Live day (Lambeth post-event report 2025). Over 30,000 reported at City Splash 2026",
+    "sources": [
+     "https://event.microsites.lambeth.gov.uk//sites/default/files/2025-11/Post%20Event%20Report%20Brockwell%20Live%202025_0.pdf"
+    ]
+   }
+  },
+  {
    "name": "Creamfields",
    "slug": "creamfields",
    "group": "earlier",
@@ -334,6 +360,32 @@
    "start": "2027-08-26",
    "end": "2027-08-29",
    "date_source": "https://creamfields.com/info/when-is-the-festival/"
+  },
+  {
+   "name": "Cross The Tracks",
+   "slug": "cross-the-tracks",
+   "group": "2027",
+   "status": "2027 event confirmed. Brockwell Live access page updated for 2027",
+   "update": "2027 access requests not open yet.",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Part of Brockwell Live. Use a free Brockwell Live Digital Access Pass or a Nimbus Access Card. Free PA tickets need a +1 symbol. Bookable viewing platforms at four stages, accessible toilets with no Radar key needed, a Changing Places toilet at the Access Hub and BSL on the main stage. Requests close two weeks before. Access contact access@xthetracks.com.",
+   "links": [
+    "https://www.brockwell-live.com/access",
+    "https://xthetracks.com/faqs"
+   ],
+   "dates": "30 May",
+   "date_status": "official",
+   "start": "2027-05-30",
+   "end": "2027-05-30",
+   "date_source": "https://xthetracks.com/",
+   "inclusion": {
+    "added": "29 November 2026",
+    "capacity": "29,999 capacity in 2025 (Lambeth post-event report)",
+    "sources": [
+     "https://event.microsites.lambeth.gov.uk//sites/default/files/2025-11/Post%20Event%20Report%20Brockwell%20Live%202025_0.pdf"
+    ]
+   }
   },
   {
    "name": "Deer Shed",
@@ -749,6 +801,32 @@
    "end": "2027-09-04"
   },
   {
+   "name": "Live at Powderham",
+   "slug": "live-at-powderham",
+   "group": "earlier",
+   "status": "Latest access listing. 2027 not independently confirmed",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Uses Nimbus, with its own Digital Access Pass. Depending on your access symbols, facilities can include an essential companion ticket, a ground level viewing area, accessible toilets, an accessible entrance lane, accessible bars and accessible parking. The viewing area is first come, first served and can fill up. Camping is available.",
+   "links": [
+    "https://www.accesscard.online/find-a-provider/live-nation/powderham-presents/",
+    "https://liveatpowderham.com/"
+   ],
+   "dates": "24 to 27 June",
+   "date_status": "listed",
+   "start": "2027-06-24",
+   "end": "2027-06-27",
+   "date_source": "https://www.visitdevon.co.uk/blog/post/devons-biggest-ever-live-music-event-to-return-as-live-at-powderham-announces-2027-dates/",
+   "inclusion": {
+    "added": "29 November 2026",
+    "capacity": "25,000 capacity per show. 140,000 visitors across four shows in 2026 (organiser via Visit Devon)",
+    "sources": [
+     "https://www.visitdevon.co.uk/blog/post/devons-biggest-ever-live-music-event-to-return-as-live-at-powderham-announces-2027-dates/"
+    ]
+   }
+  },
+  {
    "name": "Live in Loch Goil",
    "slug": "live-in-loch-goil",
    "group": "2027",
@@ -1057,6 +1135,31 @@
    "end": null
   },
   {
+   "name": "State Fayre",
+   "slug": "state-fayre",
+   "group": "2026",
+   "status": "2026 reference. 2027 not confirmed",
+   "update": "",
+   "checked": "29 November 2026",
+   "updated": "29 November 2026",
+   "summary": "Camping festival in Hylands Park, Chelmsford, from Festival Republic. There is no separate access ticket. Buy a standard ticket, then apply for accessible facilities, including essential companion tickets, through the festival's accessibility page. Full facility details still need checking.",
+   "links": [
+    "https://www.statefayre.com/information/accessibility"
+   ],
+   "dates": "18 to 20 June",
+   "date_status": "official",
+   "start": "2027-06-18",
+   "end": "2027-06-20",
+   "date_source": "https://www.statefayre.com/",
+   "inclusion": {
+    "added": "29 November 2026",
+    "capacity": "Tens of thousands across three days at the 2026 debut (Chelmsford City Council)",
+    "sources": [
+     "https://citylife.chelmsford.gov.uk/posts/tickets-on-sale-for-state-fayre-2027-at-hylands-park"
+    ]
+   }
+  },
+  {
    "name": "Steelhouse",
    "slug": "steelhouse",
    "group": "2027",
@@ -1259,5 +1362,18 @@
    "date_note": "The official FAQ has given conflicting dates. Partner information says 29 July to 1 August.",
    "date_source": "https://ynotfestival.com/faqs/"
   }
- ]
+ ],
+ "_criteria": {
+  "set_by": "Sid, 29 November 2026",
+  "rules": [
+   "Held within the UK",
+   "Primarily outdoors",
+   "Music is the main attraction",
+   "Open to the general public",
+   "Confirmed event for the current season (2027 now, rolls forward each year)",
+   "Verifiable official website or organiser",
+   "Audience of 10,000 or more, shown by reliable attendance, ticket sales or capacity evidence"
+  ],
+  "note": "New festivals need an inclusion record (evidence and sources). Festivals listed before 29 November 2026 came from Sid's register and have not all been checked against these rules."
+ }
 }
