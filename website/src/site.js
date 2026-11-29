@@ -222,7 +222,7 @@
   });
 })();
 
-// Mobile menu toggle
+// Menu toggle (all screen sizes)
 (function () {
   var btn = document.querySelector('.menu-btn');
   var nav = document.getElementById('site-nav');
@@ -230,6 +230,15 @@
   btn.addEventListener('click', function () {
     var open = nav.classList.toggle('is-open');
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  // Close when a link is chosen or on a click outside the menu
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest('a')) { nav.classList.remove('is-open'); btn.setAttribute('aria-expanded', 'false'); }
+  });
+  document.addEventListener('click', function (e) {
+    if (nav.classList.contains('is-open') && !nav.contains(e.target) && !btn.contains(e.target)) {
+      nav.classList.remove('is-open'); btn.setAttribute('aria-expanded', 'false');
+    }
   });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && nav.classList.contains('is-open')) {
