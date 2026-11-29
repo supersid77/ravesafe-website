@@ -15,7 +15,7 @@
   "position": "center 40%"
  },
  "friend-fanning-hot-friend": {
-  "alt": "Woman fanning a hot, tired friend sat against a fence at a sunny festival, water bottle in his hand",
+  "alt": "Woman fanning an overheated friend sat against a fence at a sunny festival, a water bottle in his hand",
   "position": "center 35%"
  },
  "drinking-water-hot-day": {
@@ -31,13 +31,13 @@
   "alt": "Group of friends taking a selfie at a festival, Pride flag behind them"
  },
  "friends-checking-on-mate": {
-  "alt": "Friends gathered round a mate on the grass at a festival, one in a yellow raincoat kneeling to check on him"
+  "alt": "Friends checking on a mate who's unwell on the grass at a festival, one kneeling beside him in a yellow raincoat"
  },
  "raver-inflatable-unicorn": {
   "alt": "Raver in sunglasses, arms up, riding an inflatable unicorn at night"
  },
  "crowd-blue-pink-lights": {
-  "alt": ""
+  "alt": "Festival crowd dancing under blue and pink stage lights"
  },
  "nikki-night-festival": {
   "alt": "Nikki in glitter face paint, sipping a drink through a straw in front of a lit-up festival stage"
@@ -77,7 +77,7 @@
   "position": "center 30%"
  },
  "whats-in-the-bag": {
-  "alt": "Festival kit laid out on a bed: holdall, tent, sleeping bag, wellies, first aid kit, water bottles, sun cream, power bank, snacks, ticket and a phone showing a festival QR code",
+  "alt": "Festival packing list laid out on a bed: tent, sleeping bag, wellies, first aid kit, water, sun cream, power bank and ticket",
   "quality": 66
  },
  "miss-k": {
@@ -89,13 +89,13 @@
   "note": "Ketaverse artwork for the gateway page"
  },
  "friends-fans-sunglasses": {
-  "alt": "Two friends in sunglasses grinning at a sunny outdoor party, holding up black hand fans"
+  "alt": "Two friends in sunglasses grinning at a sunny outdoor festival, holding up black hand fans"
  },
  "crowd-in-tent": {
   "alt": "Packed crowd dancing under the lights in a big festival tent"
  },
  "lost-property-cabin": {
-  "alt": "Festivalgoers at the lost property cabin at night, under a big Lost Property sign",
+  "alt": "Festivalgoers queuing at a festival lost property cabin at night, under a big Lost Property sign",
   "position": "center 15%"
  },
  "glitter-peace-sign": {
@@ -125,7 +125,7 @@
   "position": "center 12%"
  },
  "ravesafe-unicorn": {
-  "alt": "",
+  "alt": "RaveSafe Community unicorn logo",
   "note": "Header logo. Decorative here because the link already says RaveSafe Community home. Cleaned and colour-matched copy of unicorn-lime-transparent-512.png"
  },
  "festival-group-selfie": {
@@ -137,7 +137,7 @@
   "position": "center 60%"
  },
  "child-on-shoulders-crowd": {
-  "alt": "Young girl cheering on an adult's shoulders with her arms in the air, in a crowd at a night-time party",
+  "alt": "Young girl cheering on an adult's shoulders with her arms in the air, in a crowd at a night-time music festival",
   "position": "center 30%"
  },
  "friends-arm-in-arm-ibiza": {
@@ -145,32 +145,32 @@
   "position": "center 40%"
  },
  "inflatable-unicorn-festival": {
-  "alt": "Woman in sunglasses riding an inflatable unicorn with her arms in the air at a festival at night",
+  "alt": "Woman in sunglasses riding an inflatable unicorn with her arms in the air at a music festival at night",
   "position": "center 45%"
  },
  "friends-group-selfie-rainbow-flag": {
-  "alt": "Big group of friends smiling together for a selfie in a busy crowd at an outdoor party, with a rainbow flag behind them",
+  "alt": "Big group of friends smiling for a selfie in a busy crowd at an outdoor music festival, with a rainbow flag behind them",
   "position": "center 40%"
  },
  "team-jimmy": {
-  "alt": "Jimmy, RaveSafe founder, smiling in sunglasses"
+  "alt": "Jimmy, founder of RaveSafe Community, smiling in sunglasses"
  },
  "team-jo": {
-  "alt": "Jo, RaveSafe marketing lead, smiling in a camouflage cap"
+  "alt": "Jo, marketing lead at RaveSafe Community, smiling in a camouflage cap"
  },
  "team-simon": {
-  "alt": "Simon, who runs RaveSafe's systems, smiling in sunglasses"
+  "alt": "Simon, who runs the systems at RaveSafe Community, smiling in sunglasses"
  },
  "ravesafe-team-beach": {
-  "alt": "The RaveSafe crew and friends gathered round a fire on the beach at sunset, with a dog in front",
+  "alt": "The RaveSafe Community crew and friends round a fire on the beach at sunset, on launch day, with a dog in front",
   "position": "center 60%"
  },
  "dj-booth-view-packed-club": {
-  "alt": "Black and white view from behind the DJ booth, the DJ pointing up at a packed club with hands in the air on the floor and the balcony",
+  "alt": "View from behind the DJ booth over a packed club crowd with hands in the air, in black and white",
   "position": "center 55%"
  },
  "festival-field-wheelchair-user": {
-  "alt": "Festivalgoers relaxing on the grass on a sunny day, with a wheelchair user among the crowd",
+  "alt": "Festivalgoers relaxing on the grass at a sunny outdoor music festival, with a wheelchair user among the crowd",
   "position": "center 45%",
   "quality": 64
  }
