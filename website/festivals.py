@@ -157,7 +157,7 @@ def renderer():
   </div>
   <button class="btn btn--ctl" type="reset">Clear</button>
 </form>
-<div class="tix-bar"><p class="fest-count" id="fest-count" aria-live="polite">{len(data)} festivals. Open a month to see them.</p>
+<div class="tix-bar"><p class="fest-count" id="fest-count" aria-live="polite"></p>
 <button class="btn btn--ctl tix-toggle" type="button" data-fest-all hidden>Open all months</button></div>
 <p class="note" id="fest-none" hidden>No festivals match that. Try a different word, or clear the search. A festival not being listed doesn't mean it has no access provision.</p>"""
     out = [controls, '<div class="tix-months">']
@@ -258,7 +258,7 @@ def listings_renderer(today=None):
   </div>
   <button class="btn btn--ctl" type="reset">Clear</button>
 </form>
-<div class="tix-bar"><p class="fest-count" id="tix-total" aria-live="polite">{len(dated) + len(tbc)} festivals. Open a month to see them.</p>
+<div class="tix-bar"><p class="fest-count" id="tix-total" aria-live="polite"></p>
 <button class="btn btn--ctl tix-toggle" type="button" data-tix-all hidden>Open all months</button></div>
 <p class="note" id="tix-none" hidden>No festivals match that. Try a different word, or clear the search.</p>"""
     out.insert(0, controls + '\n<div class="tix-months">')
