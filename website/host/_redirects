@@ -15,19 +15,19 @@
 # Shop not built yet
 /shop/                    /                                   301
 
-# Ketaverse planets now live on their own site.
-# Point each at its planet once entertheketaverse.com has its page addresses.
-/planet-plush-intro/      https://entertheketaverse.com/      301
-/planet-drift-intro/      https://entertheketaverse.com/      301
-/planet-x-intro/          https://entertheketaverse.com/      301
-/planet-kg-intro/         https://entertheketaverse.com/      301
-/planet-rubble-intro/     https://entertheketaverse.com/      301
-/planet-myco-intro/       https://entertheketaverse.com/      301
-/planet-woah-intro/       https://entertheketaverse.com/      301
-/planet-vibe-intro/       https://entertheketaverse.com/      301
-/planet-beve-intro/       https://entertheketaverse.com/      301
-/planet-420-intro/        https://entertheketaverse.com/      301
-/planet-plush             https://entertheketaverse.com/      301
+# Ketaverse planets: coming soon page for now (temporary, 302).
+# When entertheketaverse.com is live, point each at its planet and change to 301.
+/planet-plush-intro/      /the-ketaverse/                     302
+/planet-drift-intro/      /the-ketaverse/                     302
+/planet-x-intro/          /the-ketaverse/                     302
+/planet-kg-intro/         /the-ketaverse/                     302
+/planet-rubble-intro/     /the-ketaverse/                     302
+/planet-myco-intro/       /the-ketaverse/                     302
+/planet-woah-intro/       /the-ketaverse/                     302
+/planet-vibe-intro/       /the-ketaverse/                     302
+/planet-beve-intro/       /the-ketaverse/                     302
+/planet-420-intro/        /the-ketaverse/                     302
+/planet-plush             /the-ketaverse/                     302
 
 # About page has a clean address now
 /about-us-2/              /about-us/                          301
