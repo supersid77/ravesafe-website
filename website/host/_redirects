@@ -1,3 +1,6 @@
+# The old test address goes to the real domain, so Google only sees one copy of the site.
+https://ravesafecommunity.netlify.app/*   https://ravesafecommunity.com/:splat   301!
+
 # Old WordPress addresses -> new homes. 301 = moved for good, so Google passes the ranking across.
 # Old merged pages, the About page, the shop, planets and old PDF links.
 

@@ -261,8 +261,12 @@ def fetch_feed(src, limit):
 
 def is_preview():
     """True on the netlify.app test site and local builds. False once the real domain is live."""
-    url = os.environ.get("URL", "")
-    return not os.environ.get("NETLIFY") or "netlify.app" in url
+    # The real domain went live on 4 Dec 2026. Netlify production builds are the live site,
+    # and the netlify.app address now redirects to ravesafecommunity.com (see host/_redirects).
+    # Local builds and deploy previews stay out of search engines.
+    if not os.environ.get("NETLIFY"):
+        return True
+    return os.environ.get("CONTEXT", "production") != "production"
 
 
 def shown(src):
