@@ -628,3 +628,14 @@ fieldset.field legend { font-size: 14px; font-weight: 700; margin-bottom: 8px; p
 .kv-wait a.who { text-decoration: none; color: inherit; }
 .kv-wait a.who h3 { color: var(--white); }
 .kv-wait a.who:hover { border-color: var(--lime); }
+
+/* ---------- Visiting from abroad: Book your trip ---------- */
+.trip { background: var(--panel); border: 1.5px solid var(--lime); border-radius: 20px; padding: clamp(22px, 3vw, 34px); display: grid; gap: 22px; }
+.trip__steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); counter-reset: trip; }
+.trip__step { counter-increment: trip; background: var(--night); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; display: grid; gap: 8px; align-content: start; }
+.trip__step::before { content: counter(trip); width: 40px; height: 40px; border-radius: 999px; display: grid; place-items: center; background: var(--lime); color: var(--night); font-family: var(--font-head); font-size: 22px; }
+.trip__step h3 { font-size: 19px; font-weight: 800; margin: 0; }
+.trip__step p { margin: 0; color: var(--mist); font-size: 15px; }
+.trip__step .btn, .trip__btns { margin-top: 6px; justify-self: start; }
+.trip__btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.trip__btns .btn { margin-top: 0; }
