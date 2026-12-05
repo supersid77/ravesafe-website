@@ -125,6 +125,7 @@ DISCLAIMER = ('<aside class="disclaimer" aria-label="Medical disclaimer"><div cl
               'or call <a href="tel:999">999</a>.</p></div></aside>')
 
 
+AFFILIATE_ONLY = re.compile(r"<!-- affiliate-only -->(.*?)<!-- /affiliate-only -->", re.S)
 EXT_LINK = re.compile(r'<a\b([^>]*?)href="(https?://[^"]+)"([^>]*)>')
 
 
@@ -235,6 +236,9 @@ def build():
     fest_render, fest_count = festivals.renderer()
     print(f"Festival accessibility directory: {fest_count} festivals")
     tix_render, tix_count = festivals.listings_renderer()
+    # Affiliate notes only show once at least one festival has an affiliate ticket link
+    has_affiliate = any(f.get("affiliate") is True for f in festivals.load())
+    print(f"Affiliate notes: {'shown' if has_affiliate else 'hidden, no affiliate links yet'}")
     print(f"Festivals page: {tix_count} upcoming festivals")
     hu_render, hu_live, hu_old = headsup.renderer()
     print(f"Heads Up: {hu_live} approved, {hu_old} archived (drafts are never shown)")
@@ -260,6 +264,7 @@ def build():
             body = body.replace("{{ disclaimer }}", "").rstrip() + "\n" + DISCLAIMER + "\n"
         body = headsup.SHORTCODE.sub(hu_render, body)
         body = festivals.SHORTCODE.sub(fest_render, body)
+        body = AFFILIATE_ONLY.sub((lambda m: m.group(1)) if has_affiliate else "", body)
         body = festivals.LISTINGS.sub(tix_render, body)
         body = body.replace("{{ festival_count }}", str(fest_count)).replace("{{ upcoming_count }}", str(tix_count))
         body = PHOTO_RE.sub(lambda m: photo(m.group(1), m.group(2) or "card", m.group(3) or ""), body)
