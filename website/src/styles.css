@@ -639,3 +639,6 @@ fieldset.field legend { font-size: 14px; font-weight: 700; margin-bottom: 8px; p
 .trip__step .btn, .trip__btns { margin-top: 6px; justify-self: start; }
 .trip__btns { display: flex; flex-wrap: wrap; gap: 8px; }
 .trip__btns .btn { margin-top: 0; }
+
+/* Small raised trade mark sign in big headings */
+sup.tm { font-size: 0.4em; vertical-align: 0.95em; line-height: 0; margin-left: 0.04em; }
