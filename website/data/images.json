@@ -15,7 +15,7 @@
   "position": "center 40%"
  },
  "friend-fanning-hot-friend": {
-  "alt": "Woman fanning an overheated friend sat against a fence at a sunny festival, a water bottle in his hand",
+  "alt": "Woman fanning an overheated friend sat against a fence at a sunny festival",
   "position": "center 35%"
  },
  "drinking-water-hot-day": {
@@ -31,7 +31,7 @@
   "alt": "Group of friends taking a selfie at a festival, Pride flag behind them"
  },
  "friends-checking-on-mate": {
-  "alt": "Friends checking on a mate who's unwell on the grass at a festival, one kneeling beside him in a yellow raincoat"
+  "alt": "Friends checking on an unwell mate lying on the grass at a festival"
  },
  "raver-inflatable-unicorn": {
   "alt": "Raver in sunglasses, arms up, riding an inflatable unicorn at night"
@@ -77,11 +77,11 @@
   "position": "center 30%"
  },
  "whats-in-the-bag": {
-  "alt": "Festival packing list laid out on a bed: tent, sleeping bag, wellies, first aid kit, water, sun cream, power bank and ticket",
+  "alt": "Festival kit on a bed: tent, sleeping bag, wellies, first aid kit, water, sun cream and ticket",
   "quality": 66
  },
  "miss-k": {
-  "alt": "Illustration of Miss K, RaveSafe's harm reduction mentor, cheering in a festival crowd with a drink in her hand",
+  "alt": "Illustration of Miss K, RaveSafe's harm reduction mentor, cheering in a festival crowd",
   "position": "center 15%"
  },
  "ketaverse-map": {
@@ -99,7 +99,7 @@
   "position": "center 15%"
  },
  "glitter-peace-sign": {
-  "alt": "Woman in glitter face paint pulling a surprised face and making a peace sign next to a friend, under red club lights"
+  "alt": "Woman in glitter face paint making a peace sign next to a friend under red club lights"
  },
  "couple-club-lights": {
   "alt": "Couple posing together in a club under red and blue lights"
@@ -118,7 +118,7 @@
   "pad": "16:10"
  },
  "ketamine-word-cloud": {
-  "alt": "Word cloud with ketamine in the middle, surrounded by words like powder, illegal, addiction and depression"
+  "alt": "Word cloud around ketamine with words like powder, illegal, addiction and depression"
  },
  "three-friends-night-out": {
   "alt": "Man in a Lacoste t-shirt posing between two women in lace outfits on a busy street at night",
@@ -137,7 +137,7 @@
   "position": "center 60%"
  },
  "child-on-shoulders-crowd": {
-  "alt": "Young girl cheering on an adult's shoulders with her arms in the air, in a crowd at a night-time music festival",
+  "alt": "Young girl cheering on an adult's shoulders in a crowd at a night-time music festival",
   "position": "center 30%"
  },
  "friends-arm-in-arm-ibiza": {
@@ -145,11 +145,11 @@
   "position": "center 40%"
  },
  "inflatable-unicorn-festival": {
-  "alt": "Woman in sunglasses riding an inflatable unicorn with her arms in the air at a music festival at night",
+  "alt": "Woman in sunglasses riding an inflatable unicorn at a music festival at night",
   "position": "center 45%"
  },
  "friends-group-selfie-rainbow-flag": {
-  "alt": "Big group of friends smiling for a selfie in a busy crowd at an outdoor music festival, with a rainbow flag behind them",
+  "alt": "Big group of friends taking a selfie at an outdoor music festival, a rainbow flag behind them",
   "position": "center 40%"
  },
  "team-jimmy": {
@@ -162,7 +162,7 @@
   "alt": "Simon, who runs the systems at RaveSafe Community, smiling in sunglasses"
  },
  "ravesafe-team-beach": {
-  "alt": "The RaveSafe Community crew and friends round a fire on the beach at sunset, on launch day, with a dog in front",
+  "alt": "The RaveSafe Community crew and friends round a beach fire at sunset on launch day",
   "position": "center 60%"
  },
  "dj-booth-view-packed-club": {
@@ -170,7 +170,7 @@
   "position": "center 55%"
  },
  "festival-field-wheelchair-user": {
-  "alt": "Festivalgoers relaxing on the grass at a sunny outdoor music festival, with a wheelchair user among the crowd",
+  "alt": "Festivalgoers relaxing on the grass at a sunny music festival, a wheelchair user among them",
   "position": "center 45%",
   "quality": 64
  },
