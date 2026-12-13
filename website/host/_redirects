@@ -36,6 +36,14 @@ https://ravesafecommunity.netlify.app/*   https://ravesafecommunity.com/:splat  
 /about-us-2/              /about-us/                          301
 /about-us-2               /about-us/                          301
 
+# Old WordPress pages Google still showed in Search Console (13 Dec 2026)
+/community-stories-2/     /community-stories/                 301
+/community-stories-2      /community-stories/                 301
+/whats-coming/            /festivals/                         301
+/whats-coming             /festivals/                         301
+/wishsuite/               /                                   301
+/wishsuite                /                                   301
+
 # Old download links (WordPress uploads) -> clean PDF names
 /wp-content/uploads/2026/02/Advice_for_Parents__Caregivers_-_Ketamine_Explained_MASTER.pdf  /downloads/parents-guide-ketamine.pdf  301
 /wp-content/uploads/2026/02/Advice-for-Parents-Caregivers-Cocaine-Explained-FINAL-MASTER.pdf  /downloads/parents-guide-cocaine.pdf  301
