@@ -344,21 +344,22 @@
    "name": "Cambridge Folk Festival",
    "slug": "cambridge-folk-festival",
    "group": "earlier",
-   "status": "Latest policy. 2027 applicability to confirm",
+   "status": "Access page undated. 2027 event confirmed",
    "update": "",
-   "checked": "29 November 2026",
-   "updated": "29 November 2026",
-   "summary": "Accessible camping needs can be discussed with cffaccessibility@cambridge.gov.uk. Trailer tent access pass may be needed.",
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
+   "summary": "Access team at cffaccessibility@cambridge.gov.uk for camping and other needs. Raised, ramped viewing platforms at Stages 1 and 2, first come first served. Changing Places toilet at Cherry Hinton Hall, reserved accessible caravan spaces and a taxi drop-off 250m from the main entrance.",
    "links": [
     "https://www.cambridgefolkfestival.co.uk/your-visit/accessibility-page"
    ],
    "dates": "30 July to 1 August",
-   "date_status": "listed",
+   "date_status": "official",
    "start": "2027-07-30",
    "end": "2027-08-01",
    "tickets": "https://www.cambridgefolkfestival.co.uk/",
    "affiliate": false,
-   "where": "Cherry Hinton Hall, Cambridge"
+   "where": "Cherry Hinton Hall, Cambridge",
+   "date_source": "https://www.cambridgefolkfestival.co.uk/"
   },
   {
    "name": "Camp Bestival",
@@ -669,21 +670,22 @@
    "name": "Gottwood",
    "slug": "gottwood",
    "group": "earlier",
-   "status": "Latest access page. 2027 policy not confirmed",
-   "update": "",
-   "checked": "29 November 2026",
-   "updated": "29 November 2026",
-   "summary": "Recognises Deaf, disabled and neurodivergent visitors. Contact access@gottwood.co.uk for facilities and requirements.",
+   "status": "2027 access form not out yet. Facilities from the latest page",
+   "update": "New 2027 access request form coming soon.",
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
+   "summary": "Contact access@gottwood.co.uk. Free PA ticket under a 2:1 scheme after buying a full price ticket, with DLA, PIP, Blue Badge or Access Card evidence. Accessible toilets at the main entrance, the Barn and by Welfare, medication storage on request and reserved parking, on woodland and grass with uneven ground and no campervans.",
    "links": [
     "https://www.gottwood.co.uk/accessibility/"
    ],
    "dates": "10 to 13 June",
-   "date_status": "listed",
+   "date_status": "official",
    "start": "2027-06-10",
    "end": "2027-06-13",
    "tickets": "https://www.gottwood.co.uk/",
    "affiliate": false,
-   "where": "Anglesey"
+   "where": "Anglesey",
+   "date_source": "https://www.gottwood.co.uk/accessibility/"
   },
   {
    "name": "Green Man",
@@ -711,11 +713,12 @@
    "group": "2026",
    "status": "2026 access page. 2027 not confirmed",
    "update": "",
-   "checked": "29 November 2026",
-   "updated": "29 November 2026",
-   "summary": "Arena parking and other access support enquiries: accessibility@hebceltfest.com.",
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
+   "summary": "Contact accessibility@hebceltfest.com. One free carer ticket for people on qualifying disability benefits. Pre-booked raised viewing platforms in the main stage and islands stage tents, pre-booked parking at the UHI car park with a free shuttle car, and no camping with tickets.",
    "links": [
-    "https://www.hebceltfest.com/en/festival/accessibility"
+    "https://hebceltfest.com/festival/accessibility",
+    "https://hebceltfest.com/festival/faqs"
    ],
    "dates": "14 to 17 July",
    "date_status": "listed",
@@ -1004,14 +1007,15 @@
   {
    "name": "Lost Village",
    "slug": "lost-village",
-   "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
-   "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Dedicated accessibility application process and contact team. Woodland setting makes terrain information particularly important.",
+   "group": "2027",
+   "status": "2027 access request form open",
+   "update": "Applications close 30 July 2027.",
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
+   "summary": "Contact accessibility@lostvillagefestival.com and use the access request form after buying a ticket, with PA tickets for an Access Card +1. Access campsite near the arena entrance with an accessible toilet and shower, plus a free accessible parking space. The form covers wheelchair charging and medication fridge storage, and the woodland setting makes terrain information particularly important.",
    "links": [
-    "https://lostvillagefestival.com/accessibility/"
+    "https://lostvillagefestival.com/accessibility/",
+    "https://form.jotform.com/252932698906371"
    ],
    "dates": "27 to 29 August",
    "date_status": "listed",
@@ -1046,11 +1050,11 @@
    "name": "Love Supreme",
    "slug": "love-supreme",
    "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "status": "2024 access page. 2027 not confirmed",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Accessible viewing areas across the festival and published mobility access information.",
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
+   "summary": "The latest access page is for 2024. Contact access@lovesupremefestival.co.uk and apply on the festival's own form for a free PA ticket. Accessible campsite with toilets and showers, accessible viewing areas, fridge and charging at welfare and an accessible car park, on grass with no hard standing.",
    "links": [
     "https://www.lovesupremefestival.com/accessibility/"
    ],
@@ -1085,14 +1089,14 @@
   {
    "name": "Mighty Hoopla",
    "slug": "mighty-hoopla",
-   "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "group": "2026",
+   "status": "2026 access page. 2027 policies under review",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Published 2026 access map, dedicated access contact and advance facility booking.",
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
+   "summary": "Contact dani@mightyhoopla.com. Free PA ticket with an Access Card +1 or DWP evidence, and raised step-free viewing platforms at Stages 1 to 4 with accessible toilets and charging. Access hub with a Changing Places toilet, BSL on Stages 1 and 2, a haptic zone, a sensory tent and a medicine fridge.",
    "links": [
-    "https://brockwell-live.squarespace.com/access"
+    "https://www.mightyhoopla.com/london/access"
    ],
    "dates": "5 to 6 June",
    "date_status": "listed",
@@ -1126,39 +1130,44 @@
    "name": "Parklife",
    "slug": "parklife",
    "group": "2026",
-   "status": "2026 reference. 2027 not confirmed",
+   "status": "2026 reference. 2027 dates confirmed, access page not live yet",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
    "summary": "Not yet independently verified. 2026 guidance confirms a dedicated access application process and designated Bridge Gate entrance for accessibility customers.",
-   "links": [],
+   "links": [
+    "https://parklife.uk.com/information/accessibility/"
+   ],
    "dates": "10 to 11 July",
-   "date_status": "listed",
+   "date_status": "official",
    "start": "2027-07-10",
    "end": "2027-07-11",
    "tickets": "https://parklife.uk.com/",
    "affiliate": false,
-   "where": "Heaton Park, Manchester"
+   "where": "Heaton Park, Manchester",
+   "date_source": "https://parklife.uk.com/"
   },
   {
    "name": "Reading",
    "slug": "reading",
-   "group": "2026",
-   "status": "2026 reference. 2027 not confirmed",
-   "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Accessible campervan area, viewing areas, dedicated entrance lanes, companion tickets and accessible merchandise queues.",
+   "group": "2027",
+   "status": "2027 access info published",
+   "update": "Applications open later.",
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
+   "summary": "Contact accessibility@readingfestival.co.uk. Buy a standard ticket, then apply with a Nimbus Access Card or free Reading Digital Access Pass, with essential companion tickets for +1. Accessible campsite with a medication fridge and charging, raised viewing platforms, a Changing Places toilet (bring your own sling) and a Sensory Calm Tent.",
    "links": [
+    "https://www.readingfestival.com/info-category/accessibility",
     "https://www.readingfestival.com/accessibility-guide"
    ],
    "dates": "26 to 29 August",
-   "date_status": "listed",
+   "date_status": "official",
    "start": "2027-08-26",
    "end": "2027-08-29",
    "tickets": "https://www.readingfestival.com/",
    "affiliate": false,
-   "where": "Reading, Berkshire"
+   "where": "Reading, Berkshire",
+   "date_source": "https://www.readingfestival.com/info-category/accessibility"
   },
   {
    "name": "Reggae Land",
@@ -1245,11 +1254,11 @@
    "name": "Shambala",
    "slug": "shambala",
    "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
-   "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Accessible camping, accessible parking, buggy transport and charging facilities for medical and mobility equipment. Independent 2026 reporting also observed sign language interpreters.",
+   "status": "Access pages undated. 2027 event confirmed",
+   "update": "Accessible camping and parking applications close 1 July.",
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
+   "summary": "Contact accessibility@shambalafestival.org and apply on the festival's own form for a free PA ticket and PA car pass. Flat accessible camping area 200m from the arena with a charging tent and accessible shower, and accessible toilets on RADAR keys. Medical fridge, two sensory spaces, an accessible car park and buggy lifts (not wheelchair accessible).",
    "links": [
     "https://www.shambalafestival.org/accessibility/"
    ],
@@ -1326,11 +1335,11 @@
    "name": "Splendour",
    "slug": "splendour",
    "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "status": "Latest access page, undated. 2027 not confirmed",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Dedicated accessibility policy. Published restrictions on companion tickets for parents and guardians of disabled children warrant closer examination.",
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
+   "summary": "Contact access@alttickets.com for companion tickets, and under 18s need an adult carer. Accessible toilets in every block, a Changing Places toilet and viewing platforms at both main stages. Medicine can be kept cold in an ambulance and the accessible car park is 120m from the access gate, on a sloping grass site with no camping.",
    "links": [
     "https://www.splendourfestival.com/about/accessibility/"
    ],
@@ -1392,19 +1401,23 @@
    "name": "Stendhal",
    "slug": "stendhal",
    "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "status": "2027 FAQ published. Some details may be from 2026",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Dedicated accessibility email published in the latest terms and conditions. Full 2026 facilities require verification.",
-   "links": [],
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
+   "summary": "Contact accessibility@stendhalfestival.com, including before bringing medical items. Accessibility camping area near the entrance and accessible car park. Limited accessibility parking for Blue Badge holders. Stone paths around the arena.",
+   "links": [
+    "https://www.stendhalfestival.com/faqs/"
+   ],
    "dates": "1 to 3 July",
-   "date_status": "listed",
+   "date_status": "official",
    "start": "2027-07-01",
    "end": "2027-07-03",
    "tickets": "https://www.stendhalfestival.com/",
    "affiliate": false,
-   "where": "Limavady, Northern Ireland"
+   "where": "Limavady, Northern Ireland",
+   "date_source": "https://www.stendhalfestival.com/",
+   "date_note": "Some arrival days in the FAQ match 2026, not 2027. Check with the festival."
   },
   {
    "name": "The Long Road",
@@ -1480,13 +1493,15 @@
   {
    "name": "TRNSMT",
    "slug": "trnsmt",
-   "group": "2026",
-   "status": "2026 reference. 2027 not confirmed",
+   "group": "earlier",
+   "status": "2025 access page. 2027 not confirmed",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Dedicated year-round accessibility team and a published 2026 accessibility guide. Detailed facilities require further extraction.",
-   "links": [],
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
+   "summary": "Ask for the accessibility team at the box office. Essential companion tickets with evidence such as an ADP letter, Access Card or Blue Badge. Raised accessible platform, ground level viewing area and accessible parking. Attitude is Everything Platinum charter.",
+   "links": [
+    "https://trnsmtfest.com/info-item/accessibility"
+   ],
    "dates": "To be confirmed",
    "date_status": "tbc",
    "start": null,
@@ -1518,32 +1533,34 @@
   {
    "name": "Victorious",
    "slug": "victorious",
-   "group": "2026",
-   "status": "2026 reference. 2027 not confirmed",
-   "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Dedicated 2026 accessibility information pack, with a history of recognition for its accessibility work.",
+   "group": "2027",
+   "status": "2027 access info published",
+   "update": "Applications close 16 August 2027.",
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
+   "summary": "Contact access@victoriousfestival.co.uk. Free PA ticket for standard ticket holders with DLA, PIP or Access Card +1, through the Access Facilities form, and viewing platforms at the Common and Castle stages. Accessible toilets in every block, a hoist toilet (bring your own sling), medication fridge, quiet sensory spaces, BSL, free Blue Badge parking and an accessible camping zone at Farlington Fields with a shuttle.",
    "links": [
-    "https://www.victoriousfestival.co.uk/information/accessibility-information-pack/"
+    "https://www.victoriousfestival.co.uk/info/access/",
+    "https://form.jotform.com/262934118879370"
    ],
    "dates": "27 to 29 August",
-   "date_status": "listed",
+   "date_status": "official",
    "start": "2027-08-27",
    "end": "2027-08-29",
    "tickets": "https://www.victoriousfestival.co.uk/",
    "affiliate": false,
-   "where": "Southsea, Portsmouth"
+   "where": "Southsea, Portsmouth",
+   "date_source": "https://www.victoriousfestival.co.uk/info/access/"
   },
   {
    "name": "We Out Here",
    "slug": "we-out-here",
-   "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
-   "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Accessible campsite, adjacent parking, staffed quiet camping environment, viewing platforms and an accessibility mystery shopper feedback scheme.",
+   "group": "2027",
+   "status": "2027 access policy published",
+   "update": "Applications open January 2027 and close 12 July 2027.",
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
+   "summary": "Contact accessible@weoutherefestival.com. The access form opens January 2027, with a free PA ticket and Nimbus Access Card accepted as evidence. Accessible campsite with an accessible toilet, shower and wheelchair charging, viewing platform passes, a staffed quiet space and accessible parking, on parkland where an all-terrain wheelchair is advised.",
    "links": [
     "https://weoutherefestival.com/accessibility/"
    ],
@@ -1553,37 +1570,39 @@
    "end": "2027-08-22",
    "tickets": "https://weoutherefestival.com/",
    "affiliate": false,
-   "where": "Cambridgeshire"
+   "where": "Wimborne St Giles, Dorset"
   },
   {
    "name": "Wilderness",
    "slug": "wilderness",
    "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "status": "No 2027 festival. Returns in 2028",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
    "summary": "Dedicated accessibility information and contact form for individual requirements.",
    "links": [
     "https://www.wildernessfestival.com/accessibility"
    ],
-   "dates": "5 to 8 August",
-   "date_status": "listed",
-   "start": "2027-08-05",
-   "end": "2027-08-08",
+   "dates": "No 2027 festival",
+   "date_status": "cancelled",
+   "start": null,
+   "end": null,
    "tickets": "https://www.wildernessfestival.com/",
    "affiliate": false,
-   "where": "Cornbury Park, Oxfordshire"
+   "where": "Cornbury Park, Oxfordshire",
+   "date_source": "https://www.wildernessfestival.com/",
+   "date_note": "The official site says Wilderness will return in 2028. Festival Republic's page still listed 5 to 8 August 2027."
   },
   {
    "name": "WOMAD",
    "slug": "womad",
-   "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
-   "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Free event-specific Digital Access Pass, assistance dog arrangements and a Changing Places toilet included in the 2026 site information.",
+   "group": "2027",
+   "status": "2027 access info published",
+   "update": "Access request form closes 1 June 2027.",
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
+   "summary": "Contact accessible_enquiries@womad.org. Buy a ticket, get a free WOMAD Digital Access Pass or Nimbus Access Card, then fill in the Access Request Form for one free essential companion ticket. Accessible campsite with a Changing Places toilet, charging, medical fridge and 24 hour stewards, plus raised viewing platforms, free Blue Badge parking and BSL at selected shows.",
    "links": [
     "https://womad.co.uk/accessibility/"
    ],
@@ -1593,7 +1612,8 @@
    "end": "2027-07-25",
    "tickets": "https://womad.co.uk/",
    "affiliate": false,
-   "where": "Charlton Park, Wiltshire"
+   "where": "Neston Park, Wiltshire",
+   "date_note": "2027 is at Neston Park, not Charlton Park."
   },
   {
    "name": "Wychwood",
@@ -1621,10 +1641,10 @@
    "slug": "y-not",
    "group": "2026",
    "status": "2026 reference. 2027 not confirmed",
-   "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Essential companion scheme and dedicated accessibility team.",
+   "update": "Applications open in the new year.",
+   "checked": "14 December 2026",
+   "updated": "14 December 2026",
+   "summary": "Contact access@ynotfestival.com and apply with a Nimbus Access Card or free Y Not Digital Access Pass, with a free essential companion for +1 or +2. Accessible campsite with a Changing Places unit, 24 hour charging and a medication fridge. Viewing platforms at the Main Stage and The Quarry, on hilly farmland with some loose gravel paths.",
    "links": [
     "https://ynotfestival.com/access/"
    ],
