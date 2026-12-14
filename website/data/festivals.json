@@ -47,22 +47,24 @@
   {
    "name": "All Points East",
    "slug": "all-points-east",
-   "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
-   "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Explicitly includes neurodivergent people and those with long-term physical and mental health conditions. Publishes transport accessibility information.",
+   "group": "2027",
+   "status": "2027 access policy published",
+   "update": "BSL requests for Main Stage shows close 20 June 2027.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Explicitly includes neurodivergent people and those with long-term physical and mental health conditions, and publishes transport access information. Book Viewing Platform or Ground Level Viewing Area tickets with a Nimbus Access Card or AXS access registration, with a free Essential Companion Pass. Staffed accessible toilets, a Changing Places unit behind the Main Stage platform, wheelchair charging, a Chill Out Space at Welfare and an access team at access@allpointseastfestival.com.",
    "links": [
-    "https://www.allpointseastfestival.com/info-details/accessibility/"
+    "https://www.allpointseastfestival.com/info-details/accessibility"
    ],
-   "dates": "27 August",
-   "date_status": "partial",
-   "start": "2027-08-27",
+   "dates": "20 and 27 August",
+   "date_status": "official",
+   "start": "2027-08-20",
    "end": "2027-08-27",
    "tickets": "https://www.allpointseastfestival.com/",
    "affiliate": false,
-   "where": "Victoria Park, London"
+   "where": "Victoria Park, London",
+   "date_source": "https://www.allpointseastfestival.com/",
+   "date_note": "Selected show dates only: 20 and 27 August."
   },
   {
    "name": "ArcTanGent",
@@ -89,12 +91,12 @@
   {
    "name": "AVA Belfast",
    "slug": "ava-belfast",
-   "group": "2026",
-   "status": "2026 reference. 2027 not confirmed",
+   "group": "2027",
+   "status": "2027 access info published",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Dedicated accessibility section in the 2026 festival FAQs. Individual provisions require further verification.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "The 2027 FAQ says the site is accessible with several accessible toilets. Pre-book the accessible viewing platform by emailing info@avafestival.com. Free PA tickets are available after you buy a full-price ticket and email evidence such as PIP or DLA, a Nimbus Access Card or a Blue Badge.",
    "links": [
     "https://avafestival.com/belfast/ava-belfast-faq/"
    ],
@@ -102,7 +104,7 @@
    "date_status": "official",
    "start": "2027-05-28",
    "end": "2027-05-29",
-   "date_source": "https://avafestival.com/new-ava-belfast-dates-may-bank-holiday-weekend-2027/",
+   "date_source": "https://avafestival.com/belfast/ava-belfast-faq/",
    "tickets": "https://avafestival.com/belfast/",
    "affiliate": false,
    "where": "Belfast"
@@ -133,10 +135,11 @@
    "group": "earlier",
    "status": "Latest/previous policy. 2027 not independently confirmed",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Accessibility information included within festival FAQs. Further detailed facility verification required.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Book a place in the flat accessible camping field when you buy your ticket, with accessible toilets and showers and help putting up tents. Free companion tickets for people 17 or over on middle or higher rate DLA or PIP, with proof emailed to access@alttickets.com. Viewing platforms in the Main Stage arena and the big top, charging at accessible camping and the Welfare Tent, a medication fridge at the Medical Centre, and grass that is uneven in places.",
    "links": [
+    "https://beardedtheory.co.uk/explore/accessibility/",
     "https://beardedtheory.co.uk/about/faqs/"
    ],
    "dates": "26 to 30 May",
@@ -170,34 +173,36 @@
   {
    "name": "Beautiful Days",
    "slug": "beautiful-days",
-   "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "group": "2027",
+   "status": "2027 access policy published",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Personal assistant tickets, accessible camping, toilets and viewing platforms. Latest guidance also includes wheelchair space within the theatre tent.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Free PA tickets for people over 16 on middle or higher rate DLA or PIP, or registered deaf or blind. Email an application first and buy tickets once approved. Accessible camping has wide-access toilets, showers, an AccessLoo with a hoist and adult changing table and a 24-hour marquee with a medicine fridge and charging, plus viewing platforms in the Main Arena and Big Top, wheelchair space in the theatre tent, a free shuttle and a hilly site.",
    "links": [
     "https://www.beautifuldays.org/information/accessibility/"
    ],
    "dates": "20 to 22 August",
-   "date_status": "listed",
+   "date_status": "official",
    "start": "2027-08-20",
    "end": "2027-08-22",
    "tickets": "https://www.beautifuldays.org/",
    "affiliate": false,
-   "where": "Escot Park, Devon"
+   "where": "Escot Park, Devon",
+   "date_source": "https://www.beautifuldays.org/information/accessibility/"
   },
   {
    "name": "Belladrum",
    "slug": "belladrum",
-   "group": "2026",
-   "status": "2026 reference. 2027 not confirmed",
+   "group": "2027",
+   "status": "2027 access info in official FAQs",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Blue Badge parking, Accesoloo specialist accessible toilet provision, mobility equipment hire and support from Able 2 Adventure.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Access team at accessibility@tartanheartfestival.co.uk. Apply through Nimbus for accessible camping and campervan spaces and free Essential Companion tickets, noting any power or medication fridge needs on the application. Accessible campsite near the arena, Blue Badge parking, accessible toilets at every block and AccessoLoo units with a hoist and changing bench, with mobility equipment hire for 2027 still to be confirmed.",
    "links": [
-    "https://tartanheartfestival.com/festival-accessibility"
+    "https://tartanheartfestival.com/festival-accessibility",
+    "https://tartanheartfestival.com/faqs"
    ],
    "dates": "29 to 31 July",
    "date_status": "official",
@@ -205,7 +210,8 @@
    "end": "2027-07-31",
    "tickets": "https://tartanheartfestival.com/",
    "affiliate": false,
-   "where": "Near Inverness"
+   "where": "Near Inverness",
+   "date_source": "https://tartanheartfestival.com/faqs"
   },
   {
    "name": "Belsonic",
@@ -213,10 +219,11 @@
    "group": "earlier",
    "status": "Latest/previous policy. 2027 not independently confirmed",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Dedicated accessibility contact. Latest policy requires registration through an access assessment scheme rather than submitting medical evidence directly to the organiser.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Access contact accessibility@belsonic.com. Accessible entrance at Gate 1 with an escort to the Accessible Platform, accessible toilets beside the platform and Changing Places in the Medical Tent and Ozone Complex. Latest policy requires registration through an access assessment scheme rather than sending medical evidence to the organiser.",
    "links": [
+    "https://www.belsonic.com/accessible.php",
     "https://www.belsonic.com/accessiblefaq.php"
    ],
    "dates": "11 June to 2 July",
@@ -235,11 +242,12 @@
    "group": "earlier",
    "status": "Latest/previous policy. 2027 not independently confirmed",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Essential companion tickets, hearing loops, assistance dogs, accessible parking and published guidance identifying areas without step-free access.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Free Essential Companion tickets through See Tickets customer service with supporting evidence. The latest published facilities (2025) included Blue Badge parking, a raised viewing area with charging, hearing loops, accessible toilets with a Changing Places unit, a low sensory chill zone, medication storage and an accessible campsite with a buggy shuttle. Guidance also covers terrain and areas without step-free access.",
    "links": [
-    "https://help.thebigfeastival.com/hc/en-gb/sections/5706330968861-Accessibility"
+    "https://help.thebigfeastival.com/hc/en-gb/sections/5706330968861-Accessibility",
+    "https://help.thebigfeastival.com/hc/en-gb/articles/5707935324573-What-accessible-facilities-are-available"
    ],
    "dates": "27 to 29 August",
    "date_status": "listed",
@@ -312,21 +320,22 @@
   {
    "name": "BST Hyde Park",
    "slug": "bst-hyde-park",
-   "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "group": "2026",
+   "status": "2026 access policy. 2027 not confirmed",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Raised and ground-level viewing areas, access booking telephone line, dedicated access map and arrangements for individual requirements.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Book Main Stage Viewing Platform, Ground Level Viewing Area and free Essential Companion tickets with a Nimbus Access Card ID or free AXS registration code, on 0344 581 0909 or access@bst-hydepark.com. Accessible toilets, a Changing Places unit with hoist near the platforms, a quiet space in the Welfare Area, and access and sensory maps plus an easy read guide.",
    "links": [
-    "https://www.bst-hydepark.com/info-details/accessibility/"
+    "https://www.bst-hydepark.com/info-details/accessibility",
+    "https://www.bst-hydepark.com/nimbus-access-card"
    ],
    "dates": "24 June to 11 July",
-   "date_status": "partial",
+   "date_status": "official",
    "start": "2027-06-24",
    "end": "2027-07-11",
-   "date_note": "Selected show dates only: 24 and 26 June, 3, 10 and 11 July.",
-   "date_source": "https://www.bst-hydepark.com/info-details/general-info/",
+   "date_note": "Selected show dates only: 24 and 26 June, 2, 3, 8, 9, 10 and 11 July. More may be added.",
+   "date_source": "https://www.bst-hydepark.com/line-up",
    "tickets": "https://www.bst-hydepark.com/",
    "affiliate": false,
    "where": "Hyde Park, London"
@@ -354,12 +363,12 @@
   {
    "name": "Camp Bestival",
    "slug": "camp-bestival",
-   "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
-   "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Accessible camping applications, pitches accommodating up to six people and assistance with completing access applications.",
+   "group": "2027",
+   "status": "2027 access policy published",
+   "update": "Application form not open yet.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Access team at accessibility@campbestival.net. Buy tickets first, then apply with a Nimbus Access Card or free Digital Access Pass for free Essential Companion tickets and accessible camping pitches for up to six people. Viewing platforms at the Castle Stage and Big Top with charging and accessible toilets, a Changing Places unit in the main arena, a sensory and quiet space and a shuttle from the accessible campsite.",
    "links": [
     "https://dorset.campbestival.net/info/accessibility/"
    ],
@@ -406,11 +415,12 @@
    "group": "earlier",
    "status": "Latest/previous policy. 2027 not independently confirmed",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Nimbus assessment system, free festival-specific Digital Access Pass, essential companion tickets and accessible entrance lanes. Allows different people to fulfil the companion role if arranged.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Nimbus Access Card or free Creamfields Digital Access Pass, essential companion tickets and accessible entrance lanes. Allows different people to fulfil the companion role if arranged. The 2026 guide lists an accessible campsite with a 24 hour hub, a Changing Places unit, viewing platforms at the Arc and Apex stages, a Sensory Calm Tent, charging, medication storage and a greenfield site that gets muddy in rain.",
    "links": [
-    "https://creamfields.com/accessibility/"
+    "https://creamfields.com/accessibility/",
+    "https://creamfields.com/wp-content/uploads/2026/08/Creamfields-Accessibility-Guide-2026.pdf"
    ],
    "dates": "26 to 29 August",
    "date_status": "official",
@@ -552,20 +562,23 @@
   {
    "name": "End of the Road",
    "slug": "end-of-the-road",
-   "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
-   "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Accessible campsite with advance approval required, including for pre-pitched tents. Further facilities require verification.",
-   "links": [],
+   "group": "2027",
+   "status": "2027 access policy published",
+   "update": "Applications close 1 July 2027.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Buy a ticket, then apply on the online access form with an Access Card, a DLA or PIP letter, a recent medical letter or a sight or hearing loss registration, for free PA tickets and the accessible campsite (contact access@endoftheroadfestival.com). The campsite has a flat path to the arena, accessible toilets and showers, charging, a scooter tent and pre-pitched tents on request. Viewing platforms at four stages, a medication fridge at First Aid, quiet areas such as the Library, and some steep and wooded ground.",
+   "links": [
+    "https://endoftheroadfestival.com/accessibility/"
+   ],
    "dates": "2 to 5 September",
-   "date_status": "listed",
+   "date_status": "official",
    "start": "2027-09-02",
    "end": "2027-09-05",
    "tickets": "https://www.endoftheroadfestival.com/",
    "affiliate": false,
-   "where": "Larmer Tree Gardens, Wiltshire"
+   "where": "Larmer Tree Gardens, Wiltshire",
+   "date_source": "https://endoftheroadfestival.com/"
   },
   {
    "name": "Field Day",
@@ -593,11 +606,12 @@
    "group": "earlier",
    "status": "Latest/previous policy. 2027 not independently confirmed",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Requires a recognised Nimbus Access Card or Digital Access Pass before completing its accessible facilities request.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Requires a recognised Nimbus Access Card or Digital Access Pass before completing its accessible facilities request. Has an access campsite and car park. Mostly woodland with slopes, tree roots and ground that can get waterlogged, which affects wheelchair and scooter users.",
    "links": [
-    "https://www.forbidden-forest.co.uk/accessibility/"
+    "https://www.forbidden-forest.co.uk/accessibility/",
+    "https://www.forbidden-forest.co.uk/info-category/accessibility"
    ],
    "dates": "28 to 30 May",
    "date_status": "official",
@@ -610,13 +624,14 @@
   {
    "name": "GALA",
    "slug": "gala",
-   "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "group": "2026",
+   "status": "2026 access page. 2027 not confirmed",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Dedicated accessibility guidance and provision for access wristband holders to use an alternative exit.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Free Companion or PA tickets need only proof of purchase, and the access team can be reached by email, Instagram or post. Viewing areas at stages where possible, an accessible toilet at each toilet block, a staffed safe space, a wide accessible entry lane and an alternative exit for access band holders. Undulating grass that gets hard going in the wet, with one hardstanding path.",
    "links": [
+    "https://thisisgala.co.uk/accessibility/",
     "https://thisisgala.co.uk/accessibility-2/"
    ],
    "dates": "28 to 30 May",
@@ -713,32 +728,33 @@
   {
    "name": "Houghton",
    "slug": "houghton",
-   "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "group": "2026",
+   "status": "2026 access policy. 2027 not confirmed",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Personal assistant passes and direct contact for individual requirements. Explicitly recognises Deaf, disabled and neurodivergent customers.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Access team at access@houghtonfestival.co.uk. Free PA pass on a 2 for 1 basis after buying a full-price ticket and emailing one accepted document such as PIP, DLA, a Blue Badge with ID, an Access Card or a doctor's letter. Limited accessible live-in vehicle pitches, reserved parking, accessible toilets, medication storage on request and a mostly flat field site. Explicitly recognises d/Deaf, disabled and neurodivergent customers.",
    "links": [
     "https://www.houghtonfestival.co.uk/accessibility/"
    ],
    "dates": "5 to 8 August",
-   "date_status": "listed",
+   "date_status": "official",
    "start": "2027-08-05",
    "end": "2027-08-08",
    "tickets": "https://www.houghtonfestival.co.uk/",
    "affiliate": false,
-   "where": "Houghton Hall, Norfolk"
+   "where": "Houghton Hall, Norfolk",
+   "date_source": "https://www.houghtonfestival.co.uk/"
   },
   {
    "name": "In It Together",
    "slug": "in-it-together",
-   "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
-   "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Accessible camping arrangements, Access Card or event-specific Digital Access Pass and provision of information in alternative formats on request.",
+   "group": "2027",
+   "status": "2027 access policy published",
+   "update": "Applications close 26 March 2027.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Apply on the Accessibility Form with an Access Card or free Digital Access Pass and your booking reference (contact accessibility@thefestivalsgroupuk.com). Free Essential Companion tickets for +1 holders, an accessible campsite with electric hook-up and its own car park, accessible toilet passes, a raised viewing platform and accessible entry lanes. Large print programmes on request.",
    "links": [
     "https://www.inittogetherfestival.com/faqs"
    ],
@@ -754,22 +770,24 @@
   {
    "name": "Isle of Wight",
    "slug": "isle-of-wight",
-   "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
+   "group": "2027",
+   "status": "2027 access policy published",
    "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Accessible entrance lanes, parking, designated drop-off points and detailed site routing information.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Apply on the Accessible Facilities form with a Nimbus Access Card or free Digital Access Pass for free essential companion tickets and two accessible campsites. Mobiloo units with an adult changing bench and hoist (bring your own sling), raised viewing platforms at Main Stage, Big Top and Electro Love, a Sensory Calm Tent, medication fridges and charging. Accessible entrance lanes, free accessible parking on application and a drop-off at Gate A6 about 200m from the arena.",
    "links": [
-    "https://isleofwightfestival.com/accessibility/accessible-facilities/"
+    "https://isleofwightfestival.com/accessibility/accessible-facilities/",
+    "https://isleofwightfestival.com/accessibility/how-to-apply/"
    ],
    "dates": "17 to 20 June",
-   "date_status": "listed",
+   "date_status": "official",
    "start": "2027-06-17",
    "end": "2027-06-20",
    "tickets": "https://isleofwightfestival.com/",
    "affiliate": false,
-   "where": "Newport, Isle of Wight"
+   "where": "Newport, Isle of Wight",
+   "date_source": "https://isleofwightfestival.com/"
   },
   {
    "name": "Junction 2",
@@ -854,40 +872,42 @@
   {
    "name": "Latitude",
    "slug": "latitude",
-   "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
-   "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Free Digital Access Pass option, secure accessible campsite, dedicated stewards and accessible arena entrances.",
+   "group": "2027",
+   "status": "2027 access page live",
+   "update": "Applications not open yet. Sign up for alerts on the access page.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Buy a standard ticket, then apply with a Nimbus Access Card or free Latitude Digital Access Pass, with essential companion tickets for +1 holders. Earlier guidance included a secure accessible campsite, dedicated stewards and accessible arena entrances. Greenfield site with uneven ground and slopes.",
    "links": [
     "https://www.latitudefestival.com/information-category/accessibility/"
    ],
    "dates": "22 to 25 July",
-   "date_status": "listed",
+   "date_status": "official",
    "start": "2027-07-22",
    "end": "2027-07-25",
    "tickets": "https://www.latitudefestival.com/",
    "affiliate": false,
-   "where": "Henham Park, Suffolk"
+   "where": "Henham Park, Suffolk",
+   "date_source": "https://www.latitudefestival.com/information-category/accessibility/"
   },
   {
    "name": "Leeds",
    "slug": "leeds",
-   "group": "2026",
-   "status": "2026 reference. 2027 not confirmed",
-   "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Accessible viewing areas, essential companion arrangements and a dedicated accessibility map.",
+   "group": "2027",
+   "status": "2027 access policy published",
+   "update": "Applications not open yet. Sign up to be told when they open.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Buy a standard ticket, then apply with a Nimbus Access Card or free Digital Access Pass, with essential companions allocated through the application (accessibility@leedsfestival.co.uk). Accessible campsite with accessible toilets and showers, charging for wheelchairs and medical equipment, a medication fridge and limited campervan spaces. Raised and ground-level viewing areas, Changing Places units (bring your own sling) and a Sensory Calm Tent.",
    "links": [
+    "https://www.leedsfestival.com/information-category/accessibility",
     "https://www.leedsfestival.com/accessibility-guide"
    ],
    "dates": "26 to 29 August",
    "date_status": "official",
    "start": "2027-08-26",
    "end": "2027-08-29",
-   "date_source": "https://www.leedsfestival.com/info",
+   "date_source": "https://www.leedsfestival.com/information-category/accessibility",
    "tickets": "https://www.leedsfestival.com/",
    "affiliate": false,
    "where": "Bramham Park, Leeds"
@@ -1004,22 +1024,23 @@
   {
    "name": "Love Saves the Day",
    "slug": "love-saves-the-day",
-   "group": "earlier",
-   "status": "Latest/previous policy. 2027 not independently confirmed",
-   "update": "",
-   "checked": "pending",
-   "updated": "29 November 2026",
-   "summary": "Personal assistant tickets, viewing platforms, accessible parking, toilets, lowered bars and previously documented sensory calm space.",
+   "group": "2027",
+   "status": "2027 access policy published",
+   "update": "Request form opens for 2027. Applications close 30 April 2027.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Apply on the Accessible Facilities Request Form with evidence such as a Nimbus Access Card (contact accessibility@teamlove.org or 0117 941 1611). The 2027 form covers PA tickets, raised viewing platforms at the three main stages, Blue Badge parking, accessible toilets including an Accessoloo changing facility, BSL interpretation and assistance dogs. Lowered bars and a sensory calm space need no application.",
    "links": [
     "https://www.lovesavestheday.org/accessibility"
    ],
    "dates": "29 to 30 May",
-   "date_status": "listed",
+   "date_status": "official",
    "start": "2027-05-29",
    "end": "2027-05-30",
    "tickets": "https://www.lovesavestheday.org/",
    "affiliate": false,
-   "where": "Bristol"
+   "where": "Bristol",
+   "date_source": "https://www.lovesavestheday.org/"
   },
   {
    "name": "Love Supreme",
@@ -1384,6 +1405,37 @@
    "tickets": "https://www.stendhalfestival.com/",
    "affiliate": false,
    "where": "Limavady, Northern Ireland"
+  },
+  {
+   "name": "The Long Road",
+   "slug": "the-long-road",
+   "group": "earlier",
+   "status": "2027 dates confirmed. Access details from an earlier year",
+   "update": "2027 access page not filled in yet.",
+   "checked": "7 December 2026",
+   "updated": "7 December 2026",
+   "summary": "Apply on the Access Application Form with evidence such as PIP, DLA, Deaf or Blind registration or an Access Card for free PA tickets, accessible camping, Pitch and Park and live-in vehicle areas (contact access@thelongroad.com). The earlier guide describes an accessible viewing area at the main stage with raised and ground-level seating, and stewarded accessible toilets. Wheelchair charging and medication fridges are in the 24 hour medical tent, and the grass site is mostly level with some gentle slopes.",
+   "links": [
+    "https://www.thelongroad.com/info/accessibility",
+    "https://www.thelongroad.com/TLR24-AccessInformationWebsite-LargeFont.pdf"
+   ],
+   "dates": "26 to 29 August",
+   "date_status": "official",
+   "start": "2027-08-26",
+   "end": "2027-08-29",
+   "date_note": "",
+   "date_source": "https://www.thelongroad.com/info/accessibility",
+   "tickets": "https://www.thelongroad.com/",
+   "affiliate": false,
+   "where": "Stanford Hall, Lutterworth, Leicestershire",
+   "inclusion": {
+    "added": "7 December 2026",
+    "capacity": "More than 40,000 fans over four days in 2026. 10,000 at the first edition in 2018",
+    "sources": [
+     "https://thefestivals.uk/?p=42926",
+     "https://www.eventindustrynews.com/?p=6634"
+    ]
+   }
   },
   {
    "name": "Tiree Music Festival",
