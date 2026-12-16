@@ -249,6 +249,8 @@ def build():
     shutil.copy(SRC / "styles.css", DIST / "styles.css")
     shutil.copy(SRC / "site.js", DIST / "site.js")
     shutil.copytree(SRC / "fonts", DIST / "fonts")
+    if (SRC / "video").exists():
+        shutil.copytree(SRC / "video", DIST / "video")
     logo = photo("ravesafe-unicorn", "logo", "brand__logo")
     misk_photo = re.sub(r'alt="[^"]*"', 'alt=""', photo("miss-k", "small", "misk-chat__img"))
     build_icons()

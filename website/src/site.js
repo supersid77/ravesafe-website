@@ -507,3 +507,11 @@ document.querySelectorAll('form[data-web3form]').forEach(function (form) {
   openHash();
   window.addEventListener('hashchange', openHash);
 })();
+
+// Stop autoplaying videos for people who ask for less motion. The poster frame shows instead, and controls let them play it.
+(function () {
+  if (!window.matchMedia || !window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  document.querySelectorAll("video[autoplay]").forEach(function (v) {
+    v.removeAttribute("autoplay"); v.pause(); v.controls = true;
+  });
+})();

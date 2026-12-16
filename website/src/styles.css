@@ -642,3 +642,9 @@ fieldset.field legend { font-size: 14px; font-weight: 700; margin-bottom: 8px; p
 
 /* Small raised trade mark sign in big headings */
 sup.tm { font-size: 0.4em; vertical-align: 0.95em; line-height: 0; margin-left: 0.04em; }
+
+/* Ketaverse coming soon video (portrait 9:16) */
+.kv-soon-video { margin: 0; }
+.kv-video { display: block; width: 100%; max-width: 360px; height: auto; aspect-ratio: 9 / 16; border-radius: 24px; border: 1px solid var(--line-strong); background: #0A111C; object-fit: cover; }
+@media (max-width: 600px) { .kv-video { max-width: 300px; margin: 0 auto; } }
+.kv-hero > .kv-soon-video { flex: 0 1 360px; }
