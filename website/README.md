@@ -74,5 +74,5 @@ Every submission is checked on the server, in this order:
 Bots get a normal "sent" reply when they're dropped, so they learn nothing. People only see messages for things they can fix.
 Rate limits and repeats are tracked in Netlify Blobs (store `form-guard`) using one-way hashes only, deleted within 48 hours.
 
-Needs two environment variables in Netlify (Site configuration > Environment variables): `FORM_SECRET` (a long random string) and `SMTP_PASSWORD` (a Zoho app password for miss.k@). Optional: `SMTP_USER`, `SMTP_HOST`, `SMTP_PORT`, `FORM_TO`.
+Needs two environment variables in Netlify (Site configuration > Environment variables): `FORM_SECRET` (a long random string) and `SMTP_PASSWORD` (a Zoho app password for miss.k@, called "Netlify forms" in Zoho). Both added by Sid on 20 December 2026, for Production and Deploy Previews. Optional: `SMTP_USER`, `SMTP_HOST`, `SMTP_PORT`, `FORM_TO`.
 Tests: run the checks locally with plain Node against `netlify/lib/submit-core.mjs` (see the test cases listed in the pull request that added this).
