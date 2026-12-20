@@ -249,27 +249,71 @@
   });
 })();
 
-/* ---------- Forms: send to Web3Forms, then show our thank-you page ---------- */
-document.querySelectorAll('form[data-web3form]').forEach(function (form) {
-  var status = form.querySelector('.form__status');
-  var btn = form.querySelector('button[type="submit"]');
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var label = btn.textContent;
-    btn.disabled = true; btn.textContent = 'Sending...';
-    if (status) status.textContent = '';
-    fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
-      .then(function (r) { return r.json(); })
-      .then(function (data) {
-        if (data && data.success) { window.location.href = '/thank-you/'; return; }
-        throw new Error((data && data.message) || 'failed');
-      })
-      .catch(function () {
+/* ---------- Forms: checked by our own handler at /api/submit, then emailed to Miss K ----------
+   Each form gets a signed time token when the page loads. The server only accepts it
+   back a few seconds later, which stops bots that post instantly or skip the page. */
+(function () {
+  var MIN_WAIT = 4500;
+  var EMAIL = 'miss.k@ravesafecommunity.com';
+  document.querySelectorAll('form[data-rs-form]').forEach(function (form) {
+    var id = form.getAttribute('data-rs-form');
+    var status = form.querySelector('.form__status');
+    var btn = form.querySelector('button[type="submit"]');
+    var token = null, tokenAt = 0, busy = false;
+
+    function getToken() {
+      return fetch('/api/form-token?form=' + encodeURIComponent(id), { headers: { Accept: 'application/json' }, credentials: 'same-origin' })
+        .then(function (r) { return r.json(); })
+        .then(function (d) { if (!d || !d.ok) throw new Error('token'); token = d.token; tokenAt = Date.now(); return token; });
+    }
+    function wait(ms) { return new Promise(function (res) { setTimeout(res, Math.max(0, ms)); }); }
+    function say(html) { if (status) status.innerHTML = html; }
+    function sorry() { return 'Sorry, that didn\'t send. Please try again, or email <a href="mailto:' + EMAIL + '">' + EMAIL + '</a>.'; }
+
+    getToken().catch(function () { token = null; });
+
+    function send(retried) {
+      var ready = token ? Promise.resolve() : getToken();
+      return ready
+        .then(function () { return wait(MIN_WAIT - (Date.now() - tokenAt)); })
+        .then(function () {
+          var body = new FormData(form);
+          body.set('token', token);
+          token = null; // each token works once
+          return fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: body, credentials: 'same-origin' });
+        })
+        .then(function (r) {
+          if (r.status === 429) return r.json().catch(function () { return {}; }).then(function (d) {
+            throw { show: (d && d.message) || 'You\'ve sent a few messages in a short time. Please wait a couple of minutes and try again.' };
+          });
+          return r.json().then(function (d) {
+            if (d && d.ok) { window.location.href = '/thank-you/'; return; }
+            if (d && d.code === 'expired' && !retried) return send(true);
+            throw { show: (d && d.message) || null };
+          });
+        });
+    }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (busy) return;
+      busy = true;
+      var label = btn.textContent;
+      btn.disabled = true; btn.textContent = 'Sending...';
+      say('');
+      send(false).catch(function (err) {
+        busy = false;
         btn.disabled = false; btn.textContent = label;
-        if (status) status.innerHTML = 'Sorry, that didn\'t send. Please try again, or email <a href="mailto:miss.k@ravesafecommunity.com">miss.k@ravesafecommunity.com</a>.';
+        var msg = err && err.show;
+        if (msg) {
+          var safe = document.createElement('span'); safe.textContent = msg;
+          say(safe.innerHTML.replace(EMAIL, '<a href="mailto:' + EMAIL + '">' + EMAIL + '</a>'));
+        } else { say(sorry()); }
+        getToken().catch(function () { token = null; });
       });
+    });
   });
-});
+})();
 
 // Miss K chat (Chatbase). Nothing loads from Chatbase until someone taps "Start chat".
 (function () {

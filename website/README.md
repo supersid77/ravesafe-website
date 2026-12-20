@@ -53,9 +53,26 @@ The site rebuilds every 3 days to fetch new headlines (`.github/workflows/headsu
 Put the PDFs in `downloads/` using the clean names the build lists (for example `parents-guide-ketamine.pdf`). Old WordPress PDF links redirect to the new names automatically.
 
 ## Forms (Contact, Volunteer, Community Stories)
-The forms send through Web3Forms (free, up to 250 messages a month). Each message is emailed to the address on the Web3Forms account, then the miss.k@ forwarder passes it on. The access key is in each form and is safe to be public. After sending, people land on /thank-you/.
+Since 20 December 2026 the forms post to our own handler, not Web3Forms. See "Forms and spam protection" below. Each message is emailed to miss.k@, which forwards it to Sid and Jimmy. After sending, people land on /thank-you/.
 
 ## Logo and icons
 - Header logo: `images-original/ravesafe-unicorn.png` (the unicorn) next to the RAVESAFE / COMMUNITY text in `src/layout.html`.
 - Browser and phone icons: `src/icons/` (favicons 16 to 512px, favicon.ico, apple-touch-icon, pwa-icon-192/512, pwa-maskable-512). The build copies them to the site root and writes `site.webmanifest`.
 - Clean master artwork: `brand-original/` (lime and white, stray marks removed, lime matched to #B8F532).
+
+## Forms and spam protection (added 20 December 2026)
+
+Contact, Volunteer and Community Stories post to our own handler, `/api/submit` (a Netlify Function in `netlify/functions/submit.mjs`), which emails each message to miss.k@ as plain text through Zoho. Nothing goes through Web3Forms any more.
+
+Every submission is checked on the server, in this order:
+1. A hidden honeypot field (`website`) that people never see.
+2. A signed time token from `/api/form-token`, fetched when the page loads. It must come back at least 4 seconds and at most 6 hours later, for the same form, and works once only.
+3. Every field validated and cleaned: only known fields, lengths, email and link formats, choices from the list, line breaks stripped from one-line fields.
+4. Spam scoring (`netlify/lib/forms.mjs`): HTML, script and BBCode are dropped. Links and spam phrases add points. 3 to 4 points still sends, with "[Check: possible spam]" in the subject. 5 or more is dropped.
+5. Rate limits: Netlify's own limit of 5 sends per visitor per 3 minutes, plus 10 per visitor per day, and exact repeats within 24 hours aren't sent twice.
+
+Bots get a normal "sent" reply when they're dropped, so they learn nothing. People only see messages for things they can fix.
+Rate limits and repeats are tracked in Netlify Blobs (store `form-guard`) using one-way hashes only, deleted within 48 hours.
+
+Needs two environment variables in Netlify (Site configuration > Environment variables): `FORM_SECRET` (a long random string) and `SMTP_PASSWORD` (a Zoho app password for miss.k@, called "Netlify forms" in Zoho). Both added by Sid on 20 December 2026, for Production and Deploy Previews. Optional: `SMTP_USER`, `SMTP_HOST`, `SMTP_PORT`, `FORM_TO`.
+Tests: run the checks locally with plain Node against `netlify/lib/submit-core.mjs` (see the test cases listed in the pull request that added this).

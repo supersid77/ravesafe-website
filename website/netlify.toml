@@ -5,3 +5,8 @@
 
 [build.environment]
   PYTHON_VERSION = "3.12"
+
+# Form handler (netlify/functions): spam checks, rate limits, then email to Miss K.
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"

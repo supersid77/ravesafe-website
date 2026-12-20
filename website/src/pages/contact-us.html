@@ -42,18 +42,16 @@ path: /contact-us/
         </div>
       </div>
     </div>
-    <form class="form" name="contact" method="POST" action="https://api.web3forms.com/submit" data-web3form aria-labelledby="form-title">
+    <form class="form" name="contact" method="POST" action="/api/submit" data-rs-form="contact" aria-labelledby="form-title">
       <h2 id="form-title" class="display h-md">Send us a message</h2>
-      <input type="hidden" name="access_key" value="d3d24ad8-09b5-44aa-8fa9-787980e7d575">
-      <input type="hidden" name="subject" value="New message from the RaveSafe contact form">
-      <input type="hidden" name="from_name" value="RaveSafe website">
-      <input type="hidden" name="redirect" value="https://ravesafecommunity.com/thank-you/">
-      <input type="checkbox" name="botcheck" class="form__trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="form" value="contact">
+      <div class="form__trap" aria-hidden="true"><label for="contact-website">Leave this empty</label><input id="contact-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <noscript><p class="note">This form needs JavaScript turned on, to keep spam out. Or email us at <a href="mailto:miss.k@ravesafecommunity.com">miss.k@ravesafecommunity.com</a>.</p></noscript>
       <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" autocomplete="name" required></div>
       <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
       <div class="field">
         <label for="c-topic">What's it about?</label>
-        <select id="c-topic" name="subject" required>
+        <select id="c-topic" name="topic" required>
           <option value="" disabled selected>Pick one</option>
           <option>General question</option>
           <option>Partnerships</option>

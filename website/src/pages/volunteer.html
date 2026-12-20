@@ -103,12 +103,10 @@ path: /volunteer/
       <p class="muted">Raving gave us a lot, our people, our best memories and a place to belong. Volunteering is how we give some of that back and keep the culture safe for whoever's next.</p>
       <p class="muted">Tell us a bit about you and we'll be in touch about what's coming up.</p>
     </div>
-    <form class="form" name="volunteer" method="POST" action="https://api.web3forms.com/submit" data-web3form>
-      <input type="hidden" name="access_key" value="d3d24ad8-09b5-44aa-8fa9-787980e7d575">
-      <input type="hidden" name="subject" value="New volunteer sign-up from the RaveSafe website">
-      <input type="hidden" name="from_name" value="RaveSafe website">
-      <input type="hidden" name="redirect" value="https://ravesafecommunity.com/thank-you/">
-      <input type="checkbox" name="botcheck" class="form__trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <form class="form" name="volunteer" method="POST" action="/api/submit" data-rs-form="volunteer">
+      <input type="hidden" name="form" value="volunteer">
+      <div class="form__trap" aria-hidden="true"><label for="volunteer-website">Leave this empty</label><input id="volunteer-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <noscript><p class="note">This form needs JavaScript turned on, to keep spam out. Or email us at <a href="mailto:miss.k@ravesafecommunity.com">miss.k@ravesafecommunity.com</a>.</p></noscript>
       <div class="form__row">
         <div class="field"><label for="v-first">First name</label><input id="v-first" name="first-name" autocomplete="given-name" required></div>
         <div class="field"><label for="v-last">Last name</label><input id="v-last" name="last-name" autocomplete="family-name" required></div>

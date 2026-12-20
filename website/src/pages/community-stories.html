@@ -54,12 +54,10 @@ path: /community-stories/
       {{ photo "friends-arm-in-arm-ibiza" "card" "rounded" }}
       <p class="note">Real stories. Real people. Looking after each other.</p>
     </div>
-    <form class="form" name="story" method="POST" action="https://api.web3forms.com/submit" data-web3form>
-      <input type="hidden" name="access_key" value="d3d24ad8-09b5-44aa-8fa9-787980e7d575">
-      <input type="hidden" name="subject" value="New community story from the RaveSafe website">
-      <input type="hidden" name="from_name" value="RaveSafe website">
-      <input type="hidden" name="redirect" value="https://ravesafecommunity.com/thank-you/">
-      <input type="checkbox" name="botcheck" class="form__trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <form class="form" name="story" method="POST" action="/api/submit" data-rs-form="story">
+      <input type="hidden" name="form" value="story">
+      <div class="form__trap" aria-hidden="true"><label for="story-website">Leave this empty</label><input id="story-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <noscript><p class="note">This form needs JavaScript turned on, to keep spam out. Or email us at <a href="mailto:miss.k@ravesafecommunity.com">miss.k@ravesafecommunity.com</a>.</p></noscript>
       <div class="field">
         <label for="s-type">What kind of story is it?</label>
         <select id="s-type" name="story-type" required>
