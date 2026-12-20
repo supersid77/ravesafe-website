@@ -1,0 +1,10 @@
+{
+  "name": "ravesafe-website-functions",
+  "private": true,
+  "type": "module",
+  "description": "Netlify Functions for ravesafecommunity.com (form handler). The site itself is built by build.py.",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0",
+    "nodemailer": "^10.6.8"
+  }
+}
