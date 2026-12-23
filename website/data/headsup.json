@@ -48,27 +48,28 @@
       "status": "approved",
       "classification": "alert",
       "title": "PMMA in pills sold as ecstasy or 2C-B, found in the UK and Europe",
-      "summary": "Drug checking services in eight countries, including the UK, have found PMMA in pills sold as ecstasy (MDMA). It turns up on its own or mixed with MDMA. TEDI's 15 December update adds two new Dutch finds: a blue Punisher pill and a grey pill with no logo, both with PMMA. checkit! in Vienna also found it in a pill sold as 2C-B on 4 December: a pink and beige Red Bull pill with 100 mg of PMMA and no other drug listed. PMMA takes much longer to kick in, so people think the pill is weak and take more, which can be deadly.",
+      "summary": "Drug checking services in eight countries, including the UK, have found PMMA in pills sold as ecstasy (MDMA). It turns up on its own or mixed with MDMA. Newest, 18 December: Energy Control in Spain warned about pink two-tone Club 555 pills sold as MDMA in Girona and Barcelona, which held PMMA (the first copy of the alert also listed caffeine). TEDI's 15 December update added a blue Punisher pill and a grey pill with no logo in the Netherlands, and checkit! in Vienna found it in a pill sold as 2C-B on 4 December. PMMA takes much longer to kick in, so people think the pill is weak and take more, which can be deadly.",
       "sold_as": "Ecstasy (MDMA) pills. In Vienna also one pill sold as 2C-B",
       "detected": [
         "PMMA",
         "PMMA with MDMA",
         "PMMA on its own (100 mg) in a Red Bull pill sold as 2C-B (checkit!, 4 Dec)",
         "PMMA in a blue Punisher pill and a grey pill with no logo (Netherlands, TEDI update 15 Dec)",
+        "PMMA in pink two-tone Club 555 pills sold as MDMA (Energy Control, Girona and Barcelona, 18 Dec). The first copy of the alert also listed caffeine, the second copy lists PMMA only",
         "in some samples also ketamine, caffeine or amphetamine"
       ],
       "evidence_type": "Laboratory-confirmed",
-      "testing_org": "Drug checking services across Europe, including WEDINOS (UK), compiled by the TEDI network. Latest find by checkit! (Vienna)",
-      "issuing_org": "TEDI network, checkit!",
-      "source_url": "https://tedinetwork.org/warnings/",
-      "sample_ref": "TEDI MDMA adulteration warning, update 20 October 2026. UK sample: WEDINOS W105398 (https://wedinos.wales/sample/w105398/). Update: checkit! report KW45 2026 (https://checkit.wien/wp-content/uploads/2026/11/checkit_Warnungen_2026_KW45.pdf), two pink and purple Trump pills, 40 mg and 48 mg PMMA. Update 22 Nov: checkit! report KW47 2026 (https://checkit.wien/wp-content/uploads/2026/11/checkit_Warnungen_2026_KW47.pdf), purple and turquoise Abarth pill, 158 mg MDMA and 6 mg PMMA. Update 4 Dec: checkit! report KW49 2026 (https://checkit.wien/wp-content/uploads/2026/12/checkit_Warnungen_2026_KW49.pdf), pink and beige Red Bull pill sold as 2C-B, 100 mg PMMA. TEDI warning: https://tedinetwork.org/warnings/. Update 16 Dec: TEDI MDMA adulteration warning, update 15 December 2026 (https://tedinetwork.org/warnings/)",
-      "source_date": "2026-12-15",
+      "testing_org": "Drug checking services across Europe, including WEDINOS (UK), compiled by the TEDI network. Latest find by Energy Control (Spain)",
+      "issuing_org": "TEDI network, checkit!, Energy Control",
+      "source_url": "https://energycontrol.org/alertas/alerta-en-espana-pmma-y-cafeina-en-pastillas-vendidas-como-mdma/",
+      "sample_ref": "TEDI MDMA adulteration warning, update 20 October 2026. UK sample: WEDINOS W105398 (https://wedinos.wales/sample/w105398/). Update: checkit! report KW45 2026 (https://checkit.wien/wp-content/uploads/2026/11/checkit_Warnungen_2026_KW45.pdf), two pink and purple Trump pills, 40 mg and 48 mg PMMA. Update 22 Nov: checkit! report KW47 2026 (https://checkit.wien/wp-content/uploads/2026/11/checkit_Warnungen_2026_KW47.pdf), purple and turquoise Abarth pill, 158 mg MDMA and 6 mg PMMA. Update 4 Dec: checkit! report KW49 2026 (https://checkit.wien/wp-content/uploads/2026/12/checkit_Warnungen_2026_KW49.pdf), pink and beige Red Bull pill sold as 2C-B, 100 mg PMMA. TEDI warning: https://tedinetwork.org/warnings/. Update 16 Dec: TEDI MDMA adulteration warning, update 15 December 2026 (https://tedinetwork.org/warnings/). Update 19 Dec: Energy Control alert \"Alerta en España: PMMA en pastillas vendidas como MDMA\", 18 Dec 2026 (https://energycontrol.org/alertas/alerta-en-espana-pmma-y-cafeina-en-pastillas-vendidas-como-mdma/). Update 22 Dec: the same Energy Control alert (same headline, date, pill and places) now also appears at a second link, https://energycontrol.org/alertas/alerta-en-espana-pmma-en-pastillas-vendidas-como-mdma/, which lists PMMA only, with no caffeine",
+      "source_date": "2026-12-18",
       "location_label": "European",
-      "location_detail": "Austria, Belgium, Germany, Italy, the Netherlands, Spain, Switzerland and the United Kingdom. Logos seen so far: Trump, Red Bull, Club 555, Donkey Kong / Gorilla, Hulk, Abarth, Mitsubishi and, new on 15 December, Punisher (blue) and a grey pill with no logo, both in the Netherlands. The UK pill was grey with a Trump logo, stamped \"280mg\" (a marking, not the dose). WEDINOS gives its sample as grey and pink, with MDMA and PMMA both found, received 22 Sep 2026, postcode BN17. That is where the sample was sent from, not proof of where it was sold. Vienna, 6 Nov 2026: pink and purple Trump pills, \"NL\" on one side, score line on the back, about 595 to 610 mg. Vienna, 20 Nov 2026: purple and turquoise Abarth pill, score line on the back, about 399 mg. Vienna, 4 Dec 2026: pink and beige Red Bull pill sold as 2C-B, Red Bull on the back, about 13.6 x 9.5 mm, 4.9 mm thick, 485 mg. TEDI also now lists Trump pills in Switzerland (pink-grey), Club 555 pills in Spain (multicoloured), Mitsubishi pills in Austria (greenish-pink) and a purple-pink Red Bull pill in the Netherlands.",
-      "original_warning_level": "Highest level warning issued by Trimbos (Netherlands), late August 2026. checkit! warning report",
+      "location_detail": "Austria, Belgium, Germany, Italy, the Netherlands, Spain, Switzerland and the United Kingdom. Logos seen so far: Trump, Red Bull, Club 555, Donkey Kong / Gorilla, Hulk, Abarth, Mitsubishi and, new on 15 December, Punisher (blue) and a grey pill with no logo, both in the Netherlands. The UK pill was grey with a Trump logo, stamped \"280mg\" (a marking, not the dose). WEDINOS gives its sample as grey and pink, with MDMA and PMMA both found, received 22 Sep 2026, postcode BN17. That is where the sample was sent from, not proof of where it was sold. Vienna, 6 Nov 2026: pink and purple Trump pills, \"NL\" on one side, score line on the back, about 595 to 610 mg. Vienna, 20 Nov 2026: purple and turquoise Abarth pill, score line on the back, about 399 mg. Vienna, 4 Dec 2026: pink and beige Red Bull pill sold as 2C-B, Red Bull on the back, about 13.6 x 9.5 mm, 4.9 mm thick, 485 mg. TEDI also now lists Trump pills in Switzerland (pink-grey), Club 555 pills in Spain (multicoloured), Mitsubishi pills in Austria (greenish-pink) and a purple-pink Red Bull pill in the Netherlands. Spain, 18 Dec 2026: Energy Control reports pink two-tone Club 555 pills sold as MDMA in Girona and Barcelona, with PMMA (the first copy of the alert also listed caffeine).",
+      "original_warning_level": "Highest level warning issued by Trimbos (Netherlands), late August 2026. checkit! warning report. Energy Control alert (Alerta), 18 Dec 2026",
       "trend_status": "Repeated",
-      "why_classified": "Several labs in eight countries have confirmed it, including in the UK, and it is still spreading to new pill designs. The latest are a Punisher, a very common logo, and a plain grey pill with no logo at all, so people can't rely on avoiding certain logos. It has also turned up in a pill sold as 2C-B. PMMA has caused deaths in Europe before, and the danger comes from re-dosing when the pill seems weak. That's why it stays an Alert.",
-      "uncertainty": "We don't know how widespread it is in the UK yet. The new Punisher and no logo pills are listed for the Netherlands only, and TEDI's table as collected gives no amounts for them. The 2C-B pill is one sample from Vienna. A pill's look tells you nothing about what's in it: the same logo can contain different things. Blue Punisher pills have also been found with only MDMA, or only caffeine.",
+      "why_classified": "Labs in eight countries have confirmed it, including in the UK, and it is still being found: Spain's Energy Control issued a fresh alert on 18 December, a few days after TEDI added two new Dutch pills. Barcelona and Girona are popular with UK holidaymakers and festival-goers. PMMA has caused deaths in Europe before, and the danger comes from re-dosing when the pill seems weak. That's why it stays an Alert.",
+      "uncertainty": "We don't know how widespread it is in the UK yet. The data collector's copy of the Energy Control alert gives no PMMA amount, pill weight or test date, so please check the page. Club 555 pills with PMMA were already on TEDI's list for Spain, so this may be the same batch rather than a new one. A pill's look tells you nothing about what's in it: the same logo can contain different things. Energy Control's alert now appears at two links. The newer one (collected 22 Dec) lists PMMA only and no caffeine, so the alert may have been corrected or moved. Please check which link works and what it says before approving, and drop the caffeine wording if it's gone.",
       "advice": [
         "Get your pills tested before you take them, whatever they're sold as. In the UK you can post a sample to WEDINOS.",
         "If a pill feels weak or slow, don't take more. PMMA can take up to 3 hours to fully kick in.",
@@ -77,9 +78,9 @@
         "Watch for overheating, a very fast pulse, muscle stiffness, confusion or fitting. Call 999 straight away if you see them.",
         "Don't use alone, and look out for your mates."
       ],
-      "reviewed_date": "2026-12-16",
+      "reviewed_date": "2026-12-22",
       "approved_by": "Jimmy",
-      "approved_at": "2026-12-16 08:30",
+      "approved_at": "2026-12-22 09:50",
       "history": [
         {
           "date": "2026-10-29",
@@ -104,6 +105,10 @@
         {
           "date": "2026-12-17",
           "change": "Updated with TEDI's 15 Dec update, adding a blue Punisher pill and a grey pill with no logo in the Netherlands. Stays an Alert. Update approved by Jimmy"
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Updated with Energy Control's 18 Dec alert of PMMA in pink Club 555 pills in Girona and Barcelona. Stays an Alert. Approved by Jimmy"
         }
       ]
     },
@@ -112,11 +117,11 @@
       "status": "approved",
       "classification": "heads-up",
       "title": "Fake mephedrone: 4-CMC, 2-MMC and others sold as 4-MMC and 3-MMC in Europe and the UK",
-      "summary": "Drug checking services in the UK, Vienna, Berlin and Slovenia keep finding 4-CMC and other little-known chemicals in powder or crystal sold as mephedrone (4-MMC) or 3-MMC. WEDINOS published 11 more UK samples with 4-CMC between 25 November and 7 December. Nine were sold as mephedrone or 3-MMC. One was powder sold as cocaine, which held cocaine and 4-CMC. One was a blue tablet sold as diazepam, which held 4-CMC and bromazolam, a strong benzo. 4-CMC has also turned up in UK powder sold as amphetamine, crystal sold as MDMA, pink \"tusi\" and a Red Bull ecstasy pill.",
+      "summary": "Drug checking services in the UK, Vienna, Berlin and Slovenia keep finding 4-CMC and other little-known chemicals in powder or crystal sold as mephedrone (4-MMC) or 3-MMC. WEDINOS published four more UK samples with 4-CMC on 16 and 18 December: crystal sold as 4MMC (PE13), powder sold as 4mmc that held 4-CMC, mephedrone and ketamine (CB2), white powder with nothing stated (SE1), and a pink Spiderman ecstasy pill (G12, Glasgow) that held 4-CMC with MDMA. checkit! in Vienna's 18 December report found 4-CMC in three more samples sold as mephedrone, two sold as MDMA, one sold as methamphetamine, and 4-BEC in four mephedrone samples.",
       "sold_as": "Mephedrone (4-MMC), 3-MMC, \"MMC\", \"mkat\", \"4M\". In the UK also amphetamine (speed), MDMA crystal, pink \"tusi\", a Red Bull ecstasy pill and one white tablet. New in December: cocaine and a blue tablet sold as diazepam",
       "detected": [
         "4-CMC",
-        "4-CMC with cocaine in powder sold as cocaine, and with bromazolam in a tablet sold as diazepam",
+        "4-CMC with cocaine in powder sold as cocaine, with bromazolam in a tablet sold as diazepam, and with MDMA in a pink Spiderman ecstasy pill",
         "2-MMC",
         "4-BEC",
         "N-ethylpentedrone (NEP)",
@@ -127,15 +132,15 @@
       "evidence_type": "Laboratory-confirmed",
       "testing_org": "WEDINOS (Wales, UK), checkit! (Vienna), drugchecking.berlin, DrogArt (Slovenia)",
       "issuing_org": "",
-      "source_url": "https://wedinos.wales/sample/w107305/",
-      "sample_ref": "checkit! report KW41 2026, DrogArt 9 Oct 2026, drugchecking.berlin 6 to 19 Oct 2026. Update: DrogArt 30 Oct 2026, dpDMC sold as 4-MMC (https://www.drogart.org/rezultati-in-opozorila/dpdmc-prodan-kot-4-mmc-na-darknetu/). Update: WEDINOS samples W106386, W106385, W106338, W106298, W105319, W104646, W104591, W104501, W105378. drugchecking.berlin 27 Oct 2026. Update 7 Nov: checkit! report KW45 2026. DrogArt 6 Nov 2026, 4-CMC sold as MMC and 2-MMC sold as 3-MMC in Ljubljana. WEDINOS 4-CMC: W106718, W103864, W102742, W101594, W102216 (sold as mephedrone), W102678, W102611 (sold as MDMA), W106741 (pink tusi). WEDINOS 2-MMC sold as MDMA: W103591, W103572. Update 10 Nov: WEDINOS 4-CMC W106852 (published 9 Nov), W101917, W101505, W101421, W101416, W101040, W101196, W074564, W100952, W100491, W101063 (tablet). 2-MMC sold as mephedrone: W101043, W100623. Update 13 Nov: drugchecking.berlin 2 Nov 2026, 4-CMC bought as 3-MMC. WEDINOS 4-CMC: W100351 (sold as amphetamine), W100058, W075613, W075505, W075599, W075597. 2-MMC: W075433, W075395, W075394. Update 16 Nov: DrogArt 13 Nov 2026, two warnings \"4-CMC prodan kot MMC v Ljubljani\" (https://www.drogart.org/rezultati-in-opozorila/4-cmc-prodan-kot-mmc-v-ljubljani/ and https://www.drogart.org/rezultati-in-opozorila/4-cmc-prodan-kot-mmc-v-ljubljani-2/). WEDINOS W106939 (sold as 3-MMC, published 13 Nov, https://wedinos.wales/sample/w106939/) and W075616 (Red Bull ecstasy tablet, MDMA with 4-CMC, published 23 Apr). Update 16 Dec: WEDINOS W107375 and W107374 (FY8), W107327 (M1), W106736 (M14), W106719 (EC1R, with NEP), W107783 and W107710 (E1), W107695 (SW9, mostly NEP), W107451 (WD24, mostly mephedrone), W107305 (WA14, sold as cocaine, https://wedinos.wales/sample/w107305/), W106326 (BH11, sold as diazepam, https://wedinos.wales/sample/w106326/)",
-      "source_date": "2026-12-07",
+      "source_url": "https://wedinos.wales/sample/w108527/",
+      "sample_ref": "checkit! report KW41 2026, DrogArt 9 Oct 2026, drugchecking.berlin 6 to 19 Oct 2026. Update: DrogArt 30 Oct 2026, dpDMC sold as 4-MMC (https://www.drogart.org/rezultati-in-opozorila/dpdmc-prodan-kot-4-mmc-na-darknetu/). Update: WEDINOS samples W106386, W106385, W106338, W106298, W105319, W104646, W104591, W104501, W105378. drugchecking.berlin 27 Oct 2026. Update 7 Nov: checkit! report KW45 2026. DrogArt 6 Nov 2026, 4-CMC sold as MMC and 2-MMC sold as 3-MMC in Ljubljana. WEDINOS 4-CMC: W106718, W103864, W102742, W101594, W102216 (sold as mephedrone), W102678, W102611 (sold as MDMA), W106741 (pink tusi). WEDINOS 2-MMC sold as MDMA: W103591, W103572. Update 10 Nov: WEDINOS 4-CMC W106852 (published 9 Nov), W101917, W101505, W101421, W101416, W101040, W101196, W074564, W100952, W100491, W101063 (tablet). 2-MMC sold as mephedrone: W101043, W100623. Update 13 Nov: drugchecking.berlin 2 Nov 2026, 4-CMC bought as 3-MMC. WEDINOS 4-CMC: W100351 (sold as amphetamine), W100058, W075613, W075505, W075599, W075597. 2-MMC: W075433, W075395, W075394. Update 16 Nov: DrogArt 13 Nov 2026, two warnings \"4-CMC prodan kot MMC v Ljubljani\" (https://www.drogart.org/rezultati-in-opozorila/4-cmc-prodan-kot-mmc-v-ljubljani/ and https://www.drogart.org/rezultati-in-opozorila/4-cmc-prodan-kot-mmc-v-ljubljani-2/). WEDINOS W106939 (sold as 3-MMC, published 13 Nov, https://wedinos.wales/sample/w106939/) and W075616 (Red Bull ecstasy tablet, MDMA with 4-CMC, published 23 Apr). Update 16 Dec: WEDINOS W107375 and W107374 (FY8), W107327 (M1), W106736 (M14), W106719 (EC1R, with NEP), W107783 and W107710 (E1), W107695 (SW9, mostly NEP), W107451 (WD24, mostly mephedrone), W107305 (WA14, sold as cocaine, https://wedinos.wales/sample/w107305/), W106326 (BH11, sold as diazepam, https://wedinos.wales/sample/w106326/). Update 19 Dec: WEDINOS W108098 (PE13, sold as 4MMC, published 16 Dec, https://wedinos.wales/sample/w108098/), W107715 (CB2, published 16 Dec), W108527 (G12, pink Spiderman ecstasy pill, published 16 Dec), W107886 (SE1, published 18 Dec). checkit! report KW51 2026, 18 Dec (https://checkit.wien/wp-content/uploads/2026/12/checkit_Warnungen_2026_KW51.pdf)",
+      "source_date": "2026-12-18",
       "location_label": "European",
-      "location_detail": "UK (WEDINOS postcodes for 4-CMC: CB4, RG1, SE17, SE01, SE13, SE5, N7, NW1, BH23, E1, E15, G44, TW8, EC1, E9, E2, TN14, E20, HP10, SY10, S18, NE3, PL1, LE19 (sold as amphetamine), PE30, AL1, SE58 (two), W8 (sold as 3-MMC) and KY76 as given (Red Bull ecstasy pill, KY76 is not a standard district). Published 25 Nov to 7 Dec: FY8 (two), M1, M14, EC1R, E1 (two), SW9, WD24, WA14 (sold as cocaine) and BH11 (sold as diazepam). 2-MMC: BH12 and BD10 (sold as MDMA), HP2 and PE30 (sold as mephedrone), SL4 and BS3 (two, sold as 4mmc)), Vienna (Austria), Berlin (Germany) and Slovenia (Ljubljana, including two more samples sold as MMC on 13 Nov, and Maribor for the dpDMC sample, which was bought on the darknet as a brown crystal). UK postcodes are where samples were sent from, not proof of where they were sold.",
+      "location_detail": "UK (WEDINOS postcodes for 4-CMC: CB4, RG1, SE17, SE01, SE13, SE5, N7, NW1, BH23, E1, E15, G44, TW8, EC1, E9, E2, TN14, E20, HP10, SY10, S18, NE3, PL1, LE19 (sold as amphetamine), PE30, AL1, SE58 (two), W8 (sold as 3-MMC) and KY76 as given (Red Bull ecstasy pill, KY76 is not a standard district). Published 25 Nov to 7 Dec: FY8 (two), M1, M14, EC1R, E1 (two), SW9, WD24, WA14 (sold as cocaine) and BH11 (sold as diazepam). Published 16 and 18 Dec: PE13, CB2, SE1 and G12 (pink Spiderman ecstasy pill). 2-MMC: BH12 and BD10 (sold as MDMA), HP2 and PE30 (sold as mephedrone), SL4 and BS3 (two, sold as 4mmc)), Vienna (Austria), Berlin (Germany) and Slovenia (Ljubljana, including two more samples sold as MMC on 13 Nov, and Maribor for the dpDMC sample, which was bought on the darknet as a brown crystal). UK postcodes are where samples were sent from, not proof of where they were sold.",
       "original_warning_level": "",
       "trend_status": "Established",
-      "why_classified": "Labs have confirmed it again and again through 2026, and WEDINOS published 11 more UK samples in under two weeks. It's now turning up in UK powder sold as cocaine and a tablet sold as diazepam, so people who don't use mephedrone may take it without knowing. Someone taking a benzo won't expect a stimulant. These chemicals are much less researched than mephedrone, and 4-CMC is suspected of damaging nerve cells. We have no reports of serious harm linked to the UK samples, so we suggest it stays a Heads Up.",
-      "uncertainty": "We can't say how much of the mephedrone, cocaine or diazepam on sale in the UK is affected. Samples are chosen by the people sending them in. The cocaine and diazepam finds are one sample each. In two of the 11, 4-CMC was only a minor part. The FY8 and E1 pairs may each be one batch. WEDINOS doesn't give the amounts. checkit! only lists samples it flagged.",
+      "why_classified": "Labs have confirmed it again and again through 2026, and WEDINOS published four more UK samples this week, including an ecstasy pill from Glasgow. In Vienna it has now turned up in MDMA crystal (in one sample more 4-CMC than MDMA) and in something sold as methamphetamine. People who think they're taking MDMA or mephedrone may take it without knowing. These chemicals are much less researched than mephedrone, and 4-CMC is suspected of damaging nerve cells. We have no reports of serious harm linked to the new UK samples, so we suggest it stays a Heads Up.",
+      "uncertainty": "We can't say how much of what's on sale in the UK is affected. Samples are chosen by the people sending them in. The Spiderman pill is one sample, and a pill's look tells you nothing about what's in it. WEDINOS doesn't give the amounts. checkit! only lists samples it flagged, and the Vienna finds are not UK evidence.",
       "advice": [
         "Get it tested if you can. Powder sold as speed or cocaine, crystal sold as MDMA, ecstasy pills and even tablets sold as diazepam have contained 4-CMC.",
         "If it looks, smells or feels different from what you expect, don't take more.",
@@ -143,9 +148,9 @@
         "Don't mix with alcohol or other stimulants.",
         "If someone overheats, has chest pain, a very fast heartbeat or seems very agitated or paranoid, call 999."
       ],
-      "reviewed_date": "2026-12-16",
+      "reviewed_date": "2026-12-19",
       "approved_by": "Jimmy",
-      "approved_at": "2026-12-16 08:31",
+      "approved_at": "2026-12-22 09:52",
       "history": [
         {
           "date": "2026-10-29",
@@ -178,6 +183,10 @@
         {
           "date": "2026-12-17",
           "change": "Added 11 more WEDINOS samples with 4-CMC, including one sold as cocaine and one sold as diazepam. Stays a Heads Up. Update approved by Jimmy"
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Updated with 4 more WEDINOS samples with 4-CMC, including a pink Spiderman ecstasy pill in Glasgow, and checkit!'s 18 Dec report. Stays a Heads Up. Approved by Jimmy"
         }
       ]
     },
@@ -186,7 +195,7 @@
       "status": "approved",
       "classification": "alert",
       "title": "Synthetic cannabinoids found in cannabis, CBD and THC vapes, including in the UK",
-      "summary": "Drug checking services in the UK, Austria, Germany and Slovenia keep finding synthetic cannabinoids in products sold as cannabis, CBD, HHC and THC vape liquid. WEDINOS found them in 13 more UK samples published between 23 November and 15 December, nearly all vape liquids sold as THC or cannabis. Two liquids sold as nicotine held one too. The newest, a CBD vape liquid from WD17 (Watford), held 5F-ADB, and the person reported losing consciousness, memory loss, violence and suicidal thoughts. Others reported nausea, vomiting, paranoia, panic attacks, hallucinations and an irregular heartbeat. These chemicals are far stronger than THC.",
+      "summary": "Drug checking services in the UK, Austria, Germany and Slovenia keep finding synthetic cannabinoids in products sold as cannabis, CBD, HHC and THC vape liquid. WEDINOS published four more UK samples on 16 and 18 December. A THC liquid from B23 (Birmingham) held 5F-ADB and MDMB-INACA, and the person reported losing consciousness, an irregular heartbeat, nausea and a panic attack. A flavoured THC vape liquid in Kingston Soda Vinberry packaging (LS10, Leeds) and a THC oil that was vaped (BD20) held MDMB-4en-PINACA, as did found plant matter from CF10 (Cardiff). These chemicals are far stronger than THC.",
       "sold_as": "Cannabis, weed, cannabis oil, live resin, CBD and THC vape liquid, HHC, hash. In the UK also nicotine vape juice and one sample sold as crack",
       "detected": [
         "MDMB-PINACA",
@@ -202,15 +211,15 @@
       "evidence_type": "Laboratory-confirmed",
       "testing_org": "WEDINOS (Wales, UK), checkit! (Vienna), DrogArt (Slovenia), drugchecking.berlin",
       "issuing_org": "",
-      "source_url": "https://checkit.wien/wp-content/uploads/2026/10/checkit_Warnungen_2026_KW41.pdf",
-      "sample_ref": "checkit! report KW41 2026 and earlier reports, DrogArt warnings 2026. UK: WEDINOS samples W105521, W105086, W104677, W104410, W105932, W106724, W106231, 100004581, W105023, W105974. Update 7 Nov: WEDINOS W104027, W103744, W103194, W102853, W103076, W102044, W102713, W102907, W102311, W076323. checkit! report KW45 2026. Update 13 Dec: WEDINOS W106789 and W106793 (DL5), W106056 (E10), W107777 and W107779 (NE33), W107164 and W107165 (NW98 as given, sold as nicotine), 000237496-2 (NP20), W106407 and W106768 (RM16), W107476 (L30), W106541 (NW9). Published 23 Nov to 9 Dec 2026 (https://wedinos.wales/sample/w106789/). Update 16 Dec: W108171 (WD17, CBD vape liquid, 5F-ADB, published 15 Dec, https://wedinos.wales/sample/w108171/)",
-      "source_date": "2026-12-15",
+      "source_url": "https://wedinos.wales/sample/w108430/",
+      "sample_ref": "checkit! report KW41 2026 and earlier reports, DrogArt warnings 2026. UK: WEDINOS samples W105521, W105086, W104677, W104410, W105932, W106724, W106231, 100004581, W105023, W105974. Update 7 Nov: WEDINOS W104027, W103744, W103194, W102853, W103076, W102044, W102713, W102907, W102311, W076323. checkit! report KW45 2026. Update 13 Dec: WEDINOS W106789 and W106793 (DL5), W106056 (E10), W107777 and W107779 (NE33), W107164 and W107165 (NW98 as given, sold as nicotine), 000237496-2 (NP20), W106407 and W106768 (RM16), W107476 (L30), W106541 (NW9). Published 23 Nov to 9 Dec 2026 (https://wedinos.wales/sample/w106789/). Update 16 Dec: W108171 (WD17, CBD vape liquid, 5F-ADB, published 15 Dec, https://wedinos.wales/sample/w108171/). Update 19 Dec: W108430 (B23, THC liquid, 5F-ADB and MDMB-INACA, published 16 Dec, loss of consciousness reported, https://wedinos.wales/sample/w108430/), W107931 (LS10, THC vape liquid, Kingston Soda Vinberry, published 18 Dec), W107798 (BD20, THC oil, published 18 Dec), 000233743-2 (CF10, found plant matter, published 18 Dec)",
+      "source_date": "2026-12-18",
       "location_label": "European",
-      "location_detail": "UK (WEDINOS postcodes G82, RM10, CF81, SR2, ME7, NE34, B11, AB12, AB24, LS18, RH12, L1, NE39, E13, PO73, BS19, and from 23 Nov to 15 Dec DL5 (two), E10, NE33 (two), NW98 as given (two, not a standard district), NP20, RM16 (two), L30, NW9 and WD17), Vienna (Austria), Berlin (Germany), Ljubljana (Slovenia) and Czechia. UK postcodes are where samples were sent from, not proof of where they were sold.",
+      "location_detail": "UK (WEDINOS postcodes G82, RM10, CF81, SR2, ME7, NE34, B11, AB12, AB24, LS18, RH12, L1, NE39, E13, PO73, BS19, and from 23 Nov to 15 Dec DL5 (two), E10, NE33 (two), NW98 as given (two, not a standard district), NP20, RM16 (two), L30, NW9 and WD17, and published 16 to 18 Dec B23, LS10, BD20 and CF10), Vienna (Austria), Berlin (Germany), Ljubljana (Slovenia) and Czechia. UK postcodes are where samples were sent from, not proof of where they were sold.",
       "original_warning_level": "",
       "trend_status": "Repeated",
-      "why_classified": "Labs in several countries have confirmed it again and again this year, and a UK lab keeps finding it in vapes sold as THC, cannabis and even nicotine, with 13 more published in the last month. Synthetic cannabinoids are many times stronger than THC and can cause collapse, seizures and psychosis. One person who used a CBD vape reported losing consciousness. Others reported vomiting, paranoia, panic attacks, hallucinations and an irregular heartbeat. That's why it stays an Alert.",
-      "uncertainty": "We can't say how much of the UK market is affected, as these samples were chosen by the people sending them in. Effects are self-reported. WEDINOS doesn't give the amounts. The two NE33, RM16 and DL5 pairs may each be one batch. A product's look, smell or packaging won't tell you.",
+      "why_classified": "Labs in several countries have confirmed it again and again this year, and a UK lab keeps finding it in vapes sold as THC, cannabis and even nicotine, with four more published this week. Synthetic cannabinoids are many times stronger than THC and can cause collapse, seizures and psychosis. The person who used the Birmingham THC liquid reported losing consciousness and an irregular heartbeat, the second loss of consciousness reported with a vape in under a week. That's why it stays an Alert.",
+      "uncertainty": "We can't say how much of the UK market is affected, as these samples were chosen by the people sending them in. Effects are self-reported. WEDINOS doesn't give the amounts. The Kingston Soda Vinberry name is what was on the packaging sent in. Other products with the same name may be different, and a product's look, smell or packaging won't tell you what's in it.",
       "advice": [
         "Be wary of vapes, edibles and CBD products from unknown sellers, including vapes sold as nicotine.",
         "If it hits much harder or faster than you expect, stop.",
@@ -218,9 +227,9 @@
         "Don't use alone.",
         "If someone collapses, fits, can't be woken or struggles to breathe, call 999 and put them in the recovery position if they're breathing."
       ],
-      "reviewed_date": "2026-12-16",
+      "reviewed_date": "2026-12-19",
       "approved_by": "Jimmy",
-      "approved_at": "2026-12-16 08:34",
+      "approved_at": "2026-12-22 09:51",
       "history": [
         {
           "date": "2026-10-29",
@@ -237,6 +246,10 @@
         {
           "date": "2026-12-17",
           "change": "Added 13 more WEDINOS samples, nearly all vape liquids, including two sold as nicotine. Stays an Alert. Update approved by Jimmy"
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Updated with 4 more WEDINOS samples, including a Birmingham THC liquid with loss of consciousness reported. Stays an Alert. Approved by Jimmy"
         }
       ]
     },
@@ -341,7 +354,7 @@
       "status": "approved",
       "classification": "alert",
       "title": "Nitazenes found in UK heroin, fake M30 tablets and a fake temazepam tablet",
-      "summary": "WEDINOS has found nitazenes, very strong synthetic opioids, in more than 20 UK samples, mostly heroin, plus blue tablets marked M30 and a white tablet sold as temazepam. Newest, published 8 December: heroin sent in on 13 November from the EH48 postcode area in West Lothian held metonitazene. Two Newport (NP20) samples published 18 November held metonitazene with xylazine, an animal sedative. These drugs can stop someone breathing in tiny amounts, and naloxone won't reverse xylazine.",
+      "summary": "WEDINOS has found nitazenes, very strong synthetic opioids, in more than 20 UK samples, mostly heroin, plus blue tablets marked M30 and a white tablet sold as temazepam. Newest, published 18 December: brown heroin sent in on 13 November from the PH1 postcode area (Perth) held a small amount of metonitazene. The person injected it. Two Newport (NP20) samples published 18 November held metonitazene with xylazine, an animal sedative. These drugs can stop someone breathing in tiny amounts, and naloxone won't reverse xylazine.",
       "sold_as": "Heroin. Also blue tablets marked M30, sold as oxycodone or an unspecified opioid, one white tablet sold as a nitazene, one white tablet sold as temazepam, and one brown liquid with nothing stated",
       "detected": [
         "Metonitazene",
@@ -360,15 +373,15 @@
       "evidence_type": "Laboratory-confirmed",
       "testing_org": "WEDINOS (Wales, UK)",
       "issuing_org": "WEDINOS",
-      "source_url": "https://wedinos.wales/sample/w107580/",
-      "sample_ref": "WEDINOS samples W105132, W104433, W105120, W105400 and W104180. Update: W106053, W102863, W102976, W102020, W103073, W103913, 000239974-2 (heroin) and W103567 (M30 tablet). Update 10 Nov: W101291, W069113, W101033, W100709, W100279, 000235810-2 (found during an overdose) and 000233464-2 (tablet). Update 13 Nov: fake temazepam tablet W106783 (https://wedinos.wales/sample/w106783/). Heroin W100254, W075674, W075145. Update 19 Nov: WEDINOS 000240444-2 (heroin, https://wedinos.wales/sample/000240444-2/) and 000240458-2 (brown liquid, https://wedinos.wales/sample/000240458-2/), both NP20, published 18 Nov. Update 13 Dec: WEDINOS W107580 (heroin, EH48, received 13 Nov, published 8 Dec, https://wedinos.wales/sample/w107580/)",
-      "source_date": "2026-12-08",
+      "source_url": "https://wedinos.wales/sample/w107480/",
+      "sample_ref": "WEDINOS samples W105132, W104433, W105120, W105400 and W104180. Update: W106053, W102863, W102976, W102020, W103073, W103913, 000239974-2 (heroin) and W103567 (M30 tablet). Update 10 Nov: W101291, W069113, W101033, W100709, W100279, 000235810-2 (found during an overdose) and 000233464-2 (tablet). Update 13 Nov: fake temazepam tablet W106783 (https://wedinos.wales/sample/w106783/). Heroin W100254, W075674, W075145. Update 19 Nov: WEDINOS 000240444-2 (heroin, https://wedinos.wales/sample/000240444-2/) and 000240458-2 (brown liquid, https://wedinos.wales/sample/000240458-2/), both NP20, published 18 Nov. Update 13 Dec: WEDINOS W107580 (heroin, EH48, received 13 Nov, published 8 Dec, https://wedinos.wales/sample/w107580/). Update 19 Dec: WEDINOS W107480 (heroin, PH1, received 13 Nov, published 18 Dec, metonitazene as a minor part, https://wedinos.wales/sample/w107480/)",
+      "source_date": "2026-12-18",
       "location_label": "UK-wide",
-      "location_detail": "England, Wales and Scotland. Postcodes given with the samples: RH5 and BH14 (M30 tablets), NP33 as given (temazepam tablet, NP33 is not a standard district), ZE1, SA1, SM2 (two samples), TD12, G82, PH1 (three samples), EH7, EH6, EH12, EH15, EH48 (two samples, including one published 8 Dec), EH54, KA11, NP20 (three samples, including the two published 18 Nov) and CF10. G741 as given (not a standard district). Two samples had no postcode. NP20 is central Newport. Those are samples sent in, not proof of where the drugs are sold.",
+      "location_detail": "England, Wales and Scotland. Postcodes given with the samples: RH5 and BH14 (M30 tablets), NP33 as given (temazepam tablet, NP33 is not a standard district), ZE1, SA1, SM2 (two samples), TD12, G82, PH1 (four samples, including one published 18 Dec), EH7, EH6, EH12, EH15, EH48 (two samples, including one published 8 Dec), EH54, KA11, NP20 (three samples, including the two published 18 Nov) and CF10. G741 as given (not a standard district). Two samples had no postcode. NP20 is central Newport. Those are samples sent in, not proof of where the drugs are sold.",
       "original_warning_level": "No warning level. WEDINOS sample results",
       "trend_status": "Repeated",
-      "why_classified": "A UK lab has confirmed these opioids in more than 20 samples in England, Wales and Scotland, and they are still turning up: the newest was sent in on 13 November. Nitazenes can kill in tiny amounts, and people buying heroin may not know they're there. Some samples also held xylazine or strong benzos, which make stopped breathing more likely. Several people sending samples in have reported loss of consciousness, and one sample was handed in after an overdose. That's why it stays an Alert.",
-      "uncertainty": "Samples are chosen by the people sending them in, so we can't say how common it is. Effects are self-reported. The newest sample reported nausea only. WEDINOS doesn't give the amounts. Some samples are Welsh-language pages (IDs ending -2) and may also appear under English IDs, so please count them once. W100279 shows a received date after its publish date, so its dates may be wrong. N-propionitrile chlorphine is listed by WEDINOS but we know very little about it.",
+      "why_classified": "A UK lab has confirmed these opioids in more than 20 samples in England, Wales and Scotland, and they are still turning up: the newest was sent in on 13 November and is the fourth from the PH1 area. Nitazenes can kill in tiny amounts, and people buying heroin may not know they're there. Some samples also held xylazine or strong benzos, which make stopped breathing more likely. Several people sending samples in have reported loss of consciousness, and one sample was handed in after an overdose. That's why it stays an Alert.",
+      "uncertainty": "Samples are chosen by the people sending them in, so we can't say how common it is. Effects are self-reported. The newest sample listed paranoia and agitation but no overdose. WEDINOS doesn't give the amounts, and in the newest sample metonitazene was only a minor part. Some samples are Welsh-language pages (IDs ending -2) and may also appear under English IDs, so please count them once. N-propionitrile chlorphine is listed by WEDINOS but we know very little about it.",
       "advice": [
         "Don't use alone, and don't all use at the same time, so someone can call for help.",
         "Carry naloxone. In the UK you can get it free from many drug services and some pharmacies. It's worth carrying if you take street benzos too.",
@@ -376,9 +389,9 @@
         "Don't mix with alcohol, benzos, GHB/GBL or other opioids. A street benzo tablet may already contain an opioid.",
         "If someone can't be woken, has slow or no breathing, or blue lips, call 999, give naloxone if you have it and put them in the recovery position. Naloxone won't reverse xylazine or medetomidine, so still call 999 even if they start breathing."
       ],
-      "reviewed_date": "2026-12-13",
+      "reviewed_date": "2026-12-19",
       "approved_by": "Jimmy",
-      "approved_at": "2026-12-16 08:33",
+      "approved_at": "2026-12-22 09:51",
       "history": [
         {
           "date": "2026-11-05",
@@ -403,6 +416,10 @@
         {
           "date": "2026-12-17",
           "change": "Added metonitazene in heroin from the EH48 postcode area, published by WEDINOS on 8 Dec. Stays an Alert. Update approved by Jimmy"
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Updated with metonitazene in heroin from Perth (PH1), published by WEDINOS on 18 Dec. Stays an Alert. Approved by Jimmy"
         }
       ]
     },
