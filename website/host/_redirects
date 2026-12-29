@@ -1,6 +1,19 @@
 # The old test address goes to the real domain, so Google only sees one copy of the site.
 https://ravesafecommunity.netlify.app/*   https://ravesafecommunity.com/:splat   301!
 
+# Short links for social media (29 Dec 2026). Each adds a GoatCounter tag so we can see where visitors came from.
+# 302 = temporary, so a destination can be changed later without browsers remembering the old one.
+/ig        /?utm_source=instagram&utm_campaign=bio              302
+/ig/       /?utm_source=instagram&utm_campaign=bio              302
+/igs       /?utm_source=instagram&utm_campaign=story            302
+/igs/      /?utm_source=instagram&utm_campaign=story            302
+/fb        /?utm_source=facebook&utm_campaign=bio               302
+/fb/       /?utm_source=facebook&utm_campaign=bio               302
+/tiktok    /?utm_source=tiktok&utm_campaign=bio                 302
+/tiktok/   /?utm_source=tiktok&utm_campaign=bio                 302
+/hu        /heads-up/?utm_source=social&utm_campaign=heads-up   302
+/hu/       /heads-up/?utm_source=social&utm_campaign=heads-up   302
+
 # Old WordPress addresses -> new homes. 301 = moved for good, so Google passes the ranking across.
 # Old merged pages, the About page, the shop, planets and old PDF links.
 

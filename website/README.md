@@ -76,3 +76,19 @@ Rate limits and repeats are tracked in Netlify Blobs (store `form-guard`) using 
 
 Needs two environment variables in Netlify (Site configuration > Environment variables): `FORM_SECRET` (a long random string) and `SMTP_PASSWORD` (a Zoho app password for miss.k@, called "Netlify forms" in Zoho). Both added by Sid on 20 December 2026, for Production and Deploy Previews. Optional: `SMTP_USER`, `SMTP_HOST`, `SMTP_PORT`, `FORM_TO`.
 Tests: run the checks locally with plain Node against `netlify/lib/submit-core.mjs` (see the test cases listed in the pull request that added this).
+
+## Short links and visitor counting (added 29 December 2026)
+
+Visits are counted by GoatCounter (ravesafecommunity.goatcounter.com), live site only. No cookies, nothing personal.
+
+Short links for social media live in `host/_redirects`. Each one sends people to a page with a GoatCounter tag added, so the dashboard shows where they came from (Campaigns and referrers):
+
+| Short link | Goes to | Used for |
+|---|---|---|
+| /ig | homepage, instagram / bio | Instagram bio |
+| /igs | homepage, instagram / story | Instagram story link stickers |
+| /fb | homepage, facebook / bio | Facebook |
+| /tiktok | homepage, tiktok / bio | TikTok bio |
+| /hu | Heads Up, social / heads-up | Sharing Heads Up alerts on any platform |
+
+To add one, copy a pair of lines (with and without the trailing slash) and change the name and tags. Tags are lower case with hyphens. Keep them as 302 so the destination can be changed later.
