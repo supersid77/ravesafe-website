@@ -25,6 +25,8 @@ ORIG = ROOT / "images-original"
 DL_ORIG = ROOT / "downloads"
 missing_downloads = set()
 SITE_URL = "https://ravesafecommunity.com"
+# Visitor counting (GoatCounter: no cookies, nothing personal). Live site only, so test builds and previews aren't counted.
+ANALYTICS = '<script data-goatcounter="https://ravesafecommunity.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n'
 PREVIEW = "--preview" in sys.argv
 
 IMAGES = {k: v for k, v in json.loads((ROOT / "data/images.json").read_text()).items() if not k.startswith("_")}
@@ -276,6 +278,7 @@ def build():
                 .replace("{{ canonical }}", SITE_URL + path)
                 .replace("{{ logo }}", logo)
                 .replace("{{ misk_photo }}", misk_photo)
+                .replace("{{ analytics }}", "" if headsup.is_preview() else ANALYTICS)
                 .replace("{{ robots }}", '<meta name="robots" content="noindex">\n' if meta.get("robots") == "noindex" else ""))
         page = new_tab(page)
         # Mark the current page in the menu
