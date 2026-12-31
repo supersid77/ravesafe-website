@@ -92,3 +92,14 @@ Short links for social media live in `host/_redirects`. Each one sends people to
 | /hu | Heads Up, social / heads-up | Sharing Heads Up alerts on any platform |
 
 To add one, copy a pair of lines (with and without the trailing slash) and change the name and tags. Tags are lower case with hyphens. Keep them as 302 so the destination can be changed later.
+
+## Blog articles
+
+The blog lives at /blog/. Each article is one page in src/pages, named blog-<slug>.html, with front matter giving its title, description and path (/blog/<slug>/).
+
+To add an article:
+1. Copy an existing blog page and rename it.
+2. Keep the article inside `<article class="post">` so it picks up the blog styles, and end it with `{{ disclaimer }}`.
+3. Put photos in images-original and add their alt text to data/images.json, then use the `{{ photo "name" "size" }}` shortcode.
+4. Tag links to our own pages with `?utm_source=blog&utm_campaign=<slug>`.
+5. Add a card for it at the top of the list in src/pages/blog.html.
