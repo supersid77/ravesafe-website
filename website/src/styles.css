@@ -410,6 +410,9 @@ a.card:hover { border-color: var(--line-strong); transform: translateY(-2px); co
 .socials a { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 999px; border: 1.5px solid var(--line-strong); color: var(--white); }
 .socials a:hover { border-color: var(--lime); color: var(--lime); }
 .footer-base { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; }
+.footer-credit { margin: 16px 0 0; font-size: 12px; color: var(--mist); }
+.footer-credit a { color: var(--mist); }
+.footer-credit a:hover { color: var(--lime); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
