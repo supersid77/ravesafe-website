@@ -156,6 +156,58 @@ def read_page(p):
     return meta, text[m.end():]
 
 
+def social_tags(meta, path):
+    """og:type, share image, Twitter card and, for blog articles, Article structured data."""
+    is_article = path.startswith("/blog/") and path != "/blog/"
+    out = f'<meta property="og:type" content="{"article" if is_article else "website"}">\n'
+    img = meta.get("image")
+    if img:
+        made = make_webp(img, SIZES["wide"][0])
+        if made:
+            u, w, h = made[-1]
+            # Some apps (WhatsApp, older Facebook) won't show WebP previews, so share a JPEG copy
+            src = next((p for p in ORIG.glob(img + ".*")), None) if "ORIG" in globals() else None
+            if src:
+                share = DIST / "img" / f"{img}-share.jpg"
+                if not share.exists():
+                    with Image.open(src) as im:
+                        im = im.convert("RGB")
+                        im.thumbnail((1200, 1200))
+                        w, h = im.size
+                        share.parent.mkdir(parents=True, exist_ok=True)
+                        im.save(share, "JPEG", quality=82, optimize=True)
+                else:
+                    with Image.open(share) as im:
+                        w, h = im.size
+                u = f"/img/{img}-share.jpg"
+            alt = IMAGES.get(img, {}).get("alt", "")
+            out += (f'<meta property="og:image" content="{SITE_URL}{u}">\n'
+                    f'<meta property="og:image:width" content="{w}">\n<meta property="og:image:height" content="{h}">\n'
+                    f'<meta property="og:image:alt" content="{html.escape(alt)}">\n'
+                    '<meta name="twitter:card" content="summary_large_image">\n')
+    if is_article:
+        date = meta.get("date", "")
+        if date:
+            out += f'<meta property="article:published_time" content="{date}">\n'
+        data = {
+            "@context": "https://schema.org", "@type": "BlogPosting",
+            "headline": meta.get("headline", meta["title"]),
+            "description": meta["description"],
+            "mainEntityOfPage": SITE_URL + path,
+            "author": {"@type": "Organization", "name": "RaveSafe Community", "url": SITE_URL + "/"},
+            "publisher": {"@type": "Organization", "name": "RaveSafe Community", "url": SITE_URL + "/",
+                          "logo": {"@type": "ImageObject", "url": SITE_URL + "/pwa-icon-512.png"}},
+            "inLanguage": "en-GB",
+        }
+        if date:
+            data["datePublished"] = date
+            data["dateModified"] = meta.get("updated", date)
+        if img and made:
+            data["image"] = SITE_URL + made[-1][0]
+        out += '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
+    return out
+
+
 def relativise(page_html, depth):
     """For preview builds: turn /root links into relative ones that work without a server."""
     up = "../" * depth if depth else "./"
@@ -275,6 +327,7 @@ def build():
         page = (layout.replace("{{ content }}", body)
                 .replace("{{ title }}", html.escape(meta["title"]))
                 .replace("{{ description }}", html.escape(meta["description"]))
+                .replace("{{ og }}", social_tags(meta, path))
                 .replace("{{ canonical }}", SITE_URL + path)
                 .replace("{{ logo }}", logo)
                 .replace("{{ misk_photo }}", misk_photo)

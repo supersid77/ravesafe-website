@@ -102,4 +102,11 @@ To add an article:
 2. Keep the article inside `<article class="post">` so it picks up the blog styles, and end it with `{{ disclaimer }}`.
 3. Put photos in images-original and add their alt text to data/images.json, then use the `{{ photo "name" "size" }}` shortcode.
 4. Tag links to our own pages with `?utm_source=blog&utm_campaign=<slug>`.
+6. Front matter for search and sharing:
+   - `title`: what shows in Google. Under 60 characters, with the words people actually search for near the start.
+   - `description`: the Google snippet. Under 155 characters.
+   - `headline`: the article's full headline for Google's article details.
+   - `image`: the photo name used when the link is shared on social media.
+   - `date`: publish date as YYYY-MM-DD. Add `updated: YYYY-MM-DD` if you change it later.
+7. Keep the subheading inside the `<h1>` as `<span class="bp-kick">`, and use plain, searchable wording in the `<h2>` headings.
 5. Add a card for it at the top of the list in src/pages/blog.html.

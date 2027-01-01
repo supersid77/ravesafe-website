@@ -853,3 +853,6 @@ sup.tm { font-size: 0.4em; vertical-align: 0.95em; line-height: 0; margin-left: 
 .blog-card h2 a:hover,.blog-card h2 a:focus-visible{color:var(--lime)}
 .blog-card p{margin:0;color:var(--soft)}
 .blog-card .btn{align-self:flex-start;margin-top:auto}
+
+/* Subheading sits inside the h1 so search engines read the full title */
+.post .bp-hero h1 .bp-kick{display:block;max-width:none}
