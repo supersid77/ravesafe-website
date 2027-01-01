@@ -176,7 +176,7 @@ def blog_articles():
             "short": short if rest else head, "rest": rest[:1].upper() + rest[1:], "blurb": meta["description"],
             "episode": int(ep.group(1)) if ep else 0,
             "when": f"{d} {MONTHS[m - 1]} {y}", "mins": mins.group(1) if mins else "",
-            "key": (meta["date"], int(ep.group(1)) if ep else 0),
+            "key": (meta["date"], meta.get("time", "00:00"), int(ep.group(1)) if ep else 0),
         })
     items.sort(key=lambda a: a["key"], reverse=True)
     return items

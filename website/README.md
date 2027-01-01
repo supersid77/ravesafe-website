@@ -115,7 +115,7 @@ To add an article:
 
 The blog home (`/blog/`) builds itself from the articles. You never edit its list by hand. Each article's front matter decides where it appears:
 
-- The newest article (by `date`) goes at the top as the featured card.
+- The newest article goes at the top as the featured card. Articles are ordered by `date`, then by the optional `time` (24-hour, like `time: 18:15`), so when several go up on the same day the latest one is featured. Give every new article a `time`.
 - Any article with a "Beyond The Beat · Episode NN" label goes in the Beyond The Beat row, newest first.
 - Every other article goes in the "More articles" list. After six, older ones sit behind "Show older articles".
 
