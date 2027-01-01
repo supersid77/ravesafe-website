@@ -323,7 +323,7 @@
  },
  "green-exit-sign-dark-wall": {
   "alt": "A lit green emergency exit sign with a running figure and arrow on a dark stone wall",
-  "note": "Unsplash, Andrew Teoh (SKrgZQgYy2g). Credit shown on the blog post"
+  "note": "Unsplash, Andrew Teoh (SKrgZQgYy2g). Darkened so the headline reads clearly. Credit shown on the blog post"
  },
  "empty-venue-stage-lights-blue": {
   "alt": "An empty music venue with blue stage lights and haze over a bare dancefloor",
@@ -332,5 +332,25 @@
  "club-crowd-cyan-lights-silhouettes": {
   "alt": "Silhouettes of a club crowd under disco balls and cyan light beams",
   "note": "Unsplash, Kajetan Sumila (_pTudTMF5qk). Credit shown on the blog post"
+ },
+ "manchester-city-centre-towers-dusk": {
+  "alt": "Manchester city centre at dusk, with red-brick buildings and tall glass towers",
+  "note": "Unsplash, Jonny Gios (R8RIiYxJ7AA). Credit shown on the blog post"
+ },
+ "manchester-bee-mosaic-rain": {
+  "alt": "A Manchester worker bee design in mosaic style on a rain-spotted dark window",
+  "note": "Unsplash, Jonny Gios (DuxbN-OMN0w). Credit shown on the blog post"
+ },
+ "liverpool-waterfront-night-liver-building": {
+  "alt": "Liverpool's waterfront at night, with the Royal Liver Building lit up between modern blocks",
+  "note": "Unsplash, Neil Martin (RZ8OIEVtRnc). Credit shown on the blog post"
+ },
+ "phone-low-battery-hand": {
+  "alt": "A hand holding a smartphone showing an empty battery icon",
+  "note": "Unsplash, Alexander Andrews (ivtjHB_pxq4). Credit shown on the blog post"
+ },
+ "uk-police-officers-patrol-crowd": {
+  "alt": "Three UK police officers in high-visibility jackets walking through a crowd at a public event",
+  "note": "Unsplash, King's Church International (3zfTVVStzgs). Bystanders' faces softened. Credit shown on the blog post"
  }
 }
