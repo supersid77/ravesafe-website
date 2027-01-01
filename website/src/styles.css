@@ -881,8 +881,8 @@ sup.tm { font-size: 0.4em; vertical-align: 0.95em; line-height: 0; margin-left: 
 .post--btb .bp-alt{background:var(--panel);border-color:var(--line)}
 .post--btb .bp-figure{border-color:var(--line)}
 .post.post--btb a:not(.btn):not(.cta):not(.bp-cta):not(.bp-bub){color:var(--vio2)}
-.post.post--btb a.cta{background:var(--vio);color:#fff;border-color:var(--vio)}
-.post.post--btb a.cta:hover,.post.post--btb a.cta:focus-visible{background:#A52FD6;color:#fff}
+.post.post--btb a.cta:not(.btn):not(.bp-cta){background:var(--vio);color:#fff;border-color:var(--vio)}
+.post.post--btb a.cta:not(.btn):not(.bp-cta):hover,.post.post--btb a.cta:not(.btn):not(.bp-cta):focus-visible{background:#A52FD6;color:#fff}
 .post--btb .bp-quote{background:linear-gradient(120deg,#5B1C86,#C040F0);color:#fff}
 .post--btb .bp-quote p{font-family:Montserrat,Inter,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(26px,4.4vw,48px)}
 .post--btb .bp-quote p b{color:var(--grn);font-weight:900}
