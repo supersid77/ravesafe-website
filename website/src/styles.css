@@ -856,3 +856,37 @@ sup.tm { font-size: 0.4em; vertical-align: 0.95em; line-height: 0; margin-left: 
 
 /* Subheading sits inside the h1 so search engines read the full title */
 .post .bp-hero h1 .bp-kick{display:block;max-width:none}
+
+/* =========================================================
+   Beyond The Beat series (added 1 Jan 2027). Add class
+   "post--btb" to the article. Dark purple, neon violet,
+   soft green, heavy Montserrat headings.
+   ========================================================= */
+@font-face { font-family: "Montserrat"; src: url("fonts/montserrat-900.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("fonts/montserrat-800.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: swap; }
+.post--btb{--night:#0A0712;--panel:#140E20;--line:#2B1D42;--vio:#C040F0;--vio2:#D27CF2;--grn:#9CF078;--mist:#B5A9C6;background:var(--night)}
+.post--btb h1,.post--btb h2,.post--btb .bp-big{font-family:Montserrat,"Arial Black",Inter,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-.01em;line-height:1}
+.post--btb h2{font-size:clamp(26px,3.6vw,38px)}
+.post--btb h2::after{content:"";display:block;width:64px;height:5px;border-radius:3px;background:var(--grn);margin-top:14px}
+.post--btb h3{font-family:Montserrat,Inter,sans-serif;font-weight:800}
+.post--btb .bp-hero h1{font-size:clamp(40px,7vw,86px);max-width:14ch}
+.post--btb .bp-hero h1 b{color:var(--vio);font-weight:900}
+.post--btb .bp-hero h1 .bp-kick{font-family:Inter,sans-serif;text-transform:none;font-weight:600;letter-spacing:0;font-size:clamp(19px,2.4vw,26px);line-height:1.3;color:#EDE4F7;margin-top:18px;max-width:30ch}
+.post--btb .bp-hero h1 .bp-kick::before{content:"";display:block;width:80px;height:5px;border-radius:3px;background:var(--grn);margin-bottom:16px}
+.post--btb .bp-hero::after{background:linear-gradient(180deg,rgba(10,7,18,.05) 0%,rgba(10,7,18,.45) 50%,var(--night) 97%),linear-gradient(90deg,rgba(10,7,18,.55) 0%,rgba(10,7,18,0) 60%)}
+.post--btb .btb-label{display:flex;align-items:center;gap:12px;font:800 13px/1 Montserrat,Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--vio2);margin-bottom:18px}
+.post--btb .btb-label::after{content:"";flex:0 0 90px;height:2px;background:var(--vio)}
+.post--btb .bp-ribbon{background:var(--line)}
+.post--btb .bp-ribbon div{background:rgba(20,14,32,.92)}
+.post--btb .bp-alt{background:var(--panel);border-color:var(--line)}
+.post--btb .bp-figure{border-color:var(--line)}
+.post.post--btb a:not(.btn):not(.cta):not(.bp-cta):not(.bp-bub){color:var(--vio2)}
+.post.post--btb a.cta{background:var(--vio);color:#fff;border-color:var(--vio)}
+.post.post--btb a.cta:hover,.post.post--btb a.cta:focus-visible{background:#A52FD6;color:#fff}
+.post--btb .bp-quote{background:linear-gradient(120deg,#5B1C86,#C040F0);color:#fff}
+.post--btb .bp-quote p{font-family:Montserrat,Inter,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(26px,4.4vw,48px)}
+.post--btb .bp-quote p b{color:var(--grn);font-weight:900}
+.post--btb .bp-card{border-color:var(--line)}
+.post--btb .bp-card b{color:#fff}
+.post--btb .bp-tile{border-color:var(--line)}
+.blog-card__series{display:inline-block;align-self:flex-start;width:fit-content;font:800 11px/1 Montserrat,Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#D27CF2;border:1px solid #C040F0;border-radius:999px;padding:5px 10px;margin-bottom:8px}
