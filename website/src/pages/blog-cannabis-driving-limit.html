@@ -1,0 +1,379 @@
+---
+title: Cannabis and Driving: The 2µg/L Limit Explained | RaveSafe
+description: One smoke, the morning after, or days later. Why feeling fine can't tell you if you're over the UK cannabis driving limit, and what the research says.
+path: /blog/cannabis-driving-limit/
+---
+<style>
+.post .c3-bars{display:grid;gap:14px;margin-top:14px}
+.post .c3-bar{display:grid;grid-template-columns:150px minmax(0,1fr) 70px;gap:12px;align-items:center;font-size:15px}
+.post .c3-bar i{display:block;height:26px;border-radius:7px;background:var(--c,var(--cyan))}
+.post .c3-bar b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:24px;text-align:right}
+@media(max-width:560px){.post .c3-bar{grid-template-columns:96px minmax(0,1fr) 56px;font-size:13px}.post .c3-bar b{font-size:20px}}
+.post .c3-col{position:relative;display:flex;align-items:flex-end;gap:14px;height:230px;margin:26px 0 8px;padding:0 4px;border-bottom:1px solid #2a3644}
+.post .c3-col>div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:13px;color:var(--mist);text-align:center}
+.post .c3-col>div i{display:block;width:100%;max-width:70px;border-radius:8px 8px 0 0;background:var(--c,var(--cyan))}
+.post .c3-col>div b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px;color:var(--ink);margin-bottom:4px}
+.post .c3-col .c3-lim{position:absolute;left:0;right:0;border-top:2px dashed var(--pinkt);pointer-events:none}
+.post .c3-col .c3-lim span{position:absolute;right:0;top:-24px;font-size:12px;color:var(--pinkt);font-weight:700;background:var(--night);padding:0 4px}
+.post .c3-labels{display:flex;gap:14px;padding:0 4px;font-size:13px;color:var(--mist);text-align:center}
+.post .c3-labels span{flex:1}
+.post .c3-legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--mist);margin-top:12px}
+.post .c3-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.post .c3-grow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;margin-top:20px}
+.post .c3-grow .bp-big{font-size:clamp(36px,6vw,60px)}
+.post .c3-grow svg{width:100%;height:60px}
+.post .c3-grow small{display:block;color:var(--mist);font-size:13px}
+.post .c3-scale{position:relative;height:74px;margin:40px 0 18px}
+.post .c3-scale .c3-track{position:absolute;left:0;right:0;top:30px;height:14px;border-radius:7px;background:linear-gradient(90deg,#1a2532,#27384a)}
+.post .c3-scale .c3-mark{position:absolute;top:0;transform:translateX(-50%);text-align:center;font-size:13px;color:var(--mist);white-space:nowrap}
+.post .c3-scale .c3-mark b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:26px;color:var(--c);line-height:1}
+.post .c3-scale .c3-mark i{display:block;width:4px;height:26px;margin:2px auto 0;border-radius:2px;background:var(--c)}
+.post .c3-scale .c3-mark span{display:block;margin-top:2px}
+.post .c3-waffle{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;max-width:360px}
+.post .c3-waffle span{aspect-ratio:1;border-radius:4px;background:var(--pinkt)}
+.post .c3-waffle .o{background:var(--cyan)}
+.post .c3-strength{display:flex;align-items:flex-end;gap:16px;height:200px;margin-top:16px}
+.post .c3-strength div{flex:1;text-align:center;font-size:13px;color:var(--mist)}
+.post .c3-strength i{display:block;margin:0 auto 6px;width:100%;max-width:90px;border-radius:10px 10px 0 0;background:var(--c)}
+.post .c3-strength b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:26px;color:var(--ink)}
+.post .c3-gantt{display:grid;gap:16px;margin-top:20px}
+.post .c3-gantt .c3-row{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:center;font-size:14px}
+.post .c3-gantt .c3-lane{position:relative;height:30px;background:#111b27;border-radius:8px}
+.post .c3-gantt .c3-lane i{position:absolute;top:0;bottom:0;border-radius:8px;display:flex;align-items:center;padding:0 8px;font-size:12px;font-style:normal;font-weight:700;color:var(--night);white-space:nowrap;overflow:hidden}
+.post .c3-hours{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;font-size:12px;color:var(--mist)}
+.post .c3-hours div{display:flex;justify-content:space-between}
+@media(max-width:560px){.post .c3-gantt .c3-row,.post .c3-hours{grid-template-columns:70px minmax(0,1fr)}}
+.post .c3-odds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+.post .c3-odds div{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.post .c3-odds .bp-big{font-size:clamp(54px,9vw,88px);color:var(--c);display:block}
+.post .c3-odds span{font-size:15px;color:#d3dbe4}
+.post .c3-slope{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+.post .c3-slope>div{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.post .c3-slope svg{width:100%;height:90px;display:block;margin:8px 0}
+.post .c3-slope .c3-nums{display:flex;justify-content:space-between;font-family:Anton,Impact,sans-serif;font-size:26px}
+.post .c3-slope small{display:flex;justify-content:space-between;font-size:12px;color:var(--mist)}
+@media(max-width:560px){.post .c3-odds,.post .c3-slope{grid-template-columns:1fr}}
+.post .c3-world{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:22px}
+.post .c3-world div{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;border-top:4px solid var(--c)}
+.post .c3-world h3{font-size:18px;margin:0 0 6px}
+.post .c3-world .bp-big{font-size:34px;color:var(--c);display:block}
+.post .c3-world span{font-size:14px;color:#cfd7e0}
+.post .c3-world .c3-uk{background:#13202a}
+.post .c3-rings{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:12px;margin-top:22px}
+.post .c3-rings>div{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 14px;text-align:center;font-size:14px;color:#cfd7e0}
+.post .c3-rings .c3-dial{width:110px;aspect-ratio:1;margin:0 auto 10px;border-radius:50%;background:conic-gradient(var(--c) calc(var(--p)*1%),#1a2532 0);display:grid;place-items:center}
+.post .c3-rings .c3-dial b{width:80px;aspect-ratio:1;border-radius:50%;background:var(--panel);display:grid;place-items:center;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:26px;color:var(--ink)}
+.post .c3-photo{margin:28px 0 8px;border-radius:16px;overflow:hidden;position:relative}
+.post .c3-photo img{width:100%;height:auto}
+.post .c3-photo figcaption{font-size:12px;color:var(--mist);padding:6px 2px 0}
+.post .c3-vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--line);border-radius:16px;overflow:hidden;margin-top:18px}
+.post .c3-vs div{background:var(--panel);padding:20px}
+.post .c3-vs h3{font-size:20px;margin:0 0 6px;color:var(--c)}
+.post .c3-vs p{font-size:15px;color:#d3dbe4;margin:0}
+@media(max-width:560px){.post .c3-vs{grid-template-columns:1fr}}
+.post .c3-days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border-radius:16px;overflow:hidden;margin-top:20px}
+.post .c3-days div{background:var(--night);padding:18px}
+.post .c3-days .bp-big{font-size:42px;display:block;color:var(--c)}
+.post .c3-days span{font-size:14px;color:#cfd7e0}
+@media(max-width:560px){.post .c3-days{grid-template-columns:1fr}}
+</style>
+<article class="post">
+<header class="bp-hero">
+  {{ photo "road-red-tail-lights-night" "wide" }}
+  <span class="bp-credit">Photo: Enq 1998 on Unsplash</span>
+  <div class="wrap">
+    <h1>Feeling fine <b>isn't a test</b></h1>
+    <p class="bp-kick">Cannabis, driving and the 2µg/L limit</p>
+    <p class="bp-sub">One smoke on a Friday night. You wake up on Saturday feeling completely normal. Are you OK to drive? The honest answer is that nobody can tell you, and that includes the government.</p>
+    <p class="bp-meta">By RaveSafe Community · January 2027 · 10 min read</p>
+    <div class="bp-ribbon">
+      <div><span class="bp-big" style="color:var(--pinkt)">2,976</span><span>drug driving arrests in three weeks over Christmas 2026</span></div>
+      <div><span class="bp-big" style="color:var(--lime)">21,791</span><span>drug driving convictions in 2025</span></div>
+      <div><span class="bp-big" style="color:var(--cyan)">2µg/L</span><span>the THC limit. Nobody can tell you how much gets you there</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="bp-sec">
+  <div class="wrap bp-read bp-lede">
+    <p>Over Christmas 2026, police in England and Wales carried out 15,219 roadside drug tests in just over three weeks. About one in five came back positive, and more than half the positives were for cannabis (<a href="https://www.theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside">Guardian, December 2026</a>).</p>
+    <div class="bp-figure">
+      <h3>Drug driving arrests far outnumbered drink driving</h3>
+      <p class="bp-note">Arrests in England and Wales, 1 to 24 December 2026 (<a href="https://www.theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside">Guardian</a>)</p>
+      <div class="c3-bars" role="img" aria-label="2,976 drug driving arrests compared with 983 drink driving arrests">
+        <div class="c3-bar"><span>Drug driving</span><i style="width:100%;--c:var(--pinkt)"></i><b>2,976</b></div>
+        <div class="c3-bar"><span>Drink driving</span><i style="width:33%;--c:#3b4656"></i><b>983</b></div>
+      </div>
+    </div>
+    <p>That was a targeted campaign, not a normal month. But the trend is clear, and around 90% of those convicted are men (<a href="https://www.theguardian.com/uk-news/2026/dec/27/uphill-battle-against-drug-driving-britain-police-operation-limit">Guardian</a>).</p>
+    <div class="bp-figure">
+      <h3>Convictions have more than quadrupled</h3>
+      <p class="bp-note">Drug driving convictions (<a href="https://www.fleetnews.co.uk/news/dual-drink-drug-threat-leaves-fleets-exposed">Fleet News</a>)</p>
+      <div class="c3-grow" role="img" aria-label="Drug driving convictions rose from 4,924 in 2016 to 21,791 in 2025">
+        <div><span class="bp-big" style="color:var(--mist)">4,924</span><small>2016</small></div>
+        <svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><defs><marker id="c3a" markerWidth="8" markerHeight="8" refX="5" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#B8F532"/></marker></defs><path d="M4,52 C80,50 120,30 190,8" stroke="#B8F532" stroke-width="4" fill="none" marker-end="url(#c3a)"/></svg>
+        <div><span class="bp-big" style="color:var(--lime)">21,791</span><small>2025</small></div>
+      </div>
+    </div>
+    <p>Most of us could explain drink driving in our sleep. Cannabis is different. The law isn't based on how you feel or how you drive. It's based on a number in your blood, and there's no reliable way to work that number out for yourself. We went through the law, the research and the testing behind it. This is what we think everyone who uses cannabis, or rides with someone who does, should know.</p>
+  </div>
+</section>
+
+<section class="bp-sec bp-alt">
+  <div class="wrap bp-read">
+    <h2>The law comes down to one number</h2>
+    <p>In England and Wales, the legal driving limit for THC, the main compound in cannabis that gets you high, is <strong>2 micrograms per litre of blood</strong> (<a href="https://www.gov.uk/drug-driving-law">GOV.UK</a>). The offence came into force on 2 March 2015 (<a href="https://www.legislation.gov.uk/ukpga/1988/52/section/5A">Road Traffic Act 1988, section 5A</a>). Scotland brought in the same limit on 21 October 2019 (<a href="https://www.legislation.gov.uk/ssi/2019/83/made">Scottish regulations 2019</a>).</p>
+    <p>The offence is about the amount of drug in your blood, not how you're driving (<a href="https://www.legislation.gov.uk/ukpga/1988/52/section/5A">section 5A</a>). You don't have to be driving badly or look stoned. Being over the limit can be enough on its own.</p>
+    <p>Here's the catch. The government says it is "unable to provide any guidance" on what amount would put you over the limit, because there are too many variables (<a href="https://www.gov.uk/government/collections/drug-driving">GOV.UK</a>). So there's a precise legal limit, and no official way to turn it into "this much weed is too much".</p>
+    <h3 style="font-size:24px;margin:36px 0 8px">The swab is only the start</h3>
+    <p>Roadside testing kits check for two drugs, THC and cocaine. A positive swab means you can be arrested and taken to the station, where a blood sample decides whether you were over the limit (<a href="https://www.cps.gov.uk/prosecution-guidance/road-traffic-drink-and-drug-driving">CPS</a>).</p>
+    <div class="bp-figure">
+      <h3>A positive swab isn't always over the limit</h3>
+      <p class="bp-note">Drivers who tested positive for THC at the roadside, first year of the law (<a href="https://assets.publishing.service.gov.uk/media/5a81c775e5274a2e87dbf6f7/drug-driving-evaluation-report.pdf">government evaluation</a>)</p>
+      <div class="bp-split" style="gap:28px">
+        <div class="c3-waffle" role="img" aria-label="Out of every 100 positive roadside swabs, 30 came back at or under the limit in blood">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          <span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span>
+          <span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span>
+          <span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span>
+        </div>
+        <div>
+          <p style="margin:0"><span class="bp-big" style="font-size:64px;color:var(--cyan);display:block">30 in 100</span>came back at or under the 2 microgram limit in their blood, once the allowance for testing error was taken off.</p>
+          <div class="c3-legend"><span><i style="background:var(--pinkt)"></i>Over the limit in blood</span><span><i style="background:var(--cyan)"></i>At or under the limit</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bp-sec">
+  <div class="wrap bp-read">
+    <h2>Could one puff be enough?</h2>
+    <p><strong>What the research shows:</strong> possibly, yes.</p>
+    <p>In a 1992 study, six men smoked cannabis at either 1.75% or 3.55% THC. After the very first puff, the average level in their blood plasma was 7.0 micrograms per litre on the weaker cannabis and 18.1 on the stronger one (<a href="https://doi.org/10.1038/clpt.1992.100">Huestis et al., 1992</a>). Those averages hide big differences between people.</p>
+    <p>UK law measures whole blood, not plasma, and whole blood carries roughly half the THC that plasma does (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2689518/">Huestis, 2007</a>). On that rough conversion, those first puffs work out at around 3.5 and 9 micrograms per litre of whole blood.</p>
+    <div class="bp-figure">
+      <h3>One puff, estimated whole blood THC</h3>
+      <p class="bp-note">Rough estimates from a study of six people. Not a guide to your own levels.</p>
+      <div class="c3-col" role="img" aria-label="Estimated whole blood THC after one puff: about 3.5 on 1.75% cannabis and about 9 on 3.55% cannabis, both above the legal limit of 2">
+        <div><b>~3.5</b><i style="height:35%;--c:var(--cyan)"></i></div>
+        <div><b>~9</b><i style="height:90%;--c:var(--pinkt)"></i></div>
+        <span class="c3-lim" style="bottom:20%"><span>Legal limit 2</span></span>
+      </div>
+      <div class="c3-labels"><span>1.75% THC cannabis</span><span>3.55% THC cannabis</span></div>
+    </div>
+    <p>Now think about what's actually sold in the UK. By 2016, high-strength skunk made up 94% of cannabis seized by police, up from 51% in 2005 (<a href="https://www.kcl.ac.uk/archive/news/ioppn/records/2018/february/uk-cannabis-market-dominated-by-high-potency-'skunk'">King's College London</a>). Skunk averages around 14% THC (<a href="https://www.kcl.ac.uk/archive/news/ioppn/records/2019/march/high-potency-cannabis-linked-to-higher-rates-of-psychosis">KCL, 2019</a>).</p>
+    <div class="bp-figure">
+      <h3>Today's skunk is far stronger than the study cannabis</h3>
+      <p class="bp-note">THC strength, per cent</p>
+      <div class="c3-strength" role="img" aria-label="THC strength: 1.75% and 3.55% in the 1992 study, compared with around 14% in typical UK skunk">
+        <div><b>1.75%</b><i style="height:20px;--c:#3b4656"></i>1992 study</div>
+        <div><b>3.55%</b><i style="height:38px;--c:#55677c"></i>1992 study</div>
+        <div><b>~14%</b><i style="height:150px;--c:var(--lime)"></i>UK skunk</div>
+      </div>
+    </div>
+    <p>That's roughly four to eight times stronger than the cannabis in that first-puff study. These are estimates from a small study, not a rule, but no number of puffs is guaranteed to keep you under the limit.</p>
+  </div>
+</section>
+
+<div class="bp-quote"><div class="wrap"><p>Feeling fine isn't a test. Only a blood sample knows.</p></div></div>
+
+<section class="bp-sec">
+  <div class="wrap bp-read">
+    <h2>The morning after</h2>
+    <figure class="c3-photo">{{ photo "wet-city-street-night" "wide" }}<figcaption>Photo: Pavel Orange on Unsplash</figcaption></figure>
+    <p><strong>What the research shows:</strong> a 2015 study gave occasional and frequent cannabis users a joint at 6.8% THC, then tested their blood over the next day (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4416120/">Desrosiers et al., 2015</a>).</p>
+    <div class="bp-figure">
+      <h3>Frequent users were over the limit before they'd smoked</h3>
+      <p class="bp-note">Average whole blood THC, µg/L (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4416120/">Desrosiers et al., 2015</a>)</p>
+      <div class="c3-col" role="img" aria-label="Frequent users averaged 3.3 before smoking, 4.1 at 6 hours and 2.9 at 24 hours. Occasional users had nothing detected before, only two measurable at 6 hours, and none measurable at 24 hours. The legal limit is 2.">
+        <div><b>3.3</b><i style="height:66%;--c:var(--pinkt)"></i></div>
+        <div><b style="font-size:16px">None</b><i style="height:2px;--c:var(--cyan)"></i></div>
+        <div><b>4.1</b><i style="height:82%;--c:var(--pinkt)"></i></div>
+        <div><b>~1</b><i style="height:12%;--c:var(--cyan)"></i></div>
+        <div><b>2.9</b><i style="height:58%;--c:var(--pinkt)"></i></div>
+        <div><b style="font-size:16px">None</b><i style="height:2px;--c:var(--cyan)"></i></div>
+        <span class="c3-lim" style="bottom:40%"><span>Legal limit 2</span></span>
+      </div>
+      <div class="c3-labels"><span style="flex:2">Before smoking</span><span style="flex:2">6 hours later</span><span style="flex:2">24 hours later</span></div>
+      <div class="c3-legend"><span><i style="background:var(--pinkt)"></i>Frequent users (average)</span><span><i style="background:var(--cyan)"></i>Occasional users (only two measurable at 6 hours, at 1.3 and 1.0)</span></div>
+    </div>
+    <p>On average, the frequent users were over the limit before they'd smoked anything, and still over it 24 hours later. Those are averages, so some individuals were under. For the occasional users it was a very different story.</p>
+    <p>That "before smoking" figure turns up elsewhere too. In another 2015 study, experienced users gave blood before smoking sessions. Their average THC levels were already between 1.6 and 5.0 micrograms per litre (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4627404/">Cone et al., 2015</a>). A regular smoker can walk out the door in the morning already over the limit.</p>
+  </div>
+</section>
+
+<section class="bp-sec bp-alt">
+  <div class="wrap bp-read">
+    <h2>Regular smokers: days, not hours</h2>
+    <figure class="c3-photo">{{ photo "foggy-road-street-lights" "wide" }}<figcaption>Photo: Zoltan Tasi on Unsplash</figcaption></figure>
+    <p><strong>What the research shows:</strong> a 2020 review pulled together studies of frequent users who had stopped (<a href="https://pubmed.ncbi.nlm.nih.gov/32841811/">Peng et al., 2020</a>).</p>
+    <div class="c3-days" role="img" aria-label="After 1 day without cannabis some frequent users were still above 5 in two studies. After 6 days some were still above 2 in five studies.">
+      <div style="--c:var(--mist)"><span class="bp-big">Day 0</span><span>Last smoke</span></div>
+      <div style="--c:var(--pinkt)"><span class="bp-big">Day 1</span><span>Some still above <b>5µg/L</b>, more than twice the limit (2 studies)</span></div>
+      <div style="--c:var(--orange)"><span class="bp-big">Day 6</span><span>Some still above the <b>2µg/L</b> limit (5 studies)</span></div>
+    </div>
+    <p style="margin-top:22px">That doesn't mean they were stoned for six days. It means a blood test can pick up THC long after the effects have worn off. For a regular smoker, even nearly a week off might not be enough.</p>
+  </div>
+</section>
+
+<section class="bp-sec">
+  <div class="wrap bp-read">
+    <h2>Edibles and vapes</h2>
+    <p>Vaping isn't a loophole. Blood levels after vaping look much the same as after smoking (<a href="https://academic.oup.com/clinchem/article-abstract/62/12/1579/5612073">Newmeyer et al., 2016</a>). With both, blood THC peaks within 10 to 30 minutes (<a href="https://academic.oup.com/jat/article/43/4/233/5274655">Journal of Analytical Toxicology, 2019</a>).</p>
+    <p>Edibles are a different beast. Effects usually start 30 to 60 minutes after eating and can last six to eight hours. In one study, blood THC didn't peak until between two and almost five hours after people ate a cannabis brownie (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6757233/">review, 2019</a>). Impairment from edibles can also come on several hours later than from smoking (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9361180/">2021 study</a>).</p>
+    <div class="bp-figure">
+      <h3>Edibles hit late and last long</h3>
+      <p class="bp-note">Typical timings from lab studies. Everyone is different.</p>
+      <div class="c3-gantt" role="img" aria-label="Smoking or vaping: blood THC peaks 10 to 30 minutes after. Edibles: effects start 30 to 60 minutes after eating, blood THC peaks between 2.3 and 4.7 hours, and effects can last 6 to 8 hours.">
+        <div class="c3-row"><span>Smoke or vape</span><div class="c3-lane"><i style="left:1.4%;width:4.2%;background:var(--cyan)"></i></div></div>
+        <div class="c3-row"><span>Edible, effects</span><div class="c3-lane"><i style="left:6%;width:88%;background:rgba(184,245,50,.35);color:var(--ink)">effects can last 6 to 8 hours</i></div></div>
+        <div class="c3-row"><span>Edible, blood peak</span><div class="c3-lane"><i style="left:29%;width:30%;background:var(--pinkt)">peak 2.3 to 4.7 hours</i></div></div>
+      </div>
+      <div class="c3-hours" aria-hidden="true"><span></span><div><span>0h</span><span>2h</span><span>4h</span><span>6h</span><span>8h</span></div></div>
+    </div>
+    <p>So with edibles, you can be at your highest, and your blood level at its peak, long after you've finished eating.</p>
+  </div>
+</section>
+
+<section class="bp-sec bp-alt">
+  <div class="wrap bp-read">
+    <h2>What cannabis does to crash risk</h2>
+    <p><strong>What the research shows:</strong> cannabis does raise crash risk, though by less than alcohol. A 2012 BMJ review found driving under the influence of cannabis nearly doubled the odds of a crash (<a href="https://www.bmj.com/content/344/bmj.e536">Asbridge et al., 2012</a>). Across several reviews, estimates range from about 1.4 to 2.7 times the odds, and driving after drinking is more dangerous than after cannabis at typical levels (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8499672/">2021 review</a>).</p>
+    <div class="c3-odds" role="img" aria-label="In US fatal crash data, alcohol-positive drivers had about 16 times the odds of involvement, against about 1.5 times for cannabis-positive drivers">
+      <div style="--c:var(--orange)"><span class="bp-big">16×</span><span>the odds of a fatal crash for drivers who tested positive for <b>alcohol</b></span></div>
+      <div style="--c:var(--lime)"><span class="bp-big">1.5×</span><span>the odds for drivers who tested positive for <b>cannabis</b></span></div>
+    </div>
+    <p class="bp-note" style="margin-top:8px">US fatal crash data (<a href="https://rosap.ntl.bts.gov/view/dot/74435/dot_74435_DS1.pdf">NHTSA review</a>)</p>
+    <p>What about mixing the two? The evidence is split. The BMJ review found cannabis plus alcohol came out riskier than cannabis alone (<a href="https://www.bmj.com/content/344/bmj.e536">Asbridge et al., 2012</a>). A 2023 study found no credible evidence that cannabis adds to the risk from alcohol (<a href="https://journals.sagepub.com/doi/10.1177/20503245231177334">White and Burns, 2023</a>). Either way, alcohol is dangerous behind the wheel on its own.</p>
+    <div class="bp-figure">
+      <h3>Drug-impaired fatal crashes are catching up with alcohol</h3>
+      <p class="bp-note">Fatal crashes in Great Britain where police recorded a driver as impaired, over the ten years to 2023 (<a href="https://assets.publishing.service.gov.uk/media/6745fc43e7cf64050b809958/ras0701_CF.ods">Department for Transport</a>)</p>
+      <div class="c3-slope" role="img" aria-label="Drug impaired fatal crashes rose from 47 to 124. Alcohol impaired fatal crashes rose from 127 to 143.">
+        <div><b>Drugs</b><svg viewBox="0 0 200 90" preserveAspectRatio="none" aria-hidden="true"><line x1="10" y1="58" x2="190" y2="22" stroke="#FF3D9A" stroke-width="5" stroke-linecap="round"/><circle cx="10" cy="58" r="6" fill="#FF3D9A"/><circle cx="190" cy="22" r="6" fill="#FF3D9A"/></svg><div class="c3-nums"><span style="color:var(--mist)">47</span><span style="color:var(--pinkt)">124</span></div><small><span>10 years earlier</span><span>2023</span></small></div>
+        <div><b>Alcohol</b><svg viewBox="0 0 200 90" preserveAspectRatio="none" aria-hidden="true"><line x1="10" y1="21" x2="190" y2="13" stroke="#FF9F43" stroke-width="5" stroke-linecap="round"/><circle cx="10" cy="21" r="6" fill="#FF9F43"/><circle cx="190" cy="13" r="6" fill="#FF9F43"/></svg><div class="c3-nums"><span style="color:var(--mist)">127</span><span style="color:var(--orange)">143</span></div><small><span>10 years earlier</span><span>2023</span></small></div>
+      </div>
+      <p class="bp-note" style="margin-top:10px">These are the attending officer's view, not proof of cause, and the drugs figure includes prescribed medicines (<a href="https://www.gov.uk/government/statistics/reported-road-casualties-great-britain-annual-report-2024/reported-road-casualties-great-britain-annual-report-2024">DfT annual report</a>).</p>
+    </div>
+    <p>In 2024, 98 people died in crashes where a driver who died had an illegal drug in their system (<a href="https://assets.publishing.service.gov.uk/media/6a67729123e57bd0a0ea6860/Drugs_in_reported_road_fatalities_in_Great_Britain_tables.ods">DfT</a>).</p>
+  </div>
+</section>
+
+<section class="bp-sec">
+  <div class="wrap bp-read">
+    <h2>Testing positive isn't the same as being impaired</h2>
+    <p>The law has two separate offences.</p>
+    <div class="c3-vs">
+      <div style="--c:var(--cyan)"><h3>Section 4</h3><p>Driving while unfit through drink or drugs (<a href="https://www.legislation.gov.uk/ukpga/1988/52/section/4">Road Traffic Act 1988</a>). It's about how you were driving.</p></div>
+      <div style="--c:var(--pinkt)"><h3>Section 5A</h3><p>Driving with a drug above its legal limit (<a href="https://www.legislation.gov.uk/ukpga/1988/52/section/5A">section 5A</a>). Nothing has to be shown about how you were driving.</p></div>
+    </div>
+    <p style="margin-top:22px"><strong>What the research shows:</strong> a review published in April 2025 looked at 12 studies on blood THC and driving, mostly using driving simulators. Ten found no significant straight-line link between blood THC levels and driving performance. The studies that did find a link used more complex driving situations (<a href="https://academic.oup.com/ijnp/article/28/4/pyaf021/8103962">Behzad et al., 2025</a>).</p>
+    <div class="bp-tiles" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+      <div class="bp-tile" style="--c:var(--mist)"><span class="bp-big">10 of 12</span><span>studies found no clear link between blood THC level and driving performance</span></div>
+      <div class="bp-tile" style="--c:var(--lime)"><span class="bp-big">2 of 12</span><span>found a link, both using more complex driving situations</span></div>
+    </div>
+    <p>So cannabis raises crash risk, but a blood number on its own is a poor way of predicting how one person will drive on one day.</p>
+  </div>
+</section>
+
+<section class="bp-sec bp-alt">
+  <div class="wrap bp-read">
+    <h2>Where the 2 came from</h2>
+    <p>Before the law came in, the Department for Transport asked an expert panel to look at drug levels and road safety. In March 2013 the panel recommended a THC limit of <strong>5 micrograms per litre</strong>, or 3 where alcohol was also involved (<a href="https://assets.publishing.service.gov.uk/media/5a7a560d40f0b66a2fc019bc/drug-driving-expert-panel-report.pdf">expert panel report</a>).</p>
+    <div class="c3-scale" role="img" aria-label="On a scale of micrograms per litre: the law is 2, the expert panel recommended 3 with alcohol and 5 without">
+      <div class="c3-track"></div>
+      <div class="c3-mark" style="left:33%;--c:var(--pinkt)"><b>2</b><i></i><span>The law</span></div>
+      <div class="c3-mark" style="left:50%;--c:var(--orange)"><b>3</b><i></i><span>Panel, with alcohol</span></div>
+      <div class="c3-mark" style="left:83%;--c:var(--cyan)"><b>5</b><i></i><span>Panel's main advice</span></div>
+    </div>
+    <p>The government went with 2, which is 60% lower. It grouped cannabis with the "illegal" drugs and took a zero tolerance approach to them, with limits set to allow for accidental exposure (<a href="https://www.gov.uk/government/collections/drug-driving">GOV.UK</a>).</p>
+    <h3 style="font-size:24px;margin:36px 0 8px">How other countries do it</h3>
+    <div class="c3-world">
+      <div class="c3-uk" style="--c:var(--pinkt)"><h3>UK</h3><span class="bp-big">2</span><span>µg/L whole blood, fixed limit</span></div>
+      <div style="--c:var(--lime)"><h3>Germany</h3><span class="bp-big">3.5</span><span>ng/mL blood serum since August 2024, up from 1 (<a href="https://www.bundesgesundheitsministerium.de/themen/cannabis/faq-cannabisgesetz">Health Ministry</a>)</span></div>
+      <div style="--c:var(--cyan)"><h3>Canada</h3><span class="bp-big">2 to 5+</span><span>ng/mL in tiers, within two hours of driving (<a href="https://canada.justice.gc.ca/eng/cj-jp/sidl-rlcfa/c46b/p3.html">Justice Canada</a>)</span></div>
+      <div style="--c:var(--violet)"><h3>Netherlands</h3><span class="bp-big">3</span><span>µg/L, or 1 with alcohol or other drugs (<a href="https://www.euda.europa.eu/publications/topic-overviews/legal-approaches-to-drugs-and-driving/html_en">EUDA</a>)</span></div>
+      <div style="--c:var(--orange)"><h3>Australia</h3><span class="bp-big">0</span><span>Zero tolerance, any THC in saliva or blood (<a href="https://www.officeofroadsafety.gov.au/sites/default/files/documents/infra6891-ors-rules-for-drug-driving-may2025.pdf">Office of Road Safety</a>)</span></div>
+      <div style="--c:var(--blue)"><h3>USA</h3><span class="bp-big">Mixed</span><span>11 states zero tolerance, six with limits of 1 to 5 ng/mL, the rest impairment-based (<a href="https://www.nhtsa.gov/book/countermeasures-that-work/drug-impaired-driving/countermeasures/legislation-and-licensing/drug">NHTSA</a>)</span></div>
+    </div>
+    <p class="bp-note" style="margin-top:10px">1 ng/mL is the same as 1 µg/L.</p>
+    <p>Be careful comparing these. Some measure whole blood and some measure serum. Serum carries more THC than whole blood, so Germany's 3.5 works out at roughly 2.2 in whole blood (<a href="https://fsws.gov.mt/wp-content/uploads/2025/09/Consensus-Report-on-Drug-Driving-Sep-2025-1.pdf">Malta consensus report, 2025</a>), very close to the UK. Germany's expert group said its limit was well below the level where general accident risk rises (<a href="https://www.bmv.de/SharedDocs/DE/Anlage/K/thc-limit-in-road-traffic-recommendations.pdf?__blob=publicationFile">expert group</a>).</p>
+    <p>Some places are also rethinking how they treat patients. Victoria in Australia gave magistrates discretion for medicinal cannabis users from March 2025 (<a href="https://transport.vic.gov.au/road-and-active-transport/road-rules-and-safety/alcohol-drugs-and-driving/drug-driving-penalties">Transport Victoria</a>). New South Wales passed a law in September 2026 for registered patients with low roadside readings (<a href="https://aapnews.aap.com.au/news/state-sets-agenda-on-medicinal-cannabis-drivers">AAP</a>).</p>
+  </div>
+</section>
+
+<section class="bp-sec">
+  <div class="wrap bp-read">
+    <h2>If you're prescribed cannabis</h2>
+    <p>Specialist doctors on the GMC Specialist Register, not GPs, have been able to prescribe cannabis-based medicines in the UK since 1 November 2018 (<a href="https://www.gov.uk/government/news/government-announces-that-medicinal-cannabis-is-legal">GOV.UK</a>).</p>
+    <p>Section 5A has a medical defence. It applies if the drug was prescribed for a medical purpose, you took it as directed, and you had it legally (<a href="https://www.legislation.gov.uk/ukpga/1988/52/section/5A">section 5A</a>). It doesn't cover cannabis you got any other way. It doesn't let you drive while impaired, and it doesn't stop you being arrested.</p>
+    <div class="bp-cards">
+      <div class="bp-card" style="--c:var(--cyan)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><div><b>Talk to your prescriber</b><span>Ask them about driving on your medicine.</span></div></div>
+      <div class="bp-card" style="--c:var(--lime)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg><div><b>Carry proof</b><span>Keep your prescription with you.</span></div></div>
+      <div class="bp-card" style="--c:var(--orange)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Take it as prescribed</b><span>The defence depends on it.</span></div></div>
+      <div class="bp-card" style="--c:var(--pinkt)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg><div><b>Feel affected? Don't drive</b><span>Prescription or not.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="bp-sec bp-alt">
+  <div class="wrap bp-read">
+    <h2>Feeling fine isn't a test</h2>
+    <p>This is where a lot of people go wrong. A 2025 THINK! survey of young men aged 17 to 30 found many think feeling fine is enough (<a href="https://www.fleetnews.co.uk/news/drug-driving-campaign-launched-to-tackle-rise-in-offences">Fleet News</a>). Other surveys of UK motorists tell a similar story.</p>
+    <div class="c3-rings">
+      <div><div class="c3-dial" style="--p:32;--c:var(--pinkt)"><b>32%</b></div>of young men think it's fine to drive if they feel OK after taking drugs (<a href="https://www.fleetnews.co.uk/news/drug-driving-campaign-launched-to-tackle-rise-in-offences">THINK!</a>)</div>
+      <div><div class="c3-dial" style="--p:46;--c:var(--orange)"><b>46%</b></div>of young men know someone who drives after taking drugs (<a href="https://www.fleetnews.co.uk/news/drug-driving-campaign-launched-to-tackle-rise-in-offences">THINK!</a>)</div>
+      <div><div class="c3-dial" style="--p:14;--c:var(--cyan)"><b>14%</b></div>of motorists wouldn't stop a friend driving after drugs (<a href="https://www.thecourier.co.uk/lifestyle/motoring/4299319/one-in-10-motorists-has-driven-after-taking-illegal-drugs/">IAM RoadSmart, 2023</a>)</div>
+      <div><div class="c3-dial" style="--p:11;--c:var(--violet)"><b>11%</b></div>think it's safe to drive the morning after heavy drinking or drugs (<a href="https://www.driving.org/more-than-a-quarter-of-drivers-say-there-are-instances-where-it-is-okay-to-drink-or-drug-drive/">IAM RoadSmart</a>)</div>
+      <div><div class="c3-dial" style="--p:5;--c:var(--lime)"><b>5%</b></div>of motorists say they've driven after using cannabis (<a href="https://www.iamroadsmart.com/media/esjha0jz/2025-iamrs-road-safety-report-final-full-version.pdf">IAM RoadSmart, 2025</a>)</div>
+    </div>
+    <p style="margin-top:24px">People keep getting caught, too. Drug driving reoffences more than doubled, from 1,363 in 2020 to 3,193 in 2024 (<a href="https://www.carwow.co.uk/news/10156/drug-drive-reoffending-up-134-percent-england-wales">IAM RoadSmart via Carwow</a>).</p>
+    <figure class="c3-photo">{{ photo "handing-over-car-keys" "wide" }}<figcaption>Photo: Mehmet Talha Onuk on Unsplash</figcaption></figure>
+    <h3 style="font-size:24px;margin:30px 0 8px">What this means in practice</h3>
+    <div class="bp-cards">
+      <div class="bp-card" style="--c:var(--pinkt)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg><div><b>Feeling sober proves nothing</b><span>And being under the limit doesn't mean you're fit to drive.</span></div></div>
+      <div class="bp-card" style="--c:var(--cyan)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M14 10h2M8 14h2M14 14h2M8 18h2M14 18h2"/></svg><div><b>Ignore calculators</b><span>And "wait X hours" advice. Nobody can give you a safe number.</span></div></div>
+      <div class="bp-card" style="--c:var(--lime)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14M6 17l1.5-5h9l1.5 5M7 17v2M17 17v2"/><circle cx="8" cy="14.5" r=".5"/><circle cx="16" cy="14.5" r=".5"/></svg><div><b>Sort your lift first</b><span>Festival, night out or night in, plan it while you're thinking straight.</span></div></div>
+      <div class="bp-card" style="--c:var(--orange)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><div><b>Regular smoker?</b><span>Think in days, not hours.</span></div></div>
+      <div class="bp-card" style="--c:var(--violet)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Edibles hit late</b><span>And last long. Plan for the whole night and the morning.</span></div></div>
+      <div class="bp-card" style="--c:var(--blue)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><div><b>Speak up</b><span>Never get in with a driver who's been smoking, however fine they say they feel.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="bp-sec">
+  <div class="wrap bp-read">
+    <h2>Our view</h2>
+    <p class="bp-note">This section is RaveSafe's opinion.</p>
+    <p>Nobody should drive while impaired. A crash doesn't just hurt the driver. Passengers, pedestrians, other road users and whole families can end up paying for it.</p>
+    <p>You can back road safety and still ask whether the law is doing its job. A limit nobody can measure themselves against is hard to follow. A test that can catch someone days after their last smoke says little about whether they could drive at that moment.</p>
+    <p>To be fair to the 2 microgram limit, not every expert thinks it's too low. New Zealand's expert panel proposed a limit of 1, after finding 90% of impaired drivers in its sample were above 1 and 80% above 2 (<a href="https://www.transport.govt.nz/assets/Uploads/Report/IndependentExpertPanelonDrugDrivingInterimReportOne.pdf">NZ Independent Expert Panel</a>).</p>
+    <p>We still think these questions deserve a proper look:</p>
+    <ul>
+      <li>Is a fixed blood limit the best way to catch impaired drivers?</li>
+      <li>How should the law deal with leftover THC in regular users?</li>
+      <li>Would better impairment testing make the roads safer?</li>
+      <li>Should the law be reviewed against newer research?</li>
+    </ul>
+    <p>Those questions don't defend drug driving. They're about making sure the law catches the people who are actually a danger on the road.</p>
+    <div class="bp-figure">
+      <h3>Half of drivers didn't know the new law existed</h3>
+      <p class="bp-note">Drivers aware of each offence when the limit came in, 2015 (<a href="https://assets.publishing.service.gov.uk/media/5a81c775e5274a2e87dbf6f7/drug-driving-evaluation-report.pdf">government evaluation</a>)</p>
+      <div class="c3-bars" role="img" aria-label="93% of drivers knew about the offence of driving while unfit, but only 48% knew about the new drug limit offence">
+        <div class="c3-bar"><span>Driving while unfit</span><i style="width:93%;--c:var(--cyan)"></i><b>93%</b></div>
+        <div class="c3-bar"><span>New drug limit</span><i style="width:48%;--c:var(--pinkt)"></i><b>48%</b></div>
+      </div>
+    </div>
+    <p>We couldn't find any survey asking whether people know the limit is 2 micrograms, or that they could be over it the next morning. In our experience, most people don't. That's why we wrote this.</p>
+    <p style="font-family:Anton,Impact,sans-serif;font-size:clamp(26px,4vw,38px);line-height:1.15;margin-top:30px">Know the risks. Know the law. Plan your journey home. Never gamble with someone else's safety.</p>
+    <p class="bp-note">This article is for education and harm reduction. It isn't medical or legal advice. Don't use the figures here to work out when you can drive.</p>
+  </div>
+</section>
+</article>
+{{ disclaimer }}
