@@ -201,10 +201,10 @@ def blog_index(items):
     </article>''']
     eps = [a for a in items if a["episode"]]
     if eps:
-        out.append('<section class="blog-series" aria-labelledby="btb-title"><h2 id="btb-title" class="blog-section-title">Beyond The Beat</h2><p class="blog-section-sub">The people, records and moments behind the culture, and what they teach us about looking after each other.</p><div class="btb-row">')
+        out.append('<section class="blog-series" aria-labelledby="btb-title"><h2 id="btb-title" class="blog-section-title"><a href="/blog/beyond-the-beat/">Beyond The Beat</a></h2><p class="blog-section-sub">The people, records and moments behind the culture, and what they teach us about looking after each other.</p><div class="btb-row">')
         for a in eps:
             out.append(f'<a class="btb-tile" href="{a["path"]}">{{{{ photo "{a["image"]}" "card" }}}}<span class="btb-tile__ep">Episode {a["episode"]:02d}</span><span class="btb-tile__title">{html.escape(a["short"])}</span><span class="btb-tile__rest">{html.escape(a["rest"])}</span></a>')
-        out.append("</div></section>")
+        out.append('</div><p class="btb-all"><a href="/blog/beyond-the-beat/">See all Beyond The Beat episodes &rarr;</a></p></section>')
     rest = [a for a in items if not a["episode"] and a is not top]
     if rest:
         out.append('<section class="blog-more" aria-labelledby="more-title"><h2 id="more-title" class="blog-section-title">More articles</h2>')
@@ -217,9 +217,27 @@ def blog_index(items):
     return "\n".join(out)
 
 
+def btb_index(items):
+    """The Beyond The Beat series page: every episode, newest first."""
+    eps = [a for a in items if a["episode"]]
+    cards = []
+    for a in eps:
+        cards.append(f'''<article class="btb-ep">
+      <a href="{a["path"]}" tabindex="-1" aria-hidden="true">{{{{ photo "{a["image"]}" "card" }}}}</a>
+      <div class="btb-ep__body">
+        <span class="btb-tile__ep">Episode {a["episode"]:02d}</span>
+        <h2><a href="{a["path"]}">{html.escape(a["short"])}</a></h2>
+        <p class="btb-ep__rest">{html.escape(a["rest"])}</p>
+        <p class="btb-ep__blurb">{html.escape(a["blurb"])}</p>
+        <p class="blog-card__meta">{a["when"]}{(" · " + a["mins"] + " min read") if a["mins"] else ""}</p>
+      </div>
+    </article>''')
+    return '<div class="btb-eps">' + "\n".join(cards) + "</div>"
+
+
 def social_tags(meta, path):
     """og:type, share image, Twitter card and, for blog articles, Article structured data."""
-    is_article = path.startswith("/blog/") and path != "/blog/"
+    is_article = path.startswith("/blog/") and path != "/blog/" and "date" in meta
     out = f'<meta property="og:type" content="{"article" if is_article else "website"}">\n'
     img = meta.get("image")
     if img:
@@ -384,14 +402,20 @@ def build():
         body = AFFILIATE_ONLY.sub((lambda m: m.group(1)) if has_affiliate else "", body)
         body = festivals.LISTINGS.sub(tix_render, body)
         body = body.replace("{{ festival_count }}", str(fest_count)).replace("{{ upcoming_count }}", str(tix_count))
-        if "{{ blog_list }}" in body or "{{ blog_latest }}" in body:
+        if "{{ blog_list }}" in body or "{{ blog_latest }}" in body or "{{ btb_list }}" in body:
             arts = blog_articles()
-            body = body.replace("{{ blog_list }}", blog_index(arts)).replace("{{ blog_latest }}", arts[0]["path"])
+            body = (body.replace("{{ blog_list }}", blog_index(arts)).replace("{{ blog_latest }}", arts[0]["path"])
+                    .replace("{{ btb_list }}", btb_index(arts)))
         body = PHOTO_RE.sub(lambda m: photo(m.group(1), m.group(2) or "card", m.group(3) or ""), body)
-        if path.startswith("/blog/") and path != "/blog/":
+        if path.startswith("/blog/") and path != "/blog/" and "date" in meta:
             # Every article links back to the blog home, at the top and the bottom
             body = body.replace('<header class="bp-hero">', '<header class="bp-hero">\n  <a class="bp-back" href="/blog/">&larr; All articles</a>', 1)
-            body = body.replace("</article>", '<nav class="bp-backend" aria-label="Blog"><div class="wrap bp-read"><a class="btn" href="/blog/">Back to all articles</a></div></nav>\n</article>', 1)
+            series = 'class="btb-label">' in body
+            if series:
+                # Beyond The Beat episodes link to the series page from their label and from the bottom of the page
+                body = re.sub(r'<p class="btb-label">Beyond The Beat ·', '<p class="btb-label"><a href="/blog/beyond-the-beat/">Beyond The Beat</a> ·', body, count=1)
+            more = '<a class="btn btn--series" href="/blog/beyond-the-beat/">All Beyond The Beat episodes</a>' if series else ""
+            body = body.replace("</article>", '<nav class="bp-backend" aria-label="Blog"><div class="wrap bp-read"><a class="btn" href="/blog/">Back to all articles</a>' + more + '</div></nav>\n</article>', 1)
         page = (layout.replace("{{ content }}", body)
                 .replace("{{ title }}", html.escape(meta["title"]))
                 .replace("{{ description }}", html.escape(meta["description"]))

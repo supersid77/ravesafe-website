@@ -121,3 +121,7 @@ The blog home (`/blog/`) builds itself from the articles. You never edit its lis
 
 The card uses the article's `headline`, `description`, `image` and the "N min read" from its byline. For a series episode, the part of the headline before the colon becomes the tile title.
 
+### Beyond The Beat series page
+
+`/blog/beyond-the-beat/` lists every Beyond The Beat episode, newest first, and builds itself the same way as the blog home. On each episode, the build turns "Beyond The Beat" in the label into a link to this page and adds an "All Beyond The Beat episodes" button next to "Back to all articles".
+
