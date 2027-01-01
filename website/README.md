@@ -110,3 +110,14 @@ To add an article:
    - `date`: publish date as YYYY-MM-DD. Add `updated: YYYY-MM-DD` if you change it later.
 7. Keep the subheading inside the `<h1>` as `<span class="bp-kick">`, and use plain, searchable wording in the `<h2>` headings.
 5. Add a card for it at the top of the list in src/pages/blog.html. The build adds the "All articles" link at the top and the "Back to all articles" button at the bottom automatically.
+
+### Blog home page
+
+The blog home (`/blog/`) builds itself from the articles. You never edit its list by hand. Each article's front matter decides where it appears:
+
+- The newest article (by `date`) goes at the top as the featured card.
+- Any article with a "Beyond The Beat · Episode NN" label goes in the Beyond The Beat row, newest first.
+- Every other article goes in the "More articles" list. After six, older ones sit behind "Show older articles".
+
+The card uses the article's `headline`, `description`, `image` and the "N min read" from its byline. For a series episode, the part of the headline before the colon becomes the tile title.
+

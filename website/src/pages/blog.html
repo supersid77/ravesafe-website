@@ -9,7 +9,7 @@ path: /blog/
     <h1 id="blog-title" class="display h-xl h-xl--fit">The RaveSafe <span class="lime">blog</span></h1>
     <p class="lead">Honest articles on rave culture, what drug checking services are finding and how we look after each other. Written by ravers, checked against the evidence.</p>
     <nav class="hero__actions" aria-label="On this page">
-      <a class="btn" href="/blog/whats-in-your-drugs-2026/">Read the latest article</a>
+      <a class="btn" href="{{ blog_latest }}">Read the latest article</a>
       <a class="btn" href="#articles">See all articles</a>
     </nav>
   </div>
@@ -17,85 +17,7 @@ path: /blog/
 
 <section class="section" id="articles" aria-labelledby="articles-title">
   <div class="wrap">
-    <h2 id="articles-title" class="display h-lg" style="margin-bottom:24px">Latest articles</h2>
-    <div class="blog-list">
-      <article class="blog-card">
-        <a href="/blog/be-sound-swg3/" tabindex="-1" aria-hidden="true">{{ photo "purple-club-crowd-haze" "card" }}</a>
-        <div class="blog-card__body">
-          <span class="blog-card__series">Beyond The Beat · Episode 05</span>
-          <p class="blog-card__meta">January 2027 · 8 min read</p>
-          <h2><a href="/blog/be-sound-swg3/">Be Sound: what a Glasgow club learned about keeping ravers safe</a></h2>
-          <p>After three young people died following events at SWG3, the club asked ravers what looking after each other means. Here's what they built.</p>
-          <a class="btn" href="/blog/be-sound-swg3/">Read the article</a>
-        </div>
-      </article>
-      <article class="blog-card">
-        <a href="/blog/avicii-for-a-better-day/" tabindex="-1" aria-hidden="true">{{ photo "purple-music-studio-desk" "card" }}</a>
-        <div class="blog-card__body">
-          <span class="blog-card__series">Beyond The Beat · Episode 04</span>
-          <p class="blog-card__meta">January 2027 · 8 min read</p>
-          <h2><a href="/blog/avicii-for-a-better-day/">For a Better Day: how Avicii's family turned grief into free music studios for young people</a></h2>
-          <p>Young people in Sweden said they needed somewhere to go. Tim Bergling's family listened. Nine free music studios later, here's the story.</p>
-          <a class="btn" href="/blog/avicii-for-a-better-day/">Read the article</a>
-        </div>
-      </article>
-      <article class="blog-card">
-        <a href="/blog/b-traits-festival-drug-checking/" tabindex="-1" aria-hidden="true">{{ photo "purple-dj-controller-hand" "card" }}</a>
-        <div class="blog-card__body">
-          <span class="blog-card__series">Beyond The Beat · Episode 03</span>
-          <p class="blog-card__meta">January 2027 · 8 min read</p>
-          <h2><a href="/blog/b-traits-festival-drug-checking/">The mate who stayed: B.Traits, The Loop and the fight for festival drug checking</a></h2>
-          <p>A Radio 1 DJ backed the UK's first public festival drug checking. Her story, what the research shows, and why the mate who stays matters most.</p>
-          <a class="btn" href="/blog/b-traits-festival-drug-checking/">Read the article</a>
-        </div>
-      </article>
-      <article class="blog-card">
-        <a href="/blog/remember-love-love-parade/" tabindex="-1" aria-hidden="true">{{ photo "heart-hands-crowd-purple" "card" }}</a>
-        <div class="blog-card__body">
-          <span class="blog-card__series">Beyond The Beat · Episode 02</span>
-          <p class="blog-card__meta">January 2027 · 9 min read</p>
-          <h2><a href="/blog/remember-love-love-parade/">Remember Love: the Love Parade tragedy, the strangers who helped and the DJs who answered</a></h2>
-          <p>21 people died at Love Parade in 2010. Research shows strangers in the crowd helped each other, and three DJs made a record for the victims.</p>
-          <a class="btn" href="/blog/remember-love-love-parade/">Read the article</a>
-        </div>
-      </article>
-      <article class="blog-card">
-        <a href="/blog/robert-miles-children/" tabindex="-1" aria-hidden="true">{{ photo "purple-festival-crowd-night" "card" }}</a>
-        <div class="blog-card__body">
-          <span class="blog-card__series">Beyond The Beat · Episode 01</span>
-          <p class="blog-card__meta">January 2027 · 8 min read</p>
-          <h2><a href="/blog/robert-miles-children/">The story behind Robert Miles' Children: the rave anthem written for the journey home</a></h2>
-          <p>Robert Miles wrote Children partly to calm clubbers before the drive home. The story behind the record, and what it can teach us today.</p>
-          <a class="btn" href="/blog/robert-miles-children/">Read the article</a>
-        </div>
-      </article>
-      <article class="blog-card">
-        <a href="/blog/cannabis-driving-limit/" tabindex="-1" aria-hidden="true">{{ photo "road-red-tail-lights-night" "card" }}</a>
-        <div class="blog-card__body">
-          <p class="blog-card__meta">January 2027 · 10 min read</p>
-          <h2><a href="/blog/cannabis-driving-limit/">How long after cannabis can you drive? Feeling fine isn't a test</a></h2>
-          <p>One smoke, the morning after, or days later. Why nobody can tell you if you're over the cannabis driving limit, and what the research says.</p>
-          <a class="btn" href="/blog/cannabis-driving-limit/">Read the article</a>
-        </div>
-      </article>
-      <article class="blog-card">
-        <a href="/blog/whats-in-your-drugs-2026/" tabindex="-1" aria-hidden="true">{{ photo "crowd-silhouette-green-lights" "card" }}</a>
-        <div class="blog-card__body">
-          <p class="blog-card__meta">31 December 2026 · 10 min read</p>
-          <h2><a href="/blog/whats-in-your-drugs-2026/">What's really in your drugs? What 8,226 lab tests told us in 2026</a></h2>
-          <p>Fake Valium, THC vapes with no THC and pills far stronger than people expect. A year of drug checking results, and why testing belongs in your plans.</p>
-          <a class="btn" href="/blog/whats-in-your-drugs-2026/">Read the article</a>
-        </div>
-      </article>
-      <article class="blog-card">
-        <a href="/blog/sober-raving-rave-history/" tabindex="-1" aria-hidden="true">{{ photo "crowd-hands-up-orange-lights" "card" }}</a>
-        <div class="blog-card__body">
-          <p class="blog-card__meta">19 December 2026 · 9 min read</p>
-          <h2><a href="/blog/sober-raving-rave-history/">Sober raving is brilliant. Airbrushing rave history isn't.</a></h2>
-          <p>Sober raving is a good thing, but pretending rave and drugs were never linked doesn't keep anyone safe. Here's why honesty does.</p>
-          <a class="btn" href="/blog/sober-raving-rave-history/">Read the article</a>
-        </div>
-      </article>
-    </div>
+    <h2 id="articles-title" class="visually-hidden">Articles</h2>
+    {{ blog_list }}
   </div>
 </section>

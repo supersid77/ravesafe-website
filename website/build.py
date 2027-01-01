@@ -156,6 +156,67 @@ def read_page(p):
     return meta, text[m.end():]
 
 
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def blog_articles():
+    """Every blog article, newest first, read from its own page so the blog home never needs editing by hand."""
+    items = []
+    for p in (SRC / "pages").glob("blog-*.html"):
+        meta, body = read_page(p)
+        if meta["path"] == "/blog/" or "date" not in meta:
+            continue
+        ep = re.search(r'class="btb-label">[^<]*Episode (\d+)', body)
+        mins = re.search(r"(\d+) min read", body)
+        y, m, d = (int(x) for x in meta["date"].split("-"))
+        head = meta.get("headline", meta["title"])
+        short, _, rest = head.partition(": ")
+        items.append({
+            "path": meta["path"], "image": meta.get("image", ""), "headline": head,
+            "short": short if rest else head, "rest": rest[:1].upper() + rest[1:], "blurb": meta["description"],
+            "episode": int(ep.group(1)) if ep else 0,
+            "when": f"{d} {MONTHS[m - 1]} {y}", "mins": mins.group(1) if mins else "",
+            "key": (meta["date"], int(ep.group(1)) if ep else 0),
+        })
+    items.sort(key=lambda a: a["key"], reverse=True)
+    return items
+
+
+def blog_index(items):
+    """The blog home: the newest article up top, the Beyond The Beat episodes in a row, then the other articles as a short list."""
+    def meta_line(a):
+        return f'{a["when"]}' + (f' · {a["mins"]} min read' if a["mins"] else "")
+    def series(a):
+        return f'<span class="blog-card__series">Beyond The Beat · Episode {a["episode"]:02d}</span>' if a["episode"] else ""
+    top = items[0]
+    out = [f'''<article class="blog-feature">
+      <a href="{top["path"]}" tabindex="-1" aria-hidden="true">{{{{ photo "{top["image"]}" "card" }}}}</a>
+      <div class="blog-feature__body">
+        {series(top)}
+        <p class="blog-card__meta">Latest · {meta_line(top)}</p>
+        <h2><a href="{top["path"]}">{html.escape(top["headline"])}</a></h2>
+        <p>{html.escape(top["blurb"])}</p>
+        <a class="btn" href="{top["path"]}">Read the article</a>
+      </div>
+    </article>''']
+    eps = [a for a in items if a["episode"]]
+    if eps:
+        out.append('<section class="blog-series" aria-labelledby="btb-title"><h2 id="btb-title" class="blog-section-title">Beyond The Beat</h2><p class="blog-section-sub">The people, records and moments behind the culture, and what they teach us about looking after each other.</p><div class="btb-row">')
+        for a in eps:
+            out.append(f'<a class="btb-tile" href="{a["path"]}">{{{{ photo "{a["image"]}" "card" }}}}<span class="btb-tile__ep">Episode {a["episode"]:02d}</span><span class="btb-tile__title">{html.escape(a["short"])}</span><span class="btb-tile__rest">{html.escape(a["rest"])}</span></a>')
+        out.append("</div></section>")
+    rest = [a for a in items if not a["episode"] and a is not top]
+    if rest:
+        out.append('<section class="blog-more" aria-labelledby="more-title"><h2 id="more-title" class="blog-section-title">More articles</h2>')
+        def row(a):
+            return f'<li class="blog-row"><a href="{a["path"]}">{{{{ photo "{a["image"]}" "card" }}}}<span><span class="blog-row__title">{html.escape(a["headline"])}</span><span class="blog-card__meta">{meta_line(a)}</span></span></a></li>'
+        out.append('<ul class="blog-rows">' + "".join(row(a) for a in rest[:6]) + "</ul>")
+        if len(rest) > 6:
+            out.append('<details class="blog-older"><summary>Show older articles</summary><ul class="blog-rows">' + "".join(row(a) for a in rest[6:]) + "</ul></details>")
+        out.append("</section>")
+    return "\n".join(out)
+
+
 def social_tags(meta, path):
     """og:type, share image, Twitter card and, for blog articles, Article structured data."""
     is_article = path.startswith("/blog/") and path != "/blog/"
@@ -323,6 +384,9 @@ def build():
         body = AFFILIATE_ONLY.sub((lambda m: m.group(1)) if has_affiliate else "", body)
         body = festivals.LISTINGS.sub(tix_render, body)
         body = body.replace("{{ festival_count }}", str(fest_count)).replace("{{ upcoming_count }}", str(tix_count))
+        if "{{ blog_list }}" in body or "{{ blog_latest }}" in body:
+            arts = blog_articles()
+            body = body.replace("{{ blog_list }}", blog_index(arts)).replace("{{ blog_latest }}", arts[0]["path"])
         body = PHOTO_RE.sub(lambda m: photo(m.group(1), m.group(2) or "card", m.group(3) or ""), body)
         if path.startswith("/blog/") and path != "/blog/":
             # Every article links back to the blog home, at the top and the bottom
