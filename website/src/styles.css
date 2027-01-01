@@ -890,3 +890,10 @@ sup.tm { font-size: 0.4em; vertical-align: 0.95em; line-height: 0; margin-left: 
 .post--btb .bp-card b{color:#fff}
 .post--btb .bp-tile{border-color:var(--line)}
 .blog-card__series{display:inline-block;align-self:flex-start;width:fit-content;font:800 11px/1 Montserrat,Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#D27CF2;border:1px solid #C040F0;border-radius:999px;padding:5px 10px;margin-bottom:8px}
+
+/* Links back to the blog home (added by build.py to every article) */
+.post .bp-back{position:absolute;left:max(16px,calc((100vw - 1240px)/2 + 20px));top:14px;z-index:2;font-size:13px;font-weight:700;color:#fff;text-decoration:none;background:rgba(7,11,18,.6);padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.18)}
+.post.post a.bp-back:not(.btn):not(.cta):not(.bp-cta):not(.bp-bub){color:#fff}
+.post.post a.bp-back:not(.btn):not(.cta):not(.bp-cta):not(.bp-bub):hover,.post.post a.bp-back:not(.btn):not(.cta):not(.bp-cta):not(.bp-bub):focus-visible{background:rgba(7,11,18,.85);color:#fff}
+.post .bp-backend{padding:8px 0 56px}
+.post--btb .bp-backend .btn{background:var(--vio);color:#fff}

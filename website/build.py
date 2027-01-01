@@ -324,6 +324,10 @@ def build():
         body = festivals.LISTINGS.sub(tix_render, body)
         body = body.replace("{{ festival_count }}", str(fest_count)).replace("{{ upcoming_count }}", str(tix_count))
         body = PHOTO_RE.sub(lambda m: photo(m.group(1), m.group(2) or "card", m.group(3) or ""), body)
+        if path.startswith("/blog/") and path != "/blog/":
+            # Every article links back to the blog home, at the top and the bottom
+            body = body.replace('<header class="bp-hero">', '<header class="bp-hero">\n  <a class="bp-back" href="/blog/">&larr; All articles</a>', 1)
+            body = body.replace("</article>", '<nav class="bp-backend" aria-label="Blog"><div class="wrap bp-read"><a class="btn" href="/blog/">Back to all articles</a></div></nav>\n</article>', 1)
         page = (layout.replace("{{ content }}", body)
                 .replace("{{ title }}", html.escape(meta["title"]))
                 .replace("{{ description }}", html.escape(meta["description"]))

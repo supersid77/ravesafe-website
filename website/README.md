@@ -109,4 +109,4 @@ To add an article:
    - `image`: the photo name used when the link is shared on social media.
    - `date`: publish date as YYYY-MM-DD. Add `updated: YYYY-MM-DD` if you change it later.
 7. Keep the subheading inside the `<h1>` as `<span class="bp-kick">`, and use plain, searchable wording in the `<h2>` headings.
-5. Add a card for it at the top of the list in src/pages/blog.html.
+5. Add a card for it at the top of the list in src/pages/blog.html. The build adds the "All articles" link at the top and the "Back to all articles" button at the bottom automatically.
