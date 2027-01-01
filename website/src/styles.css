@@ -896,4 +896,5 @@ sup.tm { font-size: 0.4em; vertical-align: 0.95em; line-height: 0; margin-left: 
 .post.post a.bp-back:not(.btn):not(.cta):not(.bp-cta):not(.bp-bub){color:#fff}
 .post.post a.bp-back:not(.btn):not(.cta):not(.bp-cta):not(.bp-bub):hover,.post.post a.bp-back:not(.btn):not(.cta):not(.bp-cta):not(.bp-bub):focus-visible{background:rgba(7,11,18,.85);color:#fff}
 .post .bp-backend{padding:8px 0 56px}
-.post--btb .bp-backend .btn{background:var(--vio);color:#fff}
+.post.post--btb .bp-backend a.btn.btn.btn{background:var(--vio);border-color:var(--vio);color:#fff}
+.post.post--btb .bp-backend a.btn.btn.btn:hover,.post.post--btb .bp-backend a.btn.btn.btn:focus-visible{background:#A52FD6;border-color:#A52FD6;color:#fff}
