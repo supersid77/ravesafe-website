@@ -99,7 +99,7 @@ The blog lives at /blog/. Each article is one page in src/pages, named blog-<slu
 
 To add an article:
 1. Copy an existing blog page and rename it.
-2. Keep the article inside `<article class="post">` so it picks up the blog styles, and end it with `{{ disclaimer }}`.
+2. Keep the article inside `<article class="post">` so it picks up the blog styles.
 3. Put photos in images-original and add their alt text to data/images.json, then use the `{{ photo "name" "size" }}` shortcode.
 4. Tag links to our own pages with `?utm_source=blog&utm_campaign=<slug>`.
 6. Front matter for search and sharing:
